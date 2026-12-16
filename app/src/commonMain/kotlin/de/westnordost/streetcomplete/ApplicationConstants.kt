@@ -9,6 +9,8 @@ object ApplicationConstants {
     const val NAME = "CalleCompleta"
     /** Name shown to the user */
     const val DISPLAY_NAME = "Calle Completa"
+    /** Added to every changeset, both as hashtags tag and at the end of the comment */
+    const val HASHTAG = "#CalleCompleta"
     /** The app this one is based on. Always credit it */
     const val ORIGINAL_PROJECT_URL = "https://github.com/streetcomplete/StreetComplete"
     const val PROJECT_URL = "https://github.com/ac3colombia/calle-completa"

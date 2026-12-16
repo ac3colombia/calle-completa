@@ -5,7 +5,8 @@ import de.westnordost.streetcomplete.ApplicationConstants.USE_TEST_API
 private const val OAUTH2_HOST_LIVE = "https://www.openstreetmap.org/"
 private const val OAUTH2_HOST_TEST = "https://master.apis.dev.openstreetmap.org/"
 
-private const val OAUTH2_CLIENT_ID_LIVE = "Yyk4PmTopczrr3BWZYvLK_M-KBloCQwXgPGEzqUYTc8"
+// registered by AC3 as "Calle Completa". Not a secret: it is a public client without secret
+private const val OAUTH2_CLIENT_ID_LIVE = "rRmx6FS_FjeCE8RcBzGN7kNJbQZOYAS6j2EMqn4zFD0"
 private const val OAUTH2_CLIENT_ID_TEST = "ObZ7yPf4lfs4XJ3NWysI3ukJMN0SHey1oPnNQnLmvw8"
 
 val OAUTH2_TOKEN_URL =
@@ -15,7 +16,7 @@ val OAUTH2_AUTHORIZATION_URL =
 val OAUTH2_CLIENT_ID =
     if (USE_TEST_API) OAUTH2_CLIENT_ID_TEST else OAUTH2_CLIENT_ID_LIVE
 
-const val OAUTH2_CALLBACK_SCHEME = "streetcomplete"
+const val OAUTH2_CALLBACK_SCHEME = "callecompleta"
 const val OAUTH2_CALLBACK_HOST = "oauth"
 
 val OAUTH2_REDIRECT_URI = "$OAUTH2_CALLBACK_SCHEME://$OAUTH2_CALLBACK_HOST"

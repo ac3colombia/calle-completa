@@ -89,7 +89,8 @@ class OpenChangesetsManagerTest {
             changesetApiClient.open(mapOf(
                 "source" to "my source",
                 "created_by" to ApplicationConstants.USER_AGENT,
-                "comment" to "test me",
+                "comment" to "test me #CalleCompleta",
+                "hashtags" to "#CalleCompleta",
                 "locale" to Locale.current.toLanguageTag(),
                 "CalleCompleta:quest_type" to questType.name
             ))

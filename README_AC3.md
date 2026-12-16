@@ -11,14 +11,14 @@ Versión modificada de [StreetComplete](https://github.com/streetcomplete/Street
 
 - **Identidad:** nombre «Calle Completa», identificador `co.org.ac3.callecompleta` e ícono propio (`res/graphics/calle completa/`).
 - **Créditos:** aviso «Basada en StreetComplete» en la bienvenida y en «Acerca de». Los créditos originales no se tocan.
-- **Ediciones en OSM:** `created_by=CalleCompleta <versión>` y la clave `CalleCompleta:quest_type`.
+- **Inicio de sesión:** registro OAuth 2 propio en openstreetmap.org, con la cuenta de OSM Colombia (cliente público, redirección `callecompleta://oauth`).
+- **Ediciones en OSM:** hashtag `#CalleCompleta` en el comentario y en la etiqueta `hashtags`, `created_by=CalleCompleta <versión>` y la clave `CalleCompleta:quest_type`.
 - **Errores y comentarios:** van a contacto@ac3.org.co, no a los autores originales.
 
 Para ver la lista exacta de archivos: `git diff --stat master...calle-completa`
 
 ## Pendiente
 
-- Registrar la app en openstreetmap.org y cambiar el identificador de OAuth (`OAuthConstants.kt`). **Mientras tanto usa el de StreetComplete: no se debe repartir al público.**
 - Servicios que todavía son de StreetComplete: estadísticas, fotos de las notas, lista de versiones bloqueadas y enlaces `streetcomplete.app`.
 - Política de privacidad propia de AC3.
 - Nombre en los demás idiomas: solo se cambió en español e inglés.
