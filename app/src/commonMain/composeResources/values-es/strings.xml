@@ -116,7 +116,7 @@ La información añadida se incluye directamente en OpenStreetMap con tu nombre 
     <string name="quest_name_noName_confirmation_positive">Seguro, no tiene nombre</string>
     <string name="quest_openingHours_add_times">Añadir horarios de apertura</string>
     <string name="crash_message">¿Quieres informar del problema al desarrollador?</string>
-    <string name="crash_title">¡Vaya, StreetComplete se ha cerrado inesperadamente!</string>
+    <string name="crash_title">¡Vaya, Calle Completa se ha cerrado inesperadamente!</string>
     <string name="crash_compose_email">Redactar un correo electrónico</string>
     <string name="no_email_client">No tienes ningún cliente de correo instalado.</string>
     <string name="pref_title_keep_screen_on">Mantener la pantalla encendida</string>
@@ -535,7 +535,7 @@ Parcial es que se pueda entrar con la silla y utilizar los baños, pero sin pasa
     <string name="letsgo">¡Vamos allá!</string>
     <string name="tutorial_welcome_to_osm">Te damos la bienvenida a OpenStreetMap</string>
     <string name="tutorial_welcome_to_osm_subtitle">El mapamundi libre y colaborativo</string>
-    <string name="tutorial_intro">StreetComplete te facilita editar OpenStreetMap; busca cosas que faltan por poner en tu vecindario; como carriles de bici, números de portal, horarios de apertura y mucho más…</string>
+    <string name="tutorial_intro">Calle Completa te facilita editar OpenStreetMap; busca cosas que faltan por poner en tu vecindario; como carriles de bici, números de portal, horarios de apertura y mucho más…</string>
     <string name="tutorial_solving_quests">Una vez se cargue la zona verás las tareas como puntos de interés a arreglar.
 
 Puedes empezar a arreglar cosas sin tener que iniciar sesión y dejarlo para más tarde, cuando quieras subir tus cambios.</string>
@@ -1528,4 +1528,7 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <string name="quest_cycleway_direction_title">¿Hay alguna señal que indique que aquí se puede circular en bicicleta en ambos sentidos? Si no es así, ¿en qué dirección circulan los ciclistas?</string>
     <string name="default_disabled_msg_sign_at_next_intersection">Este tipo de misión está desactivado por defecto porque es posible que el usuario tenga que caminar hasta el siguiente cruce para ver esa señal, y eso puede quedar un poco lejos.</string>
     <string name="quest_level_hint">Los lugares que están al mismo nivel aparecen resaltados, compáralos con lo que te rodea para encontrar el nivel correcto. Echa un vistazo a varios niveles y lo entenderás.</string>
+    <!-- Calle Completa (AC3) -->
+    <string name="ac3_based_on_title">Basada en StreetComplete</string>
+    <string name="ac3_based_on">Calle Completa es una versión modificada de StreetComplete, de Tobias Zwick y colaboradores. Modificada por AC3, capítulo de OpenStreetMap en Colombia.</string>
 </resources>

@@ -206,6 +206,12 @@ private fun IntroTutorialStep0Text() {
         textAlign = TextAlign.Center,
         modifier = Modifier.padding(top = 24.dp)
     )
+    Text(
+        text = stringResource(Res.string.ac3_based_on),
+        style = MaterialTheme.typography.body2,
+        textAlign = TextAlign.Center,
+        modifier = Modifier.padding(top = 24.dp)
+    )
 }
 
 @Composable

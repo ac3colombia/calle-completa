@@ -13,21 +13,27 @@
         android:pathData="M148 226A108 108 0 1 1 364 226A108 108 0 1 1 148 226Z"
         android:fillColor="#B4BEE6"/>
     <path
-        android:pathData="M212.9 159.5V164.5L169.0 164.5V159.5ZM299.1 159.5V164.5L343.0 164.5V159.5ZM209.4 189.5V194.5L153.5 194.5V189.5ZM302.6 189.5V194.5L358.5 194.5V189.5ZM205.7 221.5V226.5L148.0 226.5V221.5ZM306.3 221.5V226.5L364.0 226.5V221.5Z"
-        android:fillColor="#FFFFFF"/>
-    <path
         android:pathData="M217.2 125.2A108 108 0 0 1 294.8 125.2L316.8 315.2A108 108 0 0 1 195.2 315.2Z"
         android:fillColor="#001487"/>
     <path
-        android:pathData="M201.3 262L175.6 272V292L196.2 306ZM310.7 262L336.4 272V292L315.8 306Z"
+        android:pathData="M252.0 136H260.0L260.3 160H251.7ZM251.5 178H260.5L260.8 208H251.2ZM250.2 288H261.8L262.1 320H249.9Z"
         android:fillColor="#FFFFFF"/>
     <path
-        android:pathData="M207.2 268H219.3L216.5 304H203.5ZM228.6 268H240.7L239.5 304H226.5ZM250.0 268H262.0L262.5 304H249.5ZM271.3 268H283.4L285.5 304H272.5ZM292.7 268H304.8L308.5 304H295.5Z"
+        android:pathData="M205.7 224L178.0 234V256L200.9 266ZM306.3 224L334.0 234V256L311.1 266Z"
         android:fillColor="#FFFFFF"/>
     <path
-        android:pathData="M224 206L247 229L288 178"
-        android:strokeColor="#FF6B5D"
-        android:strokeWidth="25"
+        android:pathData="M211.4 230H222.6L220.0 264H208.0ZM230.9 230H242.1L241.0 264H229.0ZM250.4 230H261.6L262.0 264H250.0ZM269.9 230H281.1L283.0 264H271.0ZM289.4 230H300.6L304.0 264H292.0Z"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M283 322A55 55 0 1 1 393 322A55 55 0 1 1 283 322Z"
+        android:fillColor="#001487"/>
+    <path
+        android:pathData="M293 322A45 45 0 1 1 383 322A45 45 0 1 1 293 322Z"
+        android:fillColor="#FF6B5D"/>
+    <path
+        android:pathData="M317 323L332 338L359 308"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="12"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"/>
 </vector>

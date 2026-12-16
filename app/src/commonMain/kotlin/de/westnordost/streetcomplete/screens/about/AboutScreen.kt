@@ -67,7 +67,7 @@ fun AboutScreen(
         ) {
 
             PreferenceCategory(
-                stringResource(Res.string.about_title, ApplicationConstants.NAME),
+                stringResource(Res.string.about_title, ApplicationConstants.DISPLAY_NAME),
             ) {
 
                 Preference(
@@ -77,6 +77,12 @@ fun AboutScreen(
                     Text("v" + BuildConfig.VERSION_NAME)
                     NextScreenIcon()
                 }
+
+                Preference(
+                    name = stringResource(Res.string.ac3_based_on_title),
+                    onClick = { uriHandler.tryOpenUri(ApplicationConstants.ORIGINAL_PROJECT_URL) },
+                    description = stringResource(Res.string.ac3_based_on),
+                ) { OpenInBrowserIcon() }
 
                 Preference(
                     name = stringResource(Res.string.about_title_authors),
@@ -110,7 +116,7 @@ fun AboutScreen(
 
                 Preference(
                     name = stringResource(Res.string.about_title_report_error),
-                    onClick = { uriHandler.tryOpenUri("https://github.com/streetcomplete/StreetComplete/issues") },
+                    onClick = { uriHandler.tryOpenUri("mailto:" + ApplicationConstants.ERROR_REPORTS_EMAIL) },
                 ) { OpenInBrowserIcon() }
 
                 Preference(
@@ -140,7 +146,7 @@ fun AboutScreen(
 
                 Preference(
                     name = stringResource(Res.string.about_title_repository),
-                    onClick = { uriHandler.tryOpenUri("https://github.com/streetcomplete/StreetComplete") },
+                    onClick = { uriHandler.tryOpenUri(ApplicationConstants.PROJECT_URL) },
                 ) { OpenInBrowserIcon() }
             }
 
@@ -156,7 +162,7 @@ fun AboutScreen(
 
                 Preference(
                     name = stringResource(Res.string.about_title_feedback),
-                    onClick = { uriHandler.tryOpenUri("https://github.com/streetcomplete/StreetComplete/discussions") },
+                    onClick = { uriHandler.tryOpenUri("mailto:" + ApplicationConstants.ERROR_REPORTS_EMAIL) },
                 ) { OpenInBrowserIcon() }
             }
         }

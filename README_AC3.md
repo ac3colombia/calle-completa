@@ -1,0 +1,38 @@
+# Calle Completa
+
+Versión modificada de [StreetComplete](https://github.com/streetcomplete/StreetComplete), de Tobias Zwick y colaboradores. La modifica la Asociación de Cartografía Colaborativa de Colombia (AC3), capítulo de OpenStreetMap en Colombia. Licencia: GPL-3.0, igual que el original. Modificada desde el 16 de diciembre de 2026.
+
+## Ramas
+
+- `master`: copia del original. No se trabaja aquí.
+- `calle-completa`: nuestros cambios.
+
+## Qué cambia frente al original
+
+- **Identidad:** nombre «Calle Completa», identificador `co.org.ac3.callecompleta` e ícono propio (`res/graphics/calle completa/`).
+- **Créditos:** aviso «Basada en StreetComplete» en la bienvenida y en «Acerca de». Los créditos originales no se tocan.
+- **Ediciones en OSM:** `created_by=CalleCompleta <versión>` y la clave `CalleCompleta:quest_type`.
+- **Errores y comentarios:** van a contacto@ac3.org.co, no a los autores originales.
+
+Para ver la lista exacta de archivos: `git diff --stat master...calle-completa`
+
+## Pendiente
+
+- Registrar la app en openstreetmap.org y cambiar el identificador de OAuth (`OAuthConstants.kt`). **Mientras tanto usa el de StreetComplete: no se debe repartir al público.**
+- Servicios que todavía son de StreetComplete: estadísticas, fotos de las notas, lista de versiones bloqueadas y enlaces `streetcomplete.app`.
+- Política de privacidad propia de AC3.
+- Nombre en los demás idiomas: solo se cambió en español e inglés.
+- Firma fija para los APK de prueba.
+
+## Compilar
+
+En GitHub: Actions > Build debug apk > Run workflow > rama `calle-completa`. En un computador: `./gradlew :androidApp:assembleDebug`.
+
+## Traer cambios del original
+
+```
+git remote add upstream https://github.com/streetcomplete/StreetComplete.git
+git fetch upstream
+git checkout master && git merge --ff-only upstream/master && git push
+git checkout calle-completa && git merge master
+```

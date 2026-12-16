@@ -5,7 +5,13 @@ import kotlin.time.Duration.Companion.days
 import kotlin.time.Duration.Companion.minutes
 
 object ApplicationConstants {
-    const val NAME = "StreetComplete"
+    /** Technical name, used in created_by, notes and the HTTP user agent. No spaces */
+    const val NAME = "CalleCompleta"
+    /** Name shown to the user */
+    const val DISPLAY_NAME = "Calle Completa"
+    /** The app this one is based on. Always credit it */
+    const val ORIGINAL_PROJECT_URL = "https://github.com/streetcomplete/StreetComplete"
+    const val PROJECT_URL = "https://github.com/ac3colombia/calle-completa"
     val USER_AGENT = NAME + " " + BuildConfig.VERSION_NAME
     const val QUESTTYPE_TAG_KEY = NAME + ":quest_type"
 
@@ -78,7 +84,7 @@ object ApplicationConstants {
     const val ATTACH_PHOTO_MAX_SIZE = 1920 // Full HD
 
     // where to send the error reports to
-    const val ERROR_REPORTS_EMAIL = "streetcomplete_errors@westnordost.de"
+    const val ERROR_REPORTS_EMAIL = "contacto@ac3.org.co"
 
     // ~distance of city center to outer suburbs / about 1 hour drive
     const val CALENDAR_EVENT_MAX_DISTANCE = 35000 // m

@@ -116,7 +116,7 @@ La información que agregues se sube directamente a OpenStreetMap con tu nombre,
     <string name="quest_name_noName_confirmation_positive">Seguro, no tiene nombre</string>
     <string name="quest_openingHours_add_times">Agregar horarios de apertura</string>
     <string name="crash_message">¿Querés informar del problema al desarrollador?</string>
-    <string name="crash_title">¡Uy, StreetComplete se ha cerrado inesperadamente!</string>
+    <string name="crash_title">¡Uy, Calle Completa se ha cerrado inesperadamente!</string>
     <string name="crash_compose_email">Redactar un correo electrónico</string>
     <string name="no_email_client">No tenés ningún cliente de correo instalado.</string>
     <string name="pref_title_keep_screen_on">Mantener la pantalla encendida</string>
@@ -535,7 +535,7 @@ Parcial significa que se puede entrar con la silla y usar los baños, pero sin b
     <string name="letsgo">¡Vamos!</string>
     <string name="tutorial_welcome_to_osm">¡Bienvenido a OpenStreetMap!</string>
     <string name="tutorial_welcome_to_osm_subtitle">El mapa del mundo libre y colaborativo</string>
-    <string name="tutorial_intro">StreetComplete te facilita editar OpenStreetMap; buscá cosas que faltan en tu barrio; como carriles para bicis, números de puerta, horarios de atención y mucho más…</string>
+    <string name="tutorial_intro">Calle Completa te facilita editar OpenStreetMap; buscá cosas que faltan en tu barrio; como carriles para bicis, números de puerta, horarios de atención y mucho más…</string>
     <string name="tutorial_solving_quests">Una vez que se cargue la zona, verás las tareas como puntos de interés para arreglar.
 
 Podés empezar a arreglar cosas sin tener que iniciar sesión y dejarlo para más tarde, cuando quieras subir tus cambios.</string>
@@ -1493,4 +1493,7 @@ De lo contrario, podés descargar otro teclado en la tienda de aplicaciones. En 
     <string name="quest_generalAccess_hint">Ignorá cualquier tarifa o cargo. Si hay que pagar para acceder, se preguntará por separado.</string>
     <string name="quest_toiletsFee_fee_for_non_customers">Solo deben pagar quienes no son clientes</string>
     <string name="quest_vending_machine_type">¿Qué tipo de máquina expendedora es esta?</string>
+    <!-- Calle Completa (AC3) -->
+    <string name="ac3_based_on_title">Basada en StreetComplete</string>
+    <string name="ac3_based_on">Calle Completa es una versión modificada de StreetComplete, de Tobias Zwick y colaboradores. Modificada por AC3, capítulo de OpenStreetMap en Colombia.</string>
 </resources>

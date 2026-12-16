@@ -196,7 +196,7 @@
 
     <string name="tutorial_welcome_to_osm">Welcome to OpenStreetMap</string>
     <string name="tutorial_welcome_to_osm_subtitle">the free wiki world map</string>
-    <string name="tutorial_intro">StreetComplete makes it easy to contribute to OpenStreetMap.\nIt automatically looks for missing details in your vicinity: bicycle lanes, house numbers, opening hours and much more…</string>
+    <string name="tutorial_intro">Calle Completa makes it easy to contribute to OpenStreetMap.\nIt automatically looks for missing details in your vicinity: bicycle lanes, house numbers, opening hours and much more…</string>
     <string name="tutorial_solving_quests">Once found, the missing details will appear on your map as quests.\n\nYou can start solving them right away and later login to publish your answers.</string>
     <string name="tutorial_stay_safe">Whenever you are uncertain, you can always reply “Can’t Say” and leave a note.\n\nFinally, remember to stay safe: Be aware of your surroundings and don’t enter private property.</string>
     <string name="tutorial_happy_mapping">Happy Mapping!</string>
@@ -309,7 +309,7 @@
     <string name="download_error">Download error</string>
     <string name="upload_error">Upload error</string>
 
-    <string name="crash_title">Oh no, StreetComplete crashed last time!</string>
+    <string name="crash_title">Oh no, Calle Completa crashed last time!</string>
     <string name="crash_message">Send an error report to the developer?</string>
 
     <string name="crash_compose_email">Compose email</string>
@@ -1917,4 +1917,7 @@
     <string name="overlay_mtb_scale_5_description">Ultra-steep blocky terrain with counter‑uphills, boulder fields, landslides, pivot switchbacks with obstacles, back‑to‑back high drops and fallen trees. Bike carrying around obstacles impossible; riding unavoidable. Trial mastery required.</string>
     <string name="overlay_mtb_scale_6">Grade 6</string>
     <string name="overlay_mtb_scale_6_description">Dangerous and impassable terrain, not suitable for mountain biking.</string>
+    <!-- Calle Completa (AC3) -->
+    <string name="ac3_based_on_title">Based on StreetComplete</string>
+    <string name="ac3_based_on">Calle Completa is a modified version of StreetComplete, by Tobias Zwick and contributors. Modified by AC3, the OpenStreetMap chapter in Colombia.</string>
 </resources>

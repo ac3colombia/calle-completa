@@ -34,7 +34,7 @@ suspend fun createSyncNotification(context: Context, cancelIntent: PendingIntent
 
     return NotificationCompat.Builder(context, ApplicationConstants.NOTIFICATIONS_CHANNEL_SYNC)
         .setSmallIcon(R.drawable.ic_app_notification)
-        .setContentTitle(ApplicationConstants.NAME)
+        .setContentTitle(ApplicationConstants.DISPLAY_NAME)
         .setTicker(getString(Res.string.notification_syncing))
         .setOngoing(true)
         .setCategory(NotificationCompat.CATEGORY_PROGRESS)

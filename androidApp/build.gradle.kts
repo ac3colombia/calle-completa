@@ -15,7 +15,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "de.westnordost.streetcomplete"
+        applicationId = "co.org.ac3.callecompleta"
         minSdk = 25
         targetSdk = 37
         versionCode = 6501

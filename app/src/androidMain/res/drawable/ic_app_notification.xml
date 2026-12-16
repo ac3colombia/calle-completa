@@ -13,10 +13,7 @@
         android:fillType="evenOdd"
         android:fillColor="#000"/>
     <path
-        android:pathData="M224 206L247 229L288 178"
-        android:strokeColor="#000"
-        android:strokeWidth="25"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round"/>
+        android:pathData="M252.0 136H260.0L260.4 170H251.6ZM251.3 196H260.7L261.2 240H250.8ZM250.5 268H261.5L262.2 322H249.8Z"
+        android:fillColor="#000"/>
   </group>
 </vector>

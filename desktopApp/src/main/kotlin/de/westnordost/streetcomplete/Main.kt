@@ -39,7 +39,7 @@ fun main(args: Array<String>) {
         Window(
             onCloseRequest = ::exitApplication,
             state = rememberWindowState(),
-            title = "StreetComplete — Development",
+            title = "Calle Completa — Development",
             icon = painterResource(Res.drawable.app_icon),
             minSize = DpSize(320.dp, 320.dp),
         ) {
