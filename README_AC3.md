@@ -12,7 +12,7 @@ Versión modificada de [StreetComplete](https://github.com/streetcomplete/Street
 - **Identidad:** nombre «Calle Completa», identificador `co.org.ac3.callecompleta` e ícono propio (`res/graphics/calle completa/`).
 - **Créditos:** aviso «Basada en StreetComplete» en la bienvenida y en «Acerca de». Los créditos originales no se tocan.
 - **Inicio de sesión:** registro OAuth 2 propio en openstreetmap.org, con la cuenta de OSM Colombia (cliente público, redirección `callecompleta://oauth`).
-- **Ediciones en OSM:** hashtag `#CalleCompleta` en el comentario y en la etiqueta `hashtags`, `created_by=CalleCompleta <versión>` y la clave `CalleCompleta:quest_type`.
+- **Ediciones en OSM:** comentario en español (`ComentariosChangeset.kt`), hashtag `#CalleCompleta` en el comentario y en la etiqueta `hashtags`, `created_by=CalleCompleta <versión>` y la clave `CalleCompleta:quest_type`.
 - **Errores y comentarios:** van a contacto@ac3.org.co, no a los autores originales.
 
 Para ver la lista exacta de archivos: `git diff --stat master...calle-completa`
@@ -29,6 +29,8 @@ Para ver la lista exacta de archivos: `git diff --stat master...calle-completa`
 En GitHub: Actions > Build debug apk > Run workflow > rama `calle-completa`. En un computador: `./gradlew :androidApp:assembleDebug`.
 
 ## Traer cambios del original
+
+Después de traerlos, revisar si hay comentarios de changeset nuevos (`grep -rh "override val changesetComment"`) y agregarlos traducidos en `ComentariosChangeset.kt`. Mientras tanto, esos salen con un comentario general en español.
 
 ```
 git remote add upstream https://github.com/streetcomplete/StreetComplete.git

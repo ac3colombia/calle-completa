@@ -1,5 +1,6 @@
 package de.westnordost.streetcomplete.data.osm.edits.upload.changesets
 
+import co.org.ac3.callecompleta.comentarioEnEspanol
 import androidx.compose.ui.text.intl.Locale
 import de.westnordost.streetcomplete.ApplicationConstants
 import de.westnordost.streetcomplete.data.ConflictException
@@ -55,7 +56,7 @@ class OpenChangesetsManager(
 
     private fun createChangesetTags(type: ElementEditType, source: String) =
         mapOf(
-            "comment" to type.changesetComment + " " + ApplicationConstants.HASHTAG,
+            "comment" to comentarioEnEspanol(type.changesetComment) + " " + ApplicationConstants.HASHTAG,
             "hashtags" to ApplicationConstants.HASHTAG,
             "created_by" to ApplicationConstants.USER_AGENT,
             "locale" to Locale.current.toLanguageTag(),
