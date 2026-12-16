@@ -44,6 +44,10 @@ app icon/
     feature_graphic.xcf         parts taken from https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Westend.JPG
     launcher_foreground.svg     https://www.elegantthemes.com/blog/freebie-of-the-week/beautiful-flat-icons-for-free (GPL 2.0)
 
+calle completa/
+    appicon.svg                 AC3, original work made for Calle Completa (license to be defined by AC3)
+    appicon_monochrome.svg      AC3, original work made for Calle Completa (license to be defined by AC3)
+
 ../../app/src/main/
     ic_launcher-playstore.png   https://www.elegantthemes.com/blog/freebie-of-the-week/beautiful-flat-icons-for-free (GPL 2.0) with trivial changes by Mateusz Konieczny (recolour)
 
