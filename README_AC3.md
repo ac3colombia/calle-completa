@@ -2,6 +2,10 @@
 
 Versión modificada de [StreetComplete](https://github.com/streetcomplete/StreetComplete), de Tobias Zwick y colaboradores. La modifica la Asociación de Cartografía Colaborativa de Colombia (AC3), capítulo de OpenStreetMap en Colombia. Licencia: GPL-3.0, igual que el original. Modificada desde el 16 de diciembre de 2026.
 
+## Hecho con inteligencia artificial
+
+Las modificaciones de este repositorio (código, textos, traducciones e ícono) las hace una inteligencia artificial, Claude, de Anthropic, por encargo y bajo la dirección de AC3. La aplicación original, StreetComplete, es obra de sus autores.
+
 ## Ramas
 
 - `master`: copia del original. No se trabaja aquí.
