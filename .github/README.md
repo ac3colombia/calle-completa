@@ -1,6 +1,12 @@
 # Calle Completa
 
-Versión modificada de [StreetComplete](https://github.com/streetcomplete/StreetComplete), de Tobias Zwick y colaboradores. La modifica la Asociación de Cartografía Colaborativa de Colombia (AC3), capítulo de OpenStreetMap en Colombia. Licencia: GPL-3.0, igual que el original. Modificada desde el 16 de diciembre de 2026.
+App de la Asociación de Cartografía Colaborativa de Colombia ([AC3](https://www.ac3.org.co)), capítulo de OpenStreetMap en Colombia, para completar los datos de andenes y calles en OpenStreetMap. La persona camina, la app le hace preguntas sencillas sobre lo que tiene al lado, y cada respuesta mejora el mapa.
+
+**Estado:** en pruebas, solo para Android. Todavía no está publicada en ninguna tienda.
+
+## Basada en StreetComplete
+
+Calle Completa es una versión modificada de [StreetComplete](https://github.com/streetcomplete/StreetComplete), de Tobias Zwick y colaboradores. Casi todo lo que hace la app es trabajo de ellos. Su presentación original está en [README.md](../README.md). Licencia: GPL-3.0, igual que la original. Modificada desde el 16 de diciembre de 2026.
 
 ## Hecho con inteligencia artificial
 
