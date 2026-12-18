@@ -538,7 +538,7 @@ Parcial es que se pueda entrar con la silla y utilizar los baños, pero sin pasa
     <string name="tutorial_intro">Calle Completa te facilita editar OpenStreetMap; busca cosas que faltan por poner en tu vecindario; como carriles de bici, números de portal, horarios de apertura y mucho más…</string>
     <string name="tutorial_solving_quests">Una vez se cargue la zona verás las tareas como puntos de interés a arreglar.
 
-Puedes empezar a arreglar cosas sin tener que iniciar sesión y dejarlo para más tarde, cuando quieras subir tus cambios.</string>
+Para que tus respuestas lleguen al mapa necesitas iniciar sesión con tu cuenta de OpenStreetMap. La app te lo pedirá con tu primera respuesta.</string>
     <string name="tutorial_stay_safe">Si uno no está seguro del todo al hacer un cambio lo mejor es no tocarlo y dejar una nota para que otros se enteren y lo arreglen.
 
 Y ya para terminar, ten cuidado: No te despistes y mira a tu alrededor. No entres en fincas privadas.</string>
