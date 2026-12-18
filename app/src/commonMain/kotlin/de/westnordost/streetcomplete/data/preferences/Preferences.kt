@@ -53,7 +53,7 @@ class Preferences(prefs: ObservableSettings) {
             val value = prefs.getStringOrNull(THEME_SELECT)
             // AUTO setting was removed because as of June 2024, 95% of active installs from
             // google play use an Android where AUTO is deprecated
-            return if (value == "AUTO" || value == null) Theme.SYSTEM else Theme.valueOf(value)
+            return if (value == "AUTO") Theme.SYSTEM else if (value == null) DEFAULT_THEME else Theme.valueOf(value)
         }
 
     var autosync: Autosync
@@ -263,7 +263,7 @@ class Preferences(prefs: ObservableSettings) {
     companion object {
         private val DEFAULT_AUTOSYNC = Autosync.ON
         private val DEFAULT_RESURVEY_INTERVALS = ResurveyIntervals.DEFAULT
-        private val DEFAULT_THEME = Theme.SYSTEM
+        private val DEFAULT_THEME = Theme.LIGHT // Calle Completa: tema claro por defecto
 
         // application settings
         private const val SHOW_ALL_NOTES = "display.nonQuestionNotes"

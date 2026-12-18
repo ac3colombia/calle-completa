@@ -562,6 +562,9 @@ fun MainScreen(
                         viewModel.hasShownOverlaysTutorial
                     },
 
+                    pendingEdits = unsyncedEditsCount,
+                    pendingEditsNotLoggedIn = if (!isLoggedIn) unsyncedEditsCount else 0,
+                    onClickLoginBanner = onClickLogin,
                     shownUnsyncedEdits = if (!isAutoSync) unsyncedEditsCount else 0,
                     shownIndexInTeam = if (isTeamMode) indexInTeam else null,
                     onClickMainMenu = { showMainMenuDialog = true },

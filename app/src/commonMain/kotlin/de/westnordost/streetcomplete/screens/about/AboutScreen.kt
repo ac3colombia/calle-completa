@@ -1,5 +1,13 @@
 package de.westnordost.streetcomplete.screens.about
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.material.MaterialTheme
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.WindowInsetsSides
@@ -66,6 +74,20 @@ fun AboutScreen(
             ))
         ) {
 
+            // Calle Completa: logo de AC3
+            Column(
+                modifier = Modifier.fillMaxWidth().padding(16.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                co.org.ac3.callecompleta.LogoAc3(Modifier.width(240.dp))
+                Text(
+                    text = stringResource(Res.string.ac3_about_logo_note),
+                    style = MaterialTheme.typography.caption,
+                    textAlign = TextAlign.Center
+                )
+            }
+
             PreferenceCategory(
                 stringResource(Res.string.about_title, ApplicationConstants.DISPLAY_NAME),
             ) {
@@ -117,6 +139,12 @@ fun AboutScreen(
                 Preference(
                     name = stringResource(Res.string.about_title_report_error),
                     onClick = { uriHandler.tryOpenUri("mailto:" + ApplicationConstants.ERROR_REPORTS_EMAIL) },
+                ) { OpenInBrowserIcon() }
+
+                // Calle Completa: los reportes en GitHub son públicos
+                Preference(
+                    name = stringResource(Res.string.ac3_report_github),
+                    onClick = { uriHandler.tryOpenUri(ApplicationConstants.PROJECT_URL + "/issues") },
                 ) { OpenInBrowserIcon() }
 
                 Preference(

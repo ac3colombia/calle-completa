@@ -812,7 +812,7 @@ Los datos se actualizan cada %1$s días y los datos sin utilizar se eliminan aut
     <string name="about_title_faq">Preguntas frecuentes</string>
     <string name="quest_buildingLevels_title2">¿Cuántos pisos tiene este edificio? Contando desde la planta baja.</string>
     <string name="quest_buildingLevels_title_buildingPart2">¿Cuántos pisos tiene esta parte del edificio? Contando desde la planta baja.</string>
-    <string name="pref_subtitle_quests_preset_name">Preajuste: %1$s</string>
+    <string name="pref_subtitle_quests_preset_name">Proyecto: %1$s</string>
     <string name="default_disabled_msg_roofShape">Este tipo de tarea viene desactivada de forma predeterminada porque las formas de los techos no se ven muy bien a nivel de calle, estas tareas suelen llevar mucho tiempo y es mejor hacerlo desde casa con la imagen por satélite en una pantalla grande.</string>
     <string name="quest_religion_animist">Animismo</string>
     <string name="quest_construction_steps_title">¿Se han completado estos escalones?</string>
@@ -821,7 +821,7 @@ Los datos se actualizan cada %1$s días y los datos sin utilizar se eliminan aut
     <string name="quest_buildingType_allotment_house">Caseta de aperos</string>
     <string name="quest_buildingType_grandstand">Gradas o tribunas</string>
     <string name="action_search">Buscar</string>
-    <string name="action_manage_presets">Administrar preajustes</string>
+    <string name="action_manage_presets">Administrar proyectos</string>
     <string name="team_mode_team_size_label2">¿Cuántas personas están mapeando? Seleccionen el mismo número en el celular de cada uno.</string>
     <string name="team_mode_choose_color2">Lo siguiente es que cada persona elija un color distinto, elegí el tuyo:</string>
     <string name="link_organic_maps_description">App de mapas sin conexión para viajeros, montañistas y ciclistas</string>
@@ -835,11 +835,11 @@ Los datos se actualizan cada %1$s días y los datos sin utilizar se eliminan aut
     <string name="quest_selection_hint_message">¡Contribuir debe ser divertido!
 
 Si te abruma la cantidad de misiones, podés ajustar cuáles se muestran y en qué orden desde la configuración.</string>
-    <string name="quest_presets_preset_add">Agregar preajuste</string>
-    <string name="quest_presets_preset_name">Nombre del preajuste</string>
+    <string name="quest_presets_preset_add">Agregar proyecto</string>
+    <string name="quest_presets_preset_name">Nombre del proyecto</string>
     <string name="quest_presets_default_name">Predeterminado</string>
     <string name="quest_presets_selected">Elegido</string>
-    <string name="quest_presets_delete_message">¿Querés borrar el preajuste «%1$s»? La selección de las tareas elegidas y su orden se perderán.</string>
+    <string name="quest_presets_delete_message">¿Querés borrar el proyecto «%1$s»? La selección de las tareas elegidas y su orden se perderán.</string>
     <string name="notification_syncing">Sincronizando datos…</string>
     <string name="notification_channel_sync">Sincronizar datos</string>
     <string name="quest_board_type_sport">Deporte, Ejercicios</string>
@@ -1129,18 +1129,18 @@ También podés dejar una nota (con foto).</string>
     <string name="quest_presets_rename">Renombrar</string>
     <string name="quest_presets_share">Compartir</string>
     <string name="quest_presets_delete">Borrar</string>
-    <string name="urlconfig_qr_code_description">Compartí este código QR con otras personas para pasarles tus preajustes.</string>
+    <string name="urlconfig_qr_code_description">Compartí este código QR con otras personas para pasarles tus proyectos.</string>
     <string name="urlconfig_as_url">O compartí la URL:</string>
     <string name="urlconfig_url_copied">Se ha copiado la URL al portapapeles</string>
-    <string name="urlconfig_apply_title">Importar preajuste</string>
-    <string name="urlconfig_apply_message">¿Querés guardar y seleccionar el preajuste «%1$s» como predeterminado en tu dispositivo?</string>
-    <string name="urlconfig_apply_message_overwrite">Cuidado: al hacerlo se sobrescribirá el preajuste con el mismo nombre</string>
-    <string name="urlconfig_switch_hint">Podés elegir qué preajustes entre los que tengas guardados están activos desde la pantalla de configuración.</string>
+    <string name="urlconfig_apply_title">Importar proyecto</string>
+    <string name="urlconfig_apply_message">¿Querés guardar y seleccionar el proyecto «%1$s» como predeterminado en tu dispositivo?</string>
+    <string name="urlconfig_apply_message_overwrite">Cuidado: al hacerlo se sobrescribirá el proyecto con el mismo nombre</string>
+    <string name="urlconfig_switch_hint">Podés elegir qué proyectos entre los que tengas guardados están activos desde la pantalla de configuración.</string>
     <string name="quest_bicycle_parking_type_two_tier">Bicicletero de dos niveles</string>
     <string name="user_profile_current_week_title">En los últimos 7 días</string>
     <string name="user_profile_dates_mapped">Días en los que completaste algún dato</string>
     <string name="quest_cycleway_value_advisory_lane">carril-bici sugerido</string>
-    <string name="urlconfig_scan_qr_code_again2">Tras instalar la aplicación, escaneá el código QR o hacé clic en &lt;a href="%1$s"&gt;este enlace&lt;/a&gt; para importar el preajuste compartido.</string>
+    <string name="urlconfig_scan_qr_code_again2">Tras instalar la aplicación, escaneá el código QR o hacé clic en &lt;a href="%1$s"&gt;este enlace&lt;/a&gt; para importar el proyecto compartido.</string>
     <string name="confirmation_replace_shop_title">¿El negocio cambió?</string>
     <string name="confirmation_replace_shop_message">En ese caso el horario de atención, la información de contacto y otras cosas también habrán cambiado.</string>
     <string name="confirmation_replace_shop_yes">Cambió</string>

@@ -44,6 +44,8 @@ inline fun <reified I> ItemSelectQuestForm(
     favoriteKey: String? = null,
     title: String = stringResource(LocalQuestType.current!!.title),
     noinline otherAnswers: @Composable (() -> List<AnswerItem>) = { emptyList() },
+    // Calle Completa: muestra el botón de cámara con IA simulada
+    iaSimulada: Boolean = false,
     preferences: Preferences = koinInject()
 ) {
     val reorderedItems = remember(items, itemsPerRow, favoriteKey) {
@@ -77,6 +79,12 @@ inline fun <reified I> ItemSelectQuestForm(
                 LocalTextStyle provides MaterialTheme.typography.body2
             ) {
                 Text(stringResource(Res.string.quest_roofShape_select_one))
+            }
+            if (iaSimulada) {
+                co.org.ac3.callecompleta.BotonIaSimulada(
+                    opciones = reorderedItems,
+                    onSugerencia = { selectedItem = it },
+                )
             }
             ItemSelectGrid(
                 columns = SimpleGridCells.Fixed(itemsPerRow),

@@ -24,6 +24,14 @@ Las modificaciones de este repositorio (código, textos, traducciones e ícono) 
 - **Idioma:** la primera vez queda en español aunque el teléfono esté en otro idioma (`Preferences.kt`); después se puede cambiar en Ajustes. La opción de idioma lleva un globo (`ic_language_24.xml`, de Material Icons, Apache 2.0).
 - **Mapa:** los bolardos y demás barreras puntuales se dibujan más pequeños y más claros (`MapStyle.kt`, `MapColors.kt`).
 - **Inicio de sesión:** se pide desde la primera respuesta sin subir, no desde la tercera (`MainViewModelImpl.kt`).
+- **Tema claro por defecto** (`Preferences.kt`).
+- **Aviso de respuestas sin subir:** franja sobre el mapa mientras haya respuestas sin publicar y no se haya iniciado sesión; la estrella se atenúa mientras haya algo sin publicar (`MainScreenControls.kt`, `StarsCounter.kt`).
+- **IA simulada (solo para pruebas):** en la pregunta de superficie de la vía hay un botón de cámara. La foto no se analiza ni se envía: se borra enseguida y la sugerencia es al azar; la persona siempre confirma (`co/org/ac3/callecompleta/BotonIaSimulada.kt`).
+- **Logo de AC3** en la bienvenida y en «Acerca de» (`LogoAc3.kt`). Viene de https://github.com/ac3colombia/marca. Es marca de AC3 y **no** está cubierto por la licencia GPL del código.
+- **Eventos cercanos de OSM:** a 30 km y hasta con tres meses de anticipación.
+- **Estadísticas:** se apagó la consulta al servidor de StreetComplete, que no es público para otras apps.
+- **«Proyectos»:** en español, los «preajustes» se llaman «proyectos» (solo el texto).
+- **Reportes:** enlace a los issues de este repositorio en «Acerca de».
 - **Créditos:** aviso «Basada en StreetComplete» en la bienvenida y en «Acerca de». Los créditos originales no se tocan.
 - **Inicio de sesión:** registro OAuth 2 propio en openstreetmap.org, con la cuenta de OSM Colombia (cliente público, redirección `callecompleta://oauth`).
 - **Ediciones en OSM:** comentario en español (`ComentariosChangeset.kt`), hashtags `#CalleCompleta` y `#AC3` en el comentario y en la etiqueta `hashtags`, `created_by=CalleCompleta <versión>` y la clave `CalleCompleta:quest_type`.

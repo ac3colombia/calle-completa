@@ -1,6 +1,7 @@
 package de.westnordost.streetcomplete.data.user
 
 import de.westnordost.streetcomplete.data.osmnotes.AvatarsDownloader
+import de.westnordost.streetcomplete.ApplicationConstants
 import de.westnordost.streetcomplete.data.user.statistics.StatisticsApiClient
 import de.westnordost.streetcomplete.data.user.statistics.StatisticsController
 import de.westnordost.streetcomplete.util.Listeners
@@ -62,6 +63,9 @@ class UserUpdater(
     }
 
     private fun updateStatistics(userId: Long) = coroutineScope.launch(Dispatchers.IO) {
+        // Calle Completa: el servidor de estadísticas de StreetComplete no es público para otras
+        // apps (responde 403). No se consulta hasta tener un servicio propio.
+        if (!ApplicationConstants.STATISTICS_BACKEND_ENABLED) return@launch
         try {
             val statistics = statisticsApiClient.get(userId)
             statisticsController.updateAll(statistics)

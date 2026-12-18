@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.absolutePadding
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.material.MaterialTheme
 import androidx.compose.material.Text
 import androidx.compose.runtime.Composable
@@ -211,6 +212,9 @@ private fun IntroTutorialStep0Text() {
         style = MaterialTheme.typography.body2,
         textAlign = TextAlign.Center,
         modifier = Modifier.padding(top = 24.dp)
+    )
+    co.org.ac3.callecompleta.LogoAc3(
+        modifier = Modifier.padding(top = 16.dp).width(220.dp)
     )
 }
 

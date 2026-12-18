@@ -1,5 +1,11 @@
 package de.westnordost.streetcomplete.screens.main.controls
 
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.Surface
+import androidx.compose.material.Text
+import de.westnordost.streetcomplete.resources.Res
+import de.westnordost.streetcomplete.resources.ac3_unsynced_banner
+import org.jetbrains.compose.resources.stringResource
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -54,6 +60,12 @@ fun MainScreenControls(
     onSelectOverlay: (Overlay?) -> Unit,
     // Null once the tutorial is completed; the button then opens the overlay dropdown.
     onShowOverlaysTutorial: (() -> Unit)?,
+
+    // Calle Completa: respuestas que todavía no están publicadas, y cuántas de ellas no se
+    // pueden subir porque no se ha iniciado sesión (muestra un aviso sobre el mapa)
+    pendingEdits: Int,
+    pendingEditsNotLoggedIn: Int,
+    onClickLoginBanner: () -> Unit,
 
     // main menu button
     shownUnsyncedEdits: Int,
@@ -120,8 +132,29 @@ fun MainScreenControls(
                             .defaultMinSize(minWidth = 96.dp)
                             .clickable(null, null, onClick = onToggleShowStarsCurrentWeek),
                         isCurrentWeek = isShowingStarsCurrentWeek,
-                        showProgress = isUploadingOrDownloading
+                        showProgress = isUploadingOrDownloading,
+                        isPending = pendingEdits > 0
                     )
+                }
+
+                // Calle Completa: aviso fijo mientras haya respuestas sin subir y no haya sesión
+                if (pendingEditsNotLoggedIn > 0) {
+                    Surface(
+                        modifier = Modifier
+                            .align(Alignment.TopCenter)
+                            .padding(start = 16.dp, end = 16.dp, top = 64.dp)
+                            .clickable(onClick = onClickLoginBanner),
+                        shape = RoundedCornerShape(8.dp),
+                        color = MaterialTheme.colors.secondary,
+                        contentColor = MaterialTheme.colors.onSecondary,
+                        elevation = 4.dp,
+                    ) {
+                        Text(
+                            text = stringResource(Res.string.ac3_unsynced_banner, pendingEditsNotLoggedIn),
+                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
+                            style = MaterialTheme.typography.body2,
+                        )
+                    }
                 }
 
                 // top-end controls

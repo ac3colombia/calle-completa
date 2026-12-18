@@ -31,6 +31,8 @@ fun StarsCounter(
     modifier: Modifier = Modifier,
     isCurrentWeek: Boolean = false,
     showProgress: Boolean = false,
+    // Calle Completa: estrella atenuada mientras haya respuestas que aún no están publicadas
+    isPending: Boolean = false,
 ) {
     val surfaceColor = MaterialTheme.colors.surface
     val haloColor = LocalElevationOverlay.current?.apply(surfaceColor, 4.dp) ?: surfaceColor
@@ -58,7 +60,7 @@ fun StarsCounter(
             Icon(
                 painter = painterResource(Res.drawable.ic_star_32),
                 contentDescription = null,
-                tint = contentColorFor(surfaceColor)
+                tint = contentColorFor(surfaceColor).copy(alpha = if (isPending) 0.35f else 1f)
             )
         }
 

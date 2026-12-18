@@ -812,7 +812,7 @@ Los datos se actualizan cada %1$s días y los datos sin utilizar se eliminan aut
     <string name="about_title_faq">Preguntas frecuentes</string>
     <string name="quest_buildingLevels_title2">¿Cuántas plantas o pisos tiene este edificio? Contando desde el suelo.</string>
     <string name="quest_buildingLevels_title_buildingPart2">¿Cuántas plantas o pisos tiene esta parte de edificio? Contando desde el suelo.</string>
-    <string name="pref_subtitle_quests_preset_name">Preajuste: %1$s</string>
+    <string name="pref_subtitle_quests_preset_name">Proyecto: %1$s</string>
     <string name="default_disabled_msg_roofShape">Este tipo de tarea viene desactivada de serie porque las formas de los tejados no se ven muy bien a nivel de calle, estas tareas suelen llevar mucho rato y es mejor hacerlo desde casa con la imagen por satélite en una pantalla grande.</string>
     <string name="quest_religion_animist">Animismo</string>
     <string name="quest_construction_steps_title">¿Se han completado estos pasos?</string>
@@ -821,7 +821,7 @@ Los datos se actualizan cada %1$s días y los datos sin utilizar se eliminan aut
     <string name="quest_buildingType_allotment_house">Casa o caseta de aperos</string>
     <string name="quest_buildingType_grandstand">Gradas o tribunas</string>
     <string name="action_search">Buscar</string>
-    <string name="action_manage_presets">Administrar preajustes</string>
+    <string name="action_manage_presets">Administrar proyectos</string>
     <string name="team_mode_team_size_label2">¿Cuántos vais a mapear? Pon el mismo número en el teléfono de cada integrante.</string>
     <string name="team_mode_choose_color2">Lo siguiente es que cada persona elija un color distinto, elige el tuyo:</string>
     <string name="link_organic_maps_description">Aplicación de mapas sin conexión para viajeros, montañeros y ciclistas</string>
@@ -835,11 +835,11 @@ Los datos se actualizan cada %1$s días y los datos sin utilizar se eliminan aut
     <string name="quest_selection_hint_message">Lo importante es pasarlo bien;
 
 si te parece que hay muchas tareas siempre puedes ajustar lo que se ve en el mapa y en qué orden, mira los ajustes.</string>
-    <string name="quest_presets_preset_add">Añadir preajuste</string>
-    <string name="quest_presets_preset_name">Nombre del preajuste</string>
+    <string name="quest_presets_preset_add">Añadir proyecto</string>
+    <string name="quest_presets_preset_name">Nombre del proyecto</string>
     <string name="quest_presets_default_name">De serie</string>
     <string name="quest_presets_selected">Elegido</string>
-    <string name="quest_presets_delete_message">¿Quieres borrar el preajuste «%1$s»? La selección de las tareas elegidas y su orden se perderán.</string>
+    <string name="quest_presets_delete_message">¿Quieres borrar el proyecto «%1$s»? La selección de las tareas elegidas y su orden se perderán.</string>
     <string name="notification_syncing">Sincronizando datos…</string>
     <string name="notification_channel_sync">Sincronizar datos</string>
     <string name="quest_board_type_sport">Deporte, Ejercicios</string>
@@ -1129,18 +1129,18 @@ También puedes dejar una nota (con foto).</string>
     <string name="quest_presets_rename">Renombrar</string>
     <string name="quest_presets_share">Compartir</string>
     <string name="quest_presets_delete">Borrar</string>
-    <string name="urlconfig_qr_code_description">Comparte este código QR con otras personas para pasarles tus preajustes.</string>
+    <string name="urlconfig_qr_code_description">Comparte este código QR con otras personas para pasarles tus proyectos.</string>
     <string name="urlconfig_as_url">O comparte la dirección URL:</string>
     <string name="urlconfig_url_copied">Se ha copiado la dirección URL al portapapeles</string>
-    <string name="urlconfig_apply_title">Importar preajuste</string>
-    <string name="urlconfig_apply_message">¿Quieres guardar y seleccionar el preajuste «%1$s» como predeterminado en tu dispositivo?</string>
-    <string name="urlconfig_apply_message_overwrite">Cuidado: al hacerlo se sobrescribirá el preajuste con el mismo nombre</string>
-    <string name="urlconfig_switch_hint">Puedes elegir qué preajustes entre los que tengas guardados están activos desde la pantalla de configuración.</string>
+    <string name="urlconfig_apply_title">Importar proyecto</string>
+    <string name="urlconfig_apply_message">¿Quieres guardar y seleccionar el proyecto «%1$s» como predeterminado en tu dispositivo?</string>
+    <string name="urlconfig_apply_message_overwrite">Cuidado: al hacerlo se sobrescribirá el proyecto con el mismo nombre</string>
+    <string name="urlconfig_switch_hint">Puedes elegir qué proyectos entre los que tengas guardados están activos desde la pantalla de configuración.</string>
     <string name="quest_bicycle_parking_type_two_tier">Aparcabicicletas de dos niveles</string>
     <string name="user_profile_current_week_title">En los últimos 7 días</string>
     <string name="user_profile_dates_mapped">Días en los que has rellenado algún dato</string>
     <string name="quest_cycleway_value_advisory_lane">carril donde las bicis tienen prioridad</string>
-    <string name="urlconfig_scan_qr_code_again2">Tras instalar la aplicación, escanea el código QR o haz clic en &lt;a href="%1$s"&gt;este enlace&lt;/a&gt; para importar el preajuste compartido.</string>
+    <string name="urlconfig_scan_qr_code_again2">Tras instalar la aplicación, escanea el código QR o haz clic en &lt;a href="%1$s"&gt;este enlace&lt;/a&gt; para importar el proyecto compartido.</string>
     <string name="confirmation_replace_shop_title">¿El negocio ha cambiado?</string>
     <string name="confirmation_replace_shop_message">En ese caso el horario de apertura, la información de contacto, y otras cosas también habrán cambiado.</string>
     <string name="confirmation_replace_shop_yes">Ha cambiado</string>
@@ -1531,4 +1531,10 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <!-- Calle Completa (AC3) -->
     <string name="ac3_based_on_title">Basada en StreetComplete</string>
     <string name="ac3_based_on">Calle Completa es una versión modificada de StreetComplete, de Tobias Zwick y colaboradores. Modificada por AC3, capítulo de OpenStreetMap en Colombia.</string>
+    <string name="ac3_ai_button">Tomar foto: sugerencia de la IA (simulada)</string>
+    <string name="ac3_ai_thinking">Analizando…</string>
+    <string name="ac3_ai_simulated_note">Sugerencia simulada: esta versión de prueba todavía no analiza la foto, y la foto se borró del teléfono. Revisa la respuesta y confírmala o cámbiala.</string>
+    <string name="ac3_unsynced_banner">Respuestas sin subir: %1$d. Toca aquí para iniciar sesión y publicarlas.</string>
+    <string name="ac3_about_logo_note">Una app de AC3, capítulo de OpenStreetMap en Colombia. El logo de AC3 es marca de la asociación y no está cubierto por la licencia libre del código.</string>
+    <string name="ac3_report_github">Reportar en GitHub (público)</string>
 </resources>

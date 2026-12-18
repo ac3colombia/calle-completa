@@ -92,9 +92,12 @@ object ApplicationConstants {
     const val ERROR_REPORTS_EMAIL = "contacto@ac3.org.co"
 
     // ~distance of city center to outer suburbs / about 1 hour drive
-    const val CALENDAR_EVENT_MAX_DISTANCE = 35000 // m
+    /** Calle Completa: sin servicio propio de estadísticas todavía */
+    const val STATISTICS_BACKEND_ENABLED = false
 
-    val CALENDAR_EVENT_MAX_IN_ADVANCE_NOTIFICATION = 31.days
+    const val CALENDAR_EVENT_MAX_DISTANCE = 30000 // m (Calle Completa: 30 km)
+
+    val CALENDAR_EVENT_MAX_IN_ADVANCE_NOTIFICATION = 92.days // Calle Completa: tres meses
 
     /** Which relation types to drop already during download, before persisting. This is a
      *  performance improvement. Working properly with relations means we have to have it as
