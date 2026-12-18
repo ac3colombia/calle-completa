@@ -313,8 +313,10 @@ class MainViewModelImpl(
             isConnected &&
             !userLoginSource.isLoggedIn &&
             prefs.autosync != Autosync.OFF &&
-            // new users should not be immediately pestered to login after each change (#1446)
-            unsyncedChangesCountSource.getCount() >= 3 &&
+            // Calle Completa: se pide iniciar sesión desde la primera respuesta (el original
+            // espera a la tercera, #1446), porque en las jornadas mucha gente respondía y
+            // nunca subía sus cambios
+            unsyncedChangesCountSource.getCount() >= 1 &&
             !alreadyRequestedLogin
         ) {
             isRequestingLogin.value = true
