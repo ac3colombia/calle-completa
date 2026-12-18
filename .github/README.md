@@ -26,7 +26,7 @@ Las modificaciones de este repositorio (código, textos, traducciones e ícono) 
 - **Inicio de sesión:** se pide desde la primera respuesta sin subir, no desde la tercera (`MainViewModelImpl.kt`).
 - **Créditos:** aviso «Basada en StreetComplete» en la bienvenida y en «Acerca de». Los créditos originales no se tocan.
 - **Inicio de sesión:** registro OAuth 2 propio en openstreetmap.org, con la cuenta de OSM Colombia (cliente público, redirección `callecompleta://oauth`).
-- **Ediciones en OSM:** comentario en español (`ComentariosChangeset.kt`), hashtag `#CalleCompleta` en el comentario y en la etiqueta `hashtags`, `created_by=CalleCompleta <versión>` y la clave `CalleCompleta:quest_type`.
+- **Ediciones en OSM:** comentario en español (`ComentariosChangeset.kt`), hashtags `#CalleCompleta` y `#AC3` en el comentario y en la etiqueta `hashtags`, `created_by=CalleCompleta <versión>` y la clave `CalleCompleta:quest_type`.
 - **Errores y comentarios:** van a contacto@ac3.org.co, no a los autores originales.
 
 Para ver la lista exacta de archivos: `git diff --stat master...calle-completa`

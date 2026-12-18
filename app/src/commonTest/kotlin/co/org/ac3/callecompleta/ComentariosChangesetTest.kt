@@ -18,7 +18,7 @@ class ComentariosChangesetTest {
     }
 
     @Test fun `caben en una etiqueta de OSM con el hashtag`() {
-        val extra = ApplicationConstants.HASHTAG.length + 1
+        val extra = ApplicationConstants.HASHTAGS.joinToString(" ").length + 1
         assertTrue(COMENTARIOS.values.all {
             it.length + extra <= ApplicationConstants.MAX_OSM_TAG_VALUE_LENGTH
         })

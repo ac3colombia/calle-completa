@@ -56,8 +56,8 @@ class OpenChangesetsManager(
 
     private fun createChangesetTags(type: ElementEditType, source: String) =
         mapOf(
-            "comment" to comentarioEnEspanol(type.changesetComment) + " " + ApplicationConstants.HASHTAG,
-            "hashtags" to ApplicationConstants.HASHTAG,
+            "comment" to comentarioEnEspanol(type.changesetComment) + " " + ApplicationConstants.HASHTAGS.joinToString(" "),
+            "hashtags" to ApplicationConstants.HASHTAGS.joinToString(";"),
             "created_by" to ApplicationConstants.USER_AGENT,
             "locale" to Locale.current.toLanguageTag(),
             ApplicationConstants.QUESTTYPE_TAG_KEY to type.name,
