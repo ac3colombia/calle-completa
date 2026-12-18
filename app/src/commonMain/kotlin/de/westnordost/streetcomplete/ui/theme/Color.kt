@@ -49,22 +49,25 @@ val Color.Companion.Location get() = Color(0xff536dfe)
 val Color.Companion.GeometryMarker get() = Color(0xffD140D0)
 val Color.Companion.Recording get() = Color(0xfffe1616)
 
+// Calle Completa: colores de la identidad de AC3 (azul #001487, coral #FF6B5D, noche #000B45).
+// El coral de marca no contrasta lo suficiente con el blanco, por eso en el tema claro se usa un
+// tono más oscuro, y en el oscuro un azul claro en lugar del azul de marca.
 val LightColors = lightColors(
-    primary = Color(0xff3F51B5), // indigo 500
-    primaryVariant = Color(0xff3949AB), // indigo 600
-    secondary = Color(0xffF44336), // red 500
-    secondaryVariant = Color(0xffE53935), // red 600
+    primary = Color(0xff001487), // azul AC3
+    primaryVariant = Color(0xff000B45), // noche AC3
+    secondary = Color(0xffD63F31), // coral AC3 oscurecido
+    secondaryVariant = Color(0xffB83226),
     onPrimary = Color.White,
     onSecondary = Color.White
 )
 
 val DarkColors = darkColors(
-    primary = Color(0xff03A9F4), // light blue 500
-    primaryVariant = Color(0xff039BE5), // light blue 600
-    secondary = Color(0xffFF5722), // deep orange 500
-    secondaryVariant = Color(0xffF4511E), // deep orange 600
-    onPrimary = Color.White,
-    onSecondary = Color.White
+    primary = Color(0xff9DACF2), // azul AC3 aclarado
+    primaryVariant = Color(0xffB4BEE6),
+    secondary = Color(0xffFF6B5D), // coral AC3
+    secondaryVariant = Color(0xffFF8A7E),
+    onPrimary = Color(0xff000B45),
+    onSecondary = Color(0xff000B45)
 )
 
 val Colors.divider @ReadOnlyComposable @Composable get() =

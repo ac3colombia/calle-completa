@@ -31,6 +31,17 @@ class Preferences(prefs: ObservableSettings) {
     // with polymorphism
     private val json = Json { useArrayPolymorphism = true }
 
+    init {
+        // Calle Completa: la primera vez, la app queda en español aunque el teléfono esté en otro
+        // idioma. Se hace una sola vez para que después se pueda escoger "idioma del sistema".
+        if (!this.prefs.getBoolean(AC3_DEFAULT_LANGUAGE_APPLIED, false)) {
+            if (this.prefs.getStringOrNull(LANGUAGE_SELECT) == null) {
+                this.prefs.putString(LANGUAGE_SELECT, AC3_DEFAULT_LANGUAGE)
+            }
+            this.prefs.putBoolean(AC3_DEFAULT_LANGUAGE_APPLIED, true)
+        }
+    }
+
     // application settings
     var locale: Locale?
         set(value) { prefs.putStringOrNull(LANGUAGE_SELECT, value?.toLanguageTag()) }
@@ -261,6 +272,8 @@ class Preferences(prefs: ObservableSettings) {
         private const val SHOW_ZOOM_BUTTONS = "display.zoomButtons"
         private const val THEME_SELECT = "theme.select"
         private const val LANGUAGE_SELECT = "language.select"
+        private const val AC3_DEFAULT_LANGUAGE = "es"
+        private const val AC3_DEFAULT_LANGUAGE_APPLIED = "ac3.defaultLanguageApplied"
         private const val RESURVEY_INTERVALS = "quests.resurveyIntervals"
 
         // login and user

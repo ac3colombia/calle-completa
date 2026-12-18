@@ -179,6 +179,8 @@ fun SettingsScreen(
                     name = stringResource(Res.string.pref_title_language_select2),
                     onClick = onClickLocaleSelection,
                 ) {
+                    // Calle Completa: globo para reconocer la opción sin entender el idioma
+                    Icon(painterResource(Res.drawable.ic_language_24), null)
                     Text(
                         text = selectedLocale?.let { it.getDisplayName(it) ?: it.toLanguageTag() }
                             ?: stringResource(Res.string.language_default),
