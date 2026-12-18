@@ -22,6 +22,7 @@ Las modificaciones de este repositorio (código, textos, traducciones e ícono) 
 - **Identidad:** nombre «Calle Completa», identificador `co.org.ac3.callecompleta` e ícono propio (`res/graphics/calle completa/`).
 - **Colores:** los de AC3 (azul, coral y noche) en `ui/theme/Color.kt`, ajustados para que el texto tenga buen contraste en tema claro y oscuro.
 - **Idioma:** la primera vez queda en español aunque el teléfono esté en otro idioma (`Preferences.kt`); después se puede cambiar en Ajustes. La opción de idioma lleva un globo (`ic_language_24.xml`, de Material Icons, Apache 2.0).
+- **Mapa:** los bolardos y demás barreras puntuales se dibujan más pequeños y más claros (`MapStyle.kt`, `MapColors.kt`).
 - **Créditos:** aviso «Basada en StreetComplete» en la bienvenida y en «Acerca de». Los créditos originales no se tocan.
 - **Inicio de sesión:** registro OAuth 2 propio en openstreetmap.org, con la cuenta de OSM Colombia (cliente público, redirección `callecompleta://oauth`).
 - **Ediciones en OSM:** comentario en español (`ComentariosChangeset.kt`), hashtag `#CalleCompleta` en el comentario y en la etiqueta `hashtags`, `created_by=CalleCompleta <versión>` y la clave `CalleCompleta:quest_type`.

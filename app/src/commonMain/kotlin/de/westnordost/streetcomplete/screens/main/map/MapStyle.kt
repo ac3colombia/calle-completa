@@ -437,7 +437,9 @@ private fun BarriersLayers(source: VectorSource, colors: MapColors) {
         minZoom = 17f,
         filter = feature.isPoint(),
         color = const(colors.pointBarrier),
-        radius = byZoom(17 to 2.dp, 24 to 256.dp),
+        // Calle Completa: un tercio del tamaño original; de cerca los bolardos se veían enormes
+        // y se confundían con marcadores
+        radius = byZoom(17 to 0.7.dp, 24 to 90.dp),
     )
 }
 
