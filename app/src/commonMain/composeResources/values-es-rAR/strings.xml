@@ -837,7 +837,7 @@ Los datos se actualizan cada %1$s días y los datos sin utilizar se eliminan aut
 Si te abruma la cantidad de misiones, podés ajustar cuáles se muestran y en qué orden desde la configuración.</string>
     <string name="quest_presets_preset_add">Agregar proyecto</string>
     <string name="quest_presets_preset_name">Nombre del proyecto</string>
-    <string name="quest_presets_default_name">Predeterminado</string>
+    <string name="quest_presets_default_name">Sin proyecto</string>
     <string name="quest_presets_selected">Elegido</string>
     <string name="quest_presets_delete_message">¿Querés borrar el proyecto «%1$s»? La selección de las tareas elegidas y su orden se perderán.</string>
     <string name="notification_syncing">Sincronizando datos…</string>

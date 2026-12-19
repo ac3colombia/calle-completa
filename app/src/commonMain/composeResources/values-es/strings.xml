@@ -296,7 +296,7 @@ Si no hay señales en la parte seleccionada se utilizarán los límites de veloc
     <string name="quest_carWashType_selfService">Autoservicio</string>
     <string name="quest_carWashType_service">El personal limpia el vehículo</string>
     <string name="enable_quest_confirmation_title">¿Quieres activar este tipo de tarea?</string>
-    <string name="default_disabled_msg_go_inside">Este tipo de tarea está desactivada de serie porque probablemente tengas que entrar dentro para responderla.</string>
+    <string name="default_disabled_msg_go_inside">Este tipo de tarea está desactivada por defecto porque probablemente tengas que entrar dentro para responderla.</string>
     <string name="quest_housenumber_conscription_number">Número de «conscripción»</string>
     <string name="quest_housenumber_street_number_optional">Número de «orientación» (opcional)</string>
     <string name="quest_cycleway_answer_contraflow_cycleway">El carril bici va en ambos sentidos…</string>
@@ -731,7 +731,7 @@ Si hay carriles solo para autobuses deja una nota en vez de responder.</string>
     <string name="quest_shop_gone_title">¿Que hay ahora aquí en su lugar?</string>
     <string name="quest_shop_gone_vacant_answer">Está libre</string>
     <string name="quest_shop_gone_replaced_answer">Es un(a)…</string>
-    <string name="default_disabled_msg_go_inside_regional_warning">Este tipo de tarea está desactivada de serie porque no es útil en algunas regiones y seguramente tengas que entrar en el sitio para encontrar la información y responder bien a las preguntas.</string>
+    <string name="default_disabled_msg_go_inside_regional_warning">Este tipo de tarea está desactivada por defecto porque no es útil en algunas regiones y seguramente tengas que entrar en el sitio para encontrar la información y responder bien a las preguntas.</string>
     <string name="quest_dietType_explanation_kosher">Los productos kosher tienen que prepararse de una forma especial, hay agencias kashrut que los certifican y los marcan como tales.</string>
     <string name="quest_cycleway_answer_no_bicycle_infrastructure">Aquí no hay ningún carril bici</string>
     <string name="quest_construction_completed_at_known_date">Estará terminado en la fecha…</string>
@@ -813,7 +813,7 @@ Los datos se actualizan cada %1$s días y los datos sin utilizar se eliminan aut
     <string name="quest_buildingLevels_title2">¿Cuántas plantas o pisos tiene este edificio? Contando desde el suelo.</string>
     <string name="quest_buildingLevels_title_buildingPart2">¿Cuántas plantas o pisos tiene esta parte de edificio? Contando desde el suelo.</string>
     <string name="pref_subtitle_quests_preset_name">Proyecto: %1$s</string>
-    <string name="default_disabled_msg_roofShape">Este tipo de tarea viene desactivada de serie porque las formas de los tejados no se ven muy bien a nivel de calle, estas tareas suelen llevar mucho rato y es mejor hacerlo desde casa con la imagen por satélite en una pantalla grande.</string>
+    <string name="default_disabled_msg_roofShape">Este tipo de tarea viene desactivada por defecto porque las formas de los tejados no se ven muy bien a nivel de calle, estas tareas suelen llevar mucho rato y es mejor hacerlo desde casa con la imagen por satélite en una pantalla grande.</string>
     <string name="quest_religion_animist">Animismo</string>
     <string name="quest_construction_steps_title">¿Se han completado estos pasos?</string>
     <string name="pref_quests_deselect_all">¿Quieres deseleccionar todas las tareas?</string>
@@ -837,7 +837,7 @@ Los datos se actualizan cada %1$s días y los datos sin utilizar se eliminan aut
 si te parece que hay muchas tareas siempre puedes ajustar lo que se ve en el mapa y en qué orden, mira los ajustes.</string>
     <string name="quest_presets_preset_add">Añadir proyecto</string>
     <string name="quest_presets_preset_name">Nombre del proyecto</string>
-    <string name="quest_presets_default_name">De serie</string>
+    <string name="quest_presets_default_name">Sin proyecto</string>
     <string name="quest_presets_selected">Elegido</string>
     <string name="quest_presets_delete_message">¿Quieres borrar el proyecto «%1$s»? La selección de las tareas elegidas y su orden se perderán.</string>
     <string name="notification_syncing">Sincronizando datos…</string>
@@ -1300,7 +1300,7 @@ La planta de arriba cuenta como «tejado» si el tejado tiene ventanas. Por lo q
     <string name="pref_category_quests">Tareas</string>
     <string name="pref_title_language_select2">Idioma</string>
     <string name="pref_title_resurvey_intervals_summary">La frecuencia con la que te pedimos que confirmes si los datos sobre el terreno están actualizados.</string>
-    <string name="questList_disabled_by_default">Desactivado de serie</string>
+    <string name="questList_disabled_by_default">Desactivado por defecto</string>
     <string name="action_manage_presets_summary">Elige el nombre para el grupo de tareas seleccionado abajo.</string>
     <string name="quest_multiselect_hint">Marca todos los que creas que sean ciertos:</string>
     <string name="quest_barrier_opening_width_gate">¿Cuál es la anchura real para cruzar?</string>
