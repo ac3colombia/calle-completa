@@ -1530,7 +1530,7 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <string name="quest_level_hint">Los lugares que están al mismo nivel aparecen resaltados, compáralos con lo que te rodea para encontrar el nivel correcto. Echa un vistazo a varios niveles y lo entenderás.</string>
     <!-- Calle Completa (AC3) -->
     <string name="ac3_based_on_title">Basada en StreetComplete</string>
-    <string name="ac3_based_on">Calle Completa es una versión modificada de StreetComplete, de Tobias Zwick y colaboradores. Modificada por AC3, capítulo de OpenStreetMap en Colombia.</string>
+    <string name="ac3_based_on">Calle Completa es una versión modificada de StreetComplete, de Tobias Zwick y colaboradores. Modificada por AC3, capítulo de OpenStreetMap en Colombia, con apoyo de Rumbo Digital.</string>
     <string name="ac3_ai_button">Tomar foto: sugerencia de la IA (simulada)</string>
     <string name="ac3_ai_thinking">Analizando…</string>
     <string name="ac3_ai_simulated_note">Sugerencia simulada: esta versión de prueba todavía no analiza la foto, y la foto se borró del teléfono. Revisa la respuesta y confírmala o cámbiala.</string>

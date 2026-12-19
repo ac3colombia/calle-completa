@@ -1495,5 +1495,5 @@ De lo contrario, podés descargar otro teclado en la tienda de aplicaciones. En 
     <string name="quest_vending_machine_type">¿Qué tipo de máquina expendedora es esta?</string>
     <!-- Calle Completa (AC3) -->
     <string name="ac3_based_on_title">Basada en StreetComplete</string>
-    <string name="ac3_based_on">Calle Completa es una versión modificada de StreetComplete, de Tobias Zwick y colaboradores. Modificada por AC3, capítulo de OpenStreetMap en Colombia.</string>
+    <string name="ac3_based_on">Calle Completa es una versión modificada de StreetComplete, de Tobias Zwick y colaboradores. Modificada por AC3, capítulo de OpenStreetMap en Colombia, con apoyo de Rumbo Digital.</string>
 </resources>

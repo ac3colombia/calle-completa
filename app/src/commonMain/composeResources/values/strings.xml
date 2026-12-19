@@ -1919,7 +1919,7 @@
     <string name="overlay_mtb_scale_6_description">Dangerous and impassable terrain, not suitable for mountain biking.</string>
     <!-- Calle Completa (AC3) -->
     <string name="ac3_based_on_title">Based on StreetComplete</string>
-    <string name="ac3_based_on">Calle Completa is a modified version of StreetComplete, by Tobias Zwick and contributors. Modified by AC3, the OpenStreetMap chapter in Colombia.</string>
+    <string name="ac3_based_on">Calle Completa is a modified version of StreetComplete, by Tobias Zwick and contributors. Modified by AC3, the OpenStreetMap chapter in Colombia, with support from Rumbo Digital.</string>
     <string name="ac3_ai_button">Take photo: AI suggestion (simulated)</string>
     <string name="ac3_ai_thinking">Analyzing…</string>
     <string name="ac3_ai_simulated_note">Simulated suggestion: this test version does not analyze the photo yet, and the photo was deleted from your phone. Check the answer and confirm it or change it.</string>
