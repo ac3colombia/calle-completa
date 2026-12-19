@@ -28,6 +28,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.text.intl.Locale
 import androidx.compose.ui.tooling.preview.Preview
 import de.westnordost.streetcomplete.ApplicationConstants
 import de.westnordost.streetcomplete.BuildConfig
@@ -39,6 +40,8 @@ import de.westnordost.streetcomplete.ui.common.settings.Preference
 import de.westnordost.streetcomplete.ui.common.settings.PreferenceCategory
 import de.westnordost.streetcomplete.ui.ktx.scrollbar
 import de.westnordost.streetcomplete.ui.ktx.tryOpenUri
+import de.westnordost.streetcomplete.util.error_reporting.ReportLinks
+import de.westnordost.streetcomplete.util.error_reporting.getDeviceSystemInfo
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
 
@@ -141,13 +144,27 @@ fun AboutScreen(
 
                 Preference(
                     name = stringResource(Res.string.about_title_report_error),
-                    onClick = { uriHandler.tryOpenUri("mailto:" + ApplicationConstants.ERROR_REPORTS_EMAIL) },
+                    onClick = {
+                        uriHandler.tryOpenUri(ReportLinks.mailto(
+                            ApplicationConstants.ERROR_REPORTS_EMAIL,
+                            BuildConfig.VERSION_NAME,
+                            getDeviceSystemInfo(),
+                            Locale.current.toLanguageTag(),
+                        ))
+                    },
                 ) { OpenInBrowserIcon() }
 
                 // Calle Completa: los reportes en GitHub son públicos
                 Preference(
                     name = stringResource(Res.string.ac3_report_github),
-                    onClick = { uriHandler.tryOpenUri(ApplicationConstants.PROJECT_URL + "/issues") },
+                    onClick = {
+                        uriHandler.tryOpenUri(ReportLinks.githubIssue(
+                            ApplicationConstants.REPORTS_URL,
+                            BuildConfig.VERSION_NAME,
+                            getDeviceSystemInfo(),
+                            Locale.current.toLanguageTag(),
+                        ))
+                    },
                 ) { OpenInBrowserIcon() }
 
                 Preference(
