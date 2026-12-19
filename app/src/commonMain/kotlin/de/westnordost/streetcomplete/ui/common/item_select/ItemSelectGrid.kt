@@ -6,6 +6,7 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.unit.dp
 import com.cheonjaeung.compose.grid.SimpleGridCells
 import com.cheonjaeung.compose.grid.VerticalGrid
@@ -32,7 +33,9 @@ fun <I> ItemSelectGrid(
             Box(
                 modifier = Modifier
                     .selectionFrame(isSelected)
-                    .selectable(isSelected) { onSelect(if (isSelected) null else item) },
+                    .selectable(isSelected) { onSelect(if (isSelected) null else item) }
+                    // Calle Completa: dim the items not chosen so that the chosen one stands out
+                    .alpha(if (selectedItem != null && !isSelected) 0.4f else 1f),
                 contentAlignment = Alignment.Center,
             ) {
                 itemContent(item)
