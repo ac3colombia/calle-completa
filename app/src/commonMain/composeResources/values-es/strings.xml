@@ -662,9 +662,9 @@ Ten en cuenta que esta aplicación solo pide el número de portal de un edificio
     <string name="quest_openingHours_add_off_days">Añadir días libres</string>
     <string name="quest_openingHours_off_day">Día libre</string>
     <string name="pref_title_resurvey_intervals">Repreguntar para mantener los datos al día</string>
-    <string name="resurvey_intervals_less_often">Repreguntar con menos frecuencia</string>
-    <string name="resurvey_intervals_default">Frecuencia normal</string>
-    <string name="resurvey_intervals_more_often">Repreguntar con más frecuencia</string>
+    <string name="resurvey_intervals_less_often">El doble de tiempo</string>
+    <string name="resurvey_intervals_default">Normal</string>
+    <string name="resurvey_intervals_more_often">La mitad del tiempo</string>
     <string name="about_title_translate">Ayuda con la traducción</string>
     <string name="about_description_translate">%1$s está traducido al %2$d%</string>
     <string name="quest_oneway2_title">¿Es una calle de sentido único? ¿En qué dirección?</string>
