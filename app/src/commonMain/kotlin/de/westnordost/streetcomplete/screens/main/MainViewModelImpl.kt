@@ -27,6 +27,7 @@ import de.westnordost.streetcomplete.data.preferences.Preferences
 import de.westnordost.streetcomplete.data.quest.QuestType
 import de.westnordost.streetcomplete.data.quest.QuestTypeRegistry
 import de.westnordost.streetcomplete.data.upload.UploadController
+import de.westnordost.streetcomplete.data.upload.DiscardedEditsCounter
 import de.westnordost.streetcomplete.data.upload.UploadProgressSource
 import de.westnordost.streetcomplete.data.user.UserLoginSource
 import de.westnordost.streetcomplete.data.user.statistics.StatisticsSource
@@ -119,6 +120,12 @@ class MainViewModelImpl(
         uploadProgressSource.addListener(listener)
         awaitClose { uploadProgressSource.removeListener(listener) }
     }.stateIn(viewModelScope, SharingStarted.Eagerly, null)
+
+    private val discardedEditsCounter = DiscardedEditsCounter().also {
+        uploadProgressSource.addListener(it)
+    }
+    override val discardedEditsCount: StateFlow<Int> get() = discardedEditsCounter.count
+    override fun acknowledgeDiscardedEdits() { discardedEditsCounter.acknowledge() }
 
     override suspend fun createErrorReport(error: Exception): String =
         withContext(Dispatchers.IO) { errorReportBuilder.createErrorReport(error) }
@@ -424,5 +431,6 @@ class MainViewModelImpl(
         teamModeQuestFilterController.removeListener(teamModeListener)
         elementEditsSource.removeListener(elementEditsListener)
         noteEditsSource.removeListener(noteEditsListener)
+        uploadProgressSource.removeListener(discardedEditsCounter)
     }
 }

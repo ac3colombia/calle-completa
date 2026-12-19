@@ -18,6 +18,10 @@ abstract class MainViewModel : ViewModel() {
     abstract val lastDownloadError: StateFlow<Exception?>
     abstract val lastUploadError: StateFlow<Exception?>
 
+    /** Calle Completa: number of answers dropped on upload due to a conflict, not yet shown */
+    abstract val discardedEditsCount: StateFlow<Int>
+    abstract fun acknowledgeDiscardedEdits()
+
     abstract suspend fun createErrorReport(error: Exception): String
 
     /* start parameters */

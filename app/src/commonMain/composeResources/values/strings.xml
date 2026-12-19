@@ -1929,4 +1929,6 @@
     <string name="ac3_support_title">Support AC3</string>
     <string name="ac3_support_summary">Help fund the Calle Completa mapathons. Opens the AC3 campaign on Vaki.</string>
     <string name="ac3_long_way_reminder">This way is long. Is it the same along its whole length? If not, split it via “Uh…” → “Differs along the way”.</string>
+    <string name="ac3_discarded_title">Answers that were not published</string>
+    <string name="ac3_discarded_message">%1$d of your answers were not published because that map element was changed or deleted in OpenStreetMap after you downloaded it. The app has fetched the current version: if the question still shows up, answer it again.</string>
 </resources>

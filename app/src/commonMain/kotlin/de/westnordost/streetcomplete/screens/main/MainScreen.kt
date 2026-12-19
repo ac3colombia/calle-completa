@@ -74,6 +74,7 @@ import de.westnordost.streetcomplete.screens.main.map.toDpPadding
 import de.westnordost.streetcomplete.screens.main.map.toStreetCompleteBoundingBox
 import de.westnordost.streetcomplete.screens.main.messages.MessageDialog
 import de.westnordost.streetcomplete.screens.main.urlconfig.ApplyUrlConfigDialog
+import de.westnordost.streetcomplete.ui.common.dialogs.InfoDialog
 import de.westnordost.streetcomplete.ui.common.ToastPopup
 import de.westnordost.streetcomplete.ui.common.dialogs.ConfirmationDialog
 import de.westnordost.streetcomplete.ui.common.quest.MapClick
@@ -164,6 +165,7 @@ fun MainScreen(
     val lastCrashReport by viewModel.lastCrashReport.collectAsState()
     val lastDownloadError by viewModel.lastDownloadError.collectAsState()
     val lastUploadError by viewModel.lastUploadError.collectAsState()
+    val discardedEditsCount by viewModel.discardedEditsCount.collectAsState()
 
     val showZoomButtonsPref by viewModel.showZoomButtons.collectAsState()
     val showZoomButtons = showZoomButtonsPref ?:
@@ -764,6 +766,15 @@ fun MainScreen(
         ConfirmReplaceDownloadDialog(
             onDismissRequest = { confirmReplaceDownload = false },
             onConfirmed = { download() }
+        )
+    }
+
+    // Calle Completa: tell the user when answers were dropped because of a conflict
+    if (discardedEditsCount > 0) {
+        InfoDialog(
+            onDismissRequest = { viewModel.acknowledgeDiscardedEdits() },
+            title = { Text(stringResource(Res.string.ac3_discarded_title)) },
+            text = { Text(stringResource(Res.string.ac3_discarded_message, discardedEditsCount)) },
         )
     }
 
