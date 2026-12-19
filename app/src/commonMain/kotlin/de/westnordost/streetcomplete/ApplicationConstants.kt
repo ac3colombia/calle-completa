@@ -40,7 +40,9 @@ object ApplicationConstants {
 
     /** a "best before" duration for downloaded data. OSM data, notes, a tile will not be
      *  downloaded again before the time expired  */
-    const val REFRESH_DATA_AFTER = 12L * 60 * 60 * 1000 // 12 hours in ms
+    // Calle Completa: 30 minutes instead of 12 hours, so that several people mapping the same
+    // area during a mapathon see each other's edits sooner
+    const val REFRESH_DATA_AFTER = 30L * 60 * 1000 // 30 minutes in ms
 
     /** the duration after which OSM data, notes, quest meta data etc. will be deleted from the
      *  database if not used anymore and have not been refreshed in the meantime  */
