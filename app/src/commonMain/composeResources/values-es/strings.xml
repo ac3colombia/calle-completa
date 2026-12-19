@@ -599,7 +599,7 @@ Y ya para terminar, ten cuidado: No te despistes y mira a tu alrededor. No entre
     <string name="achievement_surveyor_title">Topógrafo</string>
     <string name="achievement_surveyor_solved_X">¡Has resuelto %1$d tareas! ¡Sigue desbloqueando más logros relacionados con OSM y otras aplicaciones y proyectos de mapeo!</string>
     <string name="achievement_regular_title">Colaborador asiduo</string>
-    <string name="achievement_regular_description">¡Has estado %1$d días aportando datos a OSM con esta aplicación! Los voluntarios de pro como tú sois los que hacéis de OSM algo grande, ¡gracias por tanto esfuerzo! ❤</string>
+    <string name="achievement_regular_description">¡Llevas %1$d días aportando datos a OSM con esta aplicación! Personas voluntarias como tú hacen grande a OSM. ¡Gracias por tanto esfuerzo! ❤</string>
     <string name="achievement_bicyclist_title">Ciclista</string>
     <string name="achievement_bicyclist_solved_X">¡Has resuelto %1$d tareas que ayudan a los ciclistas!</string>
     <string name="achievement_wheelchair_title">Movilidad</string>
@@ -749,7 +749,7 @@ Si hay carriles solo para autobuses deja una nota en vez de responder.</string>
     <string name="quest_recycling_type_beverage_cartons">Solo cajas de bebidas</string>
     <string name="team_mode">Modo equipo</string>
     <string name="team_mode_exit">Salir del modo equipo</string>
-    <string name="team_mode_description">Cuando estéis varios mejorando una zona a la vez podéis utilizar el modo «en equipo» y así dividir las tareas entre los miembros. Cada uno de vosotros entonces verá diferentes tareas.</string>
+    <string name="team_mode_description">Cuando varias personas mapean una zona al mismo tiempo, pueden usar el modo equipo para repartirse las tareas. Así cada persona ve tareas diferentes.</string>
     <string name="team_mode_active">El modo equipo está activo</string>
     <string name="team_mode_deactivated">El modo equipo está desactivado</string>
     <string name="undo_confirm_title2">¿Deshacer la siguiente edición?</string>
@@ -822,7 +822,7 @@ Los datos se actualizan cada %1$s días y los datos sin utilizar se eliminan aut
     <string name="quest_buildingType_grandstand">Gradas o tribunas</string>
     <string name="action_search">Buscar</string>
     <string name="action_manage_presets">Administrar proyectos</string>
-    <string name="team_mode_team_size_label2">¿Cuántos vais a mapear? Pon el mismo número en el teléfono de cada integrante.</string>
+    <string name="team_mode_team_size_label2">¿Cuántas personas van a mapear? Pon el mismo número en el celular de cada integrante.</string>
     <string name="team_mode_choose_color2">Lo siguiente es que cada persona elija un color distinto, elige el tuyo:</string>
     <string name="link_organic_maps_description">Aplicación de mapas sin conexión para viajeros, montañeros y ciclistas</string>
     <string name="quest_kerb_height_no">No hay ningún bordillo</string>
@@ -1348,7 +1348,7 @@ La planta de arriba cuenta como «tejado» si el tejado tiene ventanas. Por lo q
     <string name="pedestrian_zone_designated">Está hecho para ir en bici</string>
     <string name="pedestrian_zone_allowed_sign">Hay señales que permiten ir en bici</string>
     <string name="pedestrian_zone_no_sign">Sin señales sobre ir en bici</string>
-    <string name="team_mode_description_overlay_hint">Si utilizáis superposiciones, cada persona debe utilizar una diferente, ya que sólo se dividen las misiones.</string>
+    <string name="team_mode_description_overlay_hint">Si usan capas, cada persona debe usar una diferente, porque solo se reparten las tareas.</string>
     <string name="quest_dietType_glutenfree_name_title">¿Aquí se ofrecen productos sin gluten? </string>
     <string name="quest_dietType_explanation_glutenfree">La preparación de productos sin gluten requiere conocimientos, ya que las especias y salsas comunes pueden contener gluten. Los alimentos sin gluten se etiquetarán explícitamente como tales.</string>
     <string name="quest_construction_minor_title">¿Se han completado las obras viales menores aquí?</string>
@@ -1356,7 +1356,7 @@ La planta de arriba cuenta como «tejado» si el tejado tiene ventanas. Por lo q
     <string name="link_panoramax_description">A free and open source software and nonprofit service for sharing crowdsourced street-level photos</string>
     <string name="link_opengeofiction_description">¿Cansado de cartografiar la realidad? ¡Crea mapas ficticios de forma colaborativa!</string>
     <string name="link_openclimbing_description">Un mapa de lugares para practicar escalada</string>
-    <string name="pref_title_zoom_buttons">Mostrar botones en mapa botones de zoom</string>
+    <string name="pref_title_zoom_buttons">Mostrar botones de zoom en el mapa</string>
     <string name="overlay_mtb_scale">Dificultad MTB</string>
     <string name="overlay_mtb_scale_0">Grado 0</string>
     <string name="overlay_mtb_scale_0_description">Superficie firme, compacta o natural con buen agarre; sin obstáculos; pendiente suave; curvas amplias.</string>
