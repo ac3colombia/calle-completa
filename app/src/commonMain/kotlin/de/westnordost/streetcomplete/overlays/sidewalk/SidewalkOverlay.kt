@@ -44,7 +44,10 @@ class SidewalkOverlay : Overlay {
             ways with
               highway ~ footway|steps|path|bridleway|cycleway
               and area != yes
-        """).map { it to getFootwayStyle(it).copy(disabled = true) }
+        """).map {
+            // Calle Completa: sidewalks mapped as their own line can be selected (to split them)
+            it to getFootwayStyle(it).copy(disabled = !it.isSeparatelyMappedSidewalk())
+        }
 
     @Composable
     override fun Form(
@@ -54,7 +57,11 @@ class SidewalkOverlay : Overlay {
         countryInfo: CountryInfo,
     ) {
         requireNotNull(element)
-        SidewalkOverlayForm(on, element, geometry, countryInfo)
+        if (element.isSeparatelyMappedSidewalk()) {
+            SeparateSidewalkForm(on)
+        } else {
+            SidewalkOverlayForm(on, element, geometry, countryInfo)
+        }
     }
 }
 
