@@ -1928,4 +1928,5 @@
     <string name="ac3_report_github">Report on GitHub (public)</string>
     <string name="ac3_support_title">Support AC3</string>
     <string name="ac3_support_summary">Help fund the Calle Completa mapathons. Opens the AC3 campaign on Vaki.</string>
+    <string name="ac3_long_way_reminder">This way is long. Is it the same along its whole length? If not, split it via “Uh…” → “Differs along the way”.</string>
 </resources>

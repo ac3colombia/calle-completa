@@ -1539,4 +1539,5 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <string name="ac3_report_github">Reportar en GitHub (público)</string>
     <string name="ac3_support_title">Apoyar a AC3</string>
     <string name="ac3_support_summary">Ayuda a financiar las mapatones de Calle Completa. Abre la campaña de AC3 en Vaki.</string>
+    <string name="ac3_long_way_reminder">Esta vía es larga. ¿Es igual en todo el tramo? Si no, córtala desde «Eh...» → «Difiere a lo largo de la vía».</string>
 </resources>

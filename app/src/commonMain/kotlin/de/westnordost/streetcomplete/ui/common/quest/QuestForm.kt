@@ -37,6 +37,7 @@ import de.westnordost.streetcomplete.ui.theme.titleLarge
 import de.westnordost.streetcomplete.ui.theme.titleSmall
 import de.westnordost.streetcomplete.ui.util.annotateLinks
 import de.westnordost.streetcomplete.util.ktx.isDeletable
+import de.westnordost.streetcomplete.osm.shouldRemindToSplitWay
 import de.westnordost.streetcomplete.util.ktx.isSplittable
 import de.westnordost.streetcomplete.util.nameAndLocationLabel
 import org.jetbrains.compose.resources.DrawableResource
@@ -167,6 +168,14 @@ private fun QuestForm(
     content: @Composable (BoxScope.() -> Unit)?,
 ) {
     val element = LocalElement.current!!
+
+    // Calle Completa: on long ways, remind that the way can be split if the answer differs
+    val remindToSplit = remember(element) {
+        shouldRemindToSplitWay(element, mapDataWithEditsSource.getGeometry(element.type, element.id))
+    }
+    val splitReminder = stringResource(Res.string.ac3_long_way_reminder)
+    @Suppress("NAME_SHADOWING")
+    val hintText = if (remindToSplit) listOfNotNull(hintText, splitReminder).joinToString("\n\n") else hintText
 
     var confirmDiscard by remember { mutableStateOf(false) }
 
