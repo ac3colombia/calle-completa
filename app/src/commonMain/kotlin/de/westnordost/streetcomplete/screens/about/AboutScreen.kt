@@ -28,7 +28,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalUriHandler
-import androidx.compose.ui.text.intl.Locale
 import androidx.compose.ui.tooling.preview.Preview
 import de.westnordost.streetcomplete.ApplicationConstants
 import de.westnordost.streetcomplete.BuildConfig
@@ -40,7 +39,6 @@ import de.westnordost.streetcomplete.ui.common.settings.Preference
 import de.westnordost.streetcomplete.ui.common.settings.PreferenceCategory
 import de.westnordost.streetcomplete.ui.ktx.scrollbar
 import de.westnordost.streetcomplete.ui.ktx.tryOpenUri
-import de.westnordost.streetcomplete.util.ktx.displayLanguage
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
 
@@ -166,16 +164,6 @@ fun AboutScreen(
                     onClick = { showDonateDialog = true },
                     description = stringResource(Res.string.about_summary_donate),
                 )
-
-                Preference(
-                    name = stringResource(Res.string.about_title_translate),
-                    onClick = { uriHandler.tryOpenUri("https://poeditor.com/join/project/IE4GC127Ki") },
-                    description = stringResource(
-                        Res.string.about_description_translate,
-                        Locale.current.displayLanguage ?: Locale.current.language,
-                        stringResource(Res.string.translation_completeness)
-                    )
-                ) { OpenInBrowserIcon() }
 
                 Preference(
                     name = stringResource(Res.string.about_title_repository),
