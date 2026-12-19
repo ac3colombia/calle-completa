@@ -82,6 +82,11 @@ fun AboutScreen(
             ) {
                 co.org.ac3.callecompleta.LogoAc3(Modifier.width(240.dp))
                 Text(
+                    text = stringResource(Res.string.ac3_based_on_title),
+                    style = MaterialTheme.typography.subtitle2,
+                    textAlign = TextAlign.Center
+                )
+                Text(
                     text = stringResource(Res.string.ac3_about_logo_note),
                     style = MaterialTheme.typography.caption,
                     textAlign = TextAlign.Center
