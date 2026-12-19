@@ -39,6 +39,7 @@ import de.westnordost.streetcomplete.ui.common.HtmlText
 import de.westnordost.streetcomplete.ui.ktx.scrollbar
 import de.westnordost.streetcomplete.ui.theme.titleLarge
 import de.westnordost.streetcomplete.util.ktx.displayName
+import de.westnordost.streetcomplete.util.toSortKey
 import org.jetbrains.compose.resources.stringResource
 
 /** Shows the credits of this app */
@@ -123,7 +124,7 @@ private fun CreditsSections(
                             .map { it.key }
                         languageName to sortedTranslators
                     }
-                    .sortedBy { it.first }
+                    .sortedBy { it.first.toSortKey() }
             }
 
             for ((language, translators) in translatorsByDisplayLanguage) {
