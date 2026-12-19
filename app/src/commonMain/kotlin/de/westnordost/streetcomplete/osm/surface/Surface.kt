@@ -81,6 +81,18 @@ enum class Surface(val osmValue: String?) {
                 selectableValuesForWaysWithoutLaterite
             }
 
+        /** Calle Completa: surfaces most common on sidewalks in Colombia come first, the
+         *  rest keep the order of [getSelectableValuesForWays]. */
+        private val commonSidewalkSurfaces = listOf(
+            CONCRETE, PAVING_STONES, ASPHALT, SETT, UNHEWN_COBBLESTONE, COMPACTED, DIRT, GRASS
+        )
+
+        /** Selectable surface values for sidewalks */
+        fun getSelectableValuesForSidewalks(countryCode: String? = null): List<Surface> {
+            val all = getSelectableValuesForWays(countryCode)
+            return commonSidewalkSurfaces.filter { it in all } + all.filter { it !in commonSidewalkSurfaces }
+        }
+
         /** Selectable surface values for sport pitches */
         val selectableValuesForPitches: List<Surface> = listOf(
             // grouped a bit: 1. very most popular, 2. artificial, 3. natural

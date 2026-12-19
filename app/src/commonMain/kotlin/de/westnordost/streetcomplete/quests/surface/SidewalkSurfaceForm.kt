@@ -76,7 +76,7 @@ import org.jetbrains.compose.resources.stringResource
         SimpleItemSelectDialog(
             onDismissRequest = { showPickerForSide = null },
             columns = SimpleGridCells.Fixed(3),
-            items = Surface.getSelectableValuesForWays(countryCode),
+            items = Surface.getSelectableValuesForSidewalks(countryCode),
             onSelected = { surface ->
                 onValueChanged(when (side) {
                     Side.LEFT -> value.copy(left = surface)
