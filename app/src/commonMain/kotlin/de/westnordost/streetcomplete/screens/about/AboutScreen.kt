@@ -159,6 +159,13 @@ fun AboutScreen(
 
             PreferenceCategory(stringResource(Res.string.about_category_contribute)) {
 
+                // Calle Completa: campaña de AC3 para las mapatones
+                Preference(
+                    name = stringResource(Res.string.ac3_support_title),
+                    onClick = { uriHandler.tryOpenUri(ApplicationConstants.AC3_SUPPORT_URL) },
+                    description = stringResource(Res.string.ac3_support_summary),
+                ) { OpenInBrowserIcon() }
+
                 Preference(
                     name = stringResource(Res.string.about_title_donate),
                     onClick = { showDonateDialog = true },

@@ -1537,4 +1537,6 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <string name="ac3_unsynced_banner">Respuestas sin subir: %1$d. Toca aquí para iniciar sesión y publicarlas.</string>
     <string name="ac3_about_logo_note">Una app de AC3, capítulo de OpenStreetMap en Colombia. El logo de AC3 es marca de la asociación y no está cubierto por la licencia libre del código.</string>
     <string name="ac3_report_github">Reportar en GitHub (público)</string>
+    <string name="ac3_support_title">Apoyar a AC3</string>
+    <string name="ac3_support_summary">Ayuda a financiar las mapatones de Calle Completa. Abre la campaña de AC3 en Vaki.</string>
 </resources>

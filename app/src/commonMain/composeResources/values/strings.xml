@@ -1926,4 +1926,6 @@
     <string name="ac3_unsynced_banner">Answers not uploaded: %1$d. Tap here to log in and publish them.</string>
     <string name="ac3_about_logo_note">An app by AC3, the OpenStreetMap chapter in Colombia. The AC3 logo is a trademark of the association and is not covered by the free license of the code.</string>
     <string name="ac3_report_github">Report on GitHub (public)</string>
+    <string name="ac3_support_title">Support AC3</string>
+    <string name="ac3_support_summary">Help fund the Calle Completa mapathons. Opens the AC3 campaign on Vaki.</string>
 </resources>
