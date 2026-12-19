@@ -18,6 +18,8 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.padding
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import de.westnordost.streetcomplete.resources.Res
@@ -104,6 +106,19 @@ fun <I> BotonIaSimulada(
                     CircularProgressIndicator(Modifier.size(20.dp), strokeWidth = 2.dp)
                     Text(stringResource(Res.string.ac3_ai_thinking))
                 } else {
+                    // "IA" badge so that it is clear the camera asks the AI for a suggestion
+                    Text(
+                        text = "IA",
+                        modifier = Modifier
+                            .border(
+                                width = 1.5.dp,
+                                color = androidx.compose.material.LocalContentColor.current,
+                                shape = androidx.compose.foundation.shape.RoundedCornerShape(4.dp)
+                            )
+                            .padding(horizontal = 4.dp),
+                        fontWeight = androidx.compose.ui.text.font.FontWeight.Bold,
+                        style = MaterialTheme.typography.caption,
+                    )
                     Icon(painterResource(Res.drawable.ic_add_photo_24), null)
                     Text(stringResource(Res.string.ac3_ai_button))
                 }
