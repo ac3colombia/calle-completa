@@ -21,6 +21,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.material.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.derivedStateOf
@@ -43,6 +44,8 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import co.org.ac3.callecompleta.LocalMoveMapTo
+import co.org.ac3.callecompleta.LocalUserPosition
 import de.westnordost.streetcomplete.ApplicationConstants
 import de.westnordost.streetcomplete.data.messages.Message
 import de.westnordost.streetcomplete.data.osm.mapdata.LatLon
@@ -646,26 +649,34 @@ fun MainScreen(
                 val (id, shownBottomSheet) = content
                 val mapCamera = mapState.cameraPosition
                 sheet.formStateHolder.SaveableStateProvider(id) {
-                    MainBottomSheet(
-                        onDismiss = sheet::close,
-                        onSolved = { icon, position ->
-                            getOffset(position)?.let { lastQuestSolved = QuestSolvedEvent(icon, it) }
+                    // Calle Completa: lets the split way form put the crosshair where the user is
+                    CompositionLocalProvider(
+                        LocalUserPosition provides location?.position?.toLatLon(),
+                        LocalMoveMapTo provides { position ->
+                            scope.launch { cameraState.focus(position, sheetPadding) }
                         },
-                        onHideQuest = mainBottomSheetViewModel::hideQuest,
-                        onDisableQuest = mainBottomSheetViewModel::disableQuest,
-                        isSurvey = mainBottomSheetViewModel::isSurvey,
-                        onSubmitEdit = mainBottomSheetViewModel::submitEdit,
-                        onCommentNote = mainBottomSheetViewModel::commentNote,
-                        onCreateNote = mainBottomSheetViewModel::createNote,
-                        shownBottomSheet = shownBottomSheet,
-                        mapRotation = mapCamera.bearing.toFloat(),
-                        mapTilt = mapCamera.pitch.toFloat(),
-                        mapPosition = getCrosshairPosition() ?: mapCamera.center.toLatLon(),
-                        mapMetersPerDp = getMetersPerDp(),
-                        onSetMapMarkers = { if (id == sheet.id) sheet.formMarkers = it?.toList() },
-                        onSetMapOverlay = { if (id == sheet.id) sheet.formMapOverlay = it },
-                        lastMapClick = sheet.lastMapClick,
-                    )
+                    ) {
+                        MainBottomSheet(
+                            onDismiss = sheet::close,
+                            onSolved = { icon, position ->
+                                getOffset(position)?.let { lastQuestSolved = QuestSolvedEvent(icon, it) }
+                            },
+                            onHideQuest = mainBottomSheetViewModel::hideQuest,
+                            onDisableQuest = mainBottomSheetViewModel::disableQuest,
+                            isSurvey = mainBottomSheetViewModel::isSurvey,
+                            onSubmitEdit = mainBottomSheetViewModel::submitEdit,
+                            onCommentNote = mainBottomSheetViewModel::commentNote,
+                            onCreateNote = mainBottomSheetViewModel::createNote,
+                            shownBottomSheet = shownBottomSheet,
+                            mapRotation = mapCamera.bearing.toFloat(),
+                            mapTilt = mapCamera.pitch.toFloat(),
+                            mapPosition = getCrosshairPosition() ?: mapCamera.center.toLatLon(),
+                            mapMetersPerDp = getMetersPerDp(),
+                            onSetMapMarkers = { if (id == sheet.id) sheet.formMarkers = it?.toList() },
+                            onSetMapOverlay = { if (id == sheet.id) sheet.formMapOverlay = it },
+                            lastMapClick = sheet.lastMapClick,
+                        )
+                    }
                 }
             }
         }

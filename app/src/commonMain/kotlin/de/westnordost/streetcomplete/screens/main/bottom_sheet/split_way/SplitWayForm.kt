@@ -30,7 +30,13 @@ import de.westnordost.streetcomplete.data.osm.edits.split_way.SplitPolylineAtPos
 import de.westnordost.streetcomplete.data.osm.geometry.ElementPolylinesGeometry
 import de.westnordost.streetcomplete.data.osm.mapdata.LatLon
 import de.westnordost.streetcomplete.data.osm.mapdata.Way
+import co.org.ac3.callecompleta.LocalMoveMapTo
+import co.org.ac3.callecompleta.LocalUserPosition
+import co.org.ac3.callecompleta.getSplitPositionNearUser
 import de.westnordost.streetcomplete.resources.Res
+import de.westnordost.streetcomplete.resources.ac3_split_at_user_position
+import de.westnordost.streetcomplete.resources.ac3_split_at_user_position_no
+import de.westnordost.streetcomplete.resources.ac3_split_at_user_position_yes
 import de.westnordost.streetcomplete.resources.crosshair
 import de.westnordost.streetcomplete.resources.quest_split_way_many_splits_confirmation_description
 import de.westnordost.streetcomplete.resources.scissors_cut
@@ -41,6 +47,7 @@ import de.westnordost.streetcomplete.ui.common.NonPredictiveBackHandler
 import de.westnordost.streetcomplete.ui.common.bottom_sheet.BottomSheetFormScaffold
 import de.westnordost.streetcomplete.ui.common.dialogs.AreYouSureDialog
 import de.westnordost.streetcomplete.ui.common.dialogs.ConfirmDiscardDialog
+import de.westnordost.streetcomplete.ui.common.dialogs.ConfirmationDialog
 import de.westnordost.streetcomplete.ui.common.quest.LocalMapMetersPerDp
 import de.westnordost.streetcomplete.ui.common.quest.LocalMapRotation
 import de.westnordost.streetcomplete.ui.common.quest.OnMap
@@ -70,6 +77,14 @@ fun SplitWayForm(
 ) {
     var confirmManySplits by remember { mutableStateOf(false) }
     var confirmDiscard by remember { mutableStateOf(false) }
+
+    // Calle Completa: offer once to put the crosshair where the user stands, if close to the way
+    val moveMapTo = LocalMoveMapTo.current
+    val userPosition = LocalUserPosition.current
+    var offeredSplitAtUserPosition by rememberSerializable { mutableStateOf(false) }
+    val splitPositionNearUser =
+        if (offeredSplitAtUserPosition || moveMapTo == null) null
+        else getSplitPositionNearUser(userPosition, wayGeometry.polylines.first())
 
     var cuts by rememberSerializable { mutableStateOf(emptyList<Pair<SplitPolylineAtPosition, Float>>()) }
 
@@ -213,6 +228,19 @@ fun SplitWayForm(
             onDismissRequest = { confirmManySplits = false },
             onConfirmed = { onConfirmed(cuts.map { it.first }) },
             text = { Text(stringResource(Res.string.quest_split_way_many_splits_confirmation_description)) }
+        )
+    }
+
+    if (splitPositionNearUser != null && moveMapTo != null) {
+        ConfirmationDialog(
+            onDismissRequest = { offeredSplitAtUserPosition = true },
+            onConfirmed = {
+                offeredSplitAtUserPosition = true
+                moveMapTo(splitPositionNearUser)
+            },
+            text = { Text(stringResource(Res.string.ac3_split_at_user_position)) },
+            confirmButtonText = stringResource(Res.string.ac3_split_at_user_position_yes),
+            cancelButtonText = stringResource(Res.string.ac3_split_at_user_position_no),
         )
     }
 

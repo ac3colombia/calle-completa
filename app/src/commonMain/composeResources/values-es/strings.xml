@@ -1545,4 +1545,7 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <string name="ac3_separate_sidewalk_message">Esta acera está dibujada como una línea aparte. Si cambia a lo largo del tramo, divídela aquí y luego responde cada parte por separado.</string>
     <string name="ac3_unsynced_notification_title">Respuestas sin subir</string>
     <string name="ac3_unsynced_notification_text">Tienes %1$d respuestas que aún no están en OpenStreetMap. Abre Calle Completa para publicarlas.</string>
+    <string name="ac3_split_at_user_position">Estás cerca de esta vía. ¿Pongo la cruz donde estás parado?</string>
+    <string name="ac3_split_at_user_position_yes">Sí, donde estoy</string>
+    <string name="ac3_split_at_user_position_no">No</string>
 </resources>
