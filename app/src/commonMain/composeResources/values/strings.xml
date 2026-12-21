@@ -1932,4 +1932,6 @@
     <string name="ac3_discarded_title">Answers that were not published</string>
     <string name="ac3_discarded_message">%1$d of your answers were not published because that map element was changed or deleted in OpenStreetMap after you downloaded it. The app has fetched the current version: if the question still shows up, answer it again.</string>
     <string name="ac3_separate_sidewalk_message">This sidewalk is mapped as a separate line. If it changes along the way, split it here and then answer for each part separately.</string>
+    <string name="ac3_unsynced_notification_title">Answers not uploaded yet</string>
+    <string name="ac3_unsynced_notification_text">You have %1$d answers that are not on OpenStreetMap yet. Open Calle Completa to publish them.</string>
 </resources>

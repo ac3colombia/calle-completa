@@ -1543,4 +1543,6 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <string name="ac3_discarded_title">Respuestas que no se publicaron</string>
     <string name="ac3_discarded_message">No se publicaron %1$d de tus respuestas porque ese elemento del mapa cambió o fue borrado en OpenStreetMap después de que lo descargaste. La app ya bajó la versión actual: si la pregunta sigue apareciendo, respóndela de nuevo.</string>
     <string name="ac3_separate_sidewalk_message">Esta acera está dibujada como una línea aparte. Si cambia a lo largo del tramo, divídela aquí y luego responde cada parte por separado.</string>
+    <string name="ac3_unsynced_notification_title">Respuestas sin subir</string>
+    <string name="ac3_unsynced_notification_text">Tienes %1$d respuestas que aún no están en OpenStreetMap. Abre Calle Completa para publicarlas.</string>
 </resources>
