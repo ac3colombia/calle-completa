@@ -1,6 +1,7 @@
 package de.westnordost.streetcomplete.quests.wheelchair_access
 
 import androidx.compose.runtime.Composable
+import co.org.ac3.callecompleta.applyWheelchairDescriptions
 import de.westnordost.streetcomplete.data.meta.CountryInfo
 import de.westnordost.streetcomplete.data.osm.geometry.ElementGeometry
 import de.westnordost.streetcomplete.data.osm.mapdata.Element
@@ -41,11 +42,12 @@ class AddWheelchairAccessPublicTransport : OsmFilterQuestType<WheelchairAccess>(
 
     @Composable
     override fun Form(on: (QuestAction<WheelchairAccess>) -> Unit, element: Element, geometry: ElementGeometry, countryInfo: CountryInfo) {
-        AddWheelchairAccessForm(on)
+        AddWheelchairAccessForm(on, countryInfo)
     }
 
     override fun applyAnswerTo(answer: WheelchairAccess, tags: Tags, geometry: ElementGeometry, timestampEdited: Long) {
         tags.updateWithCheckDate("wheelchair", answer.osmValue)
+        tags.applyWheelchairDescriptions(answer.updatedDescriptions)
     }
 
     override fun getHighlightedElements(element: Element, mapData: MapDataWithGeometry) =
