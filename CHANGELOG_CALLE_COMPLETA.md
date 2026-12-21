@@ -3,7 +3,7 @@
 Cambios propios de Calle Completa sobre StreetComplete. El historial del proyecto original está
 en `CHANGELOG.md` y no se modifica aquí.
 
-## Prueba 06 (en preparación)
+## Prueba 06
 
 ### Acerca de y créditos
 - «Basada en StreetComplete» aparece junto al logo.
@@ -11,6 +11,7 @@ en `CHANGELOG.md` y no se modifica aquí.
 - Nuevo renglón «Apoyar a AC3», que abre la campaña de las mapatones.
 - Se quitó el enlace al proyecto de traducción de StreetComplete.
 - En Créditos, los idiomas se ordenan sin tener en cuenta tildes ni mayúsculas.
+- En Créditos, las frases sobre proyectos e ilustraciones salen en español.
 
 ### Reportes
 - «Notificar errores» abre el correo con la versión, el modelo del dispositivo y el idioma ya escritos.
@@ -25,7 +26,15 @@ en `CHANGELOG.md` y no se modifica aquí.
 - En vías de más de 150 m, la pregunta recuerda que la vía se puede cortar si no es igual en todo el tramo.
 - En la pregunta de superficie de aceras, primero aparecen las superficies más comunes en Colombia.
 - En la capa de aceras se puede seleccionar una acera dibujada como línea aparte, para dividirla.
+- Al cortar una vía, si estás a menos de 30 m de ella, la app pregunta una vez si pone la cruz donde estás parado.
+- En las preguntas de acceso en silla de ruedas hay una respuesta nueva, «Agregar una descripción de la accesibilidad» (`wheelchair:description`). Traído de SCEE, de Helium314.
 
 ### Sincronización
 - Aviso visible cuando una respuesta no se publica por un conflicto con OpenStreetMap.
 - Los datos descargados se refrescan a los 30 minutos (antes, 12 horas).
+- Notificación «Respuestas sin subir» una hora después de la última respuesta que no se publicó. Solo sale si las notificaciones de la app están permitidas en el teléfono; la app todavía no pide ese permiso.
+
+### Formularios
+- Un aro late alrededor del botón ✓ cuando la respuesta está lista para confirmar.
+- En las preguntas de una sola opción con imágenes, las opciones no elegidas se atenúan.
+- El botón de cámara de la sugerencia (simulada) lleva el recuadro «IA».
