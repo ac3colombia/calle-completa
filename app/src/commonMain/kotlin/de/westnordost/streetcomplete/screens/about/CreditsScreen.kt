@@ -29,6 +29,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.intl.Locale
+import co.org.ac3.callecompleta.translateCreditLine
 import androidx.compose.ui.unit.dp
 import de.westnordost.streetcomplete.data.credits.Contributor
 import de.westnordost.streetcomplete.data.credits.Credits
@@ -98,12 +99,12 @@ private fun CreditsSections(
         }
         CreditsSection(stringResource(Res.string.credits_projects_contributors_title)) {
             for (contributor in credits.projectsContributors) {
-                BulletSpan { HtmlText(contributor) }
+                BulletSpan { HtmlText(translateCreditLine(contributor, Locale.current.language)) }
             }
         }
         CreditsSection(stringResource(Res.string.credits_art_contributors_title)) {
             for (contributor in credits.artContributors) {
-                BulletSpan { HtmlText(contributor) }
+                BulletSpan { HtmlText(translateCreditLine(contributor, Locale.current.language)) }
             }
         }
         CreditsSection(stringResource(Res.string.credits_contributors_title)) {
