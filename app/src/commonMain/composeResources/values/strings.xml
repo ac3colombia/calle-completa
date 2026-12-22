@@ -1940,4 +1940,6 @@
     <string name="ac3_wheelchair_description_answer">Add a description of the accessibility</string>
     <string name="ac3_wheelchair_description_title">Describe the accessibility, then choose the answer</string>
     <string name="ac3_wheelchair_description_no_language">no language specified</string>
+    <string name="ac3_donate_streetcomplete_title">Donate to StreetComplete</string>
+    <string name="ac3_donate_streetcomplete_summary">Goes to the author of the original app, not to AC3.</string>
 </resources>

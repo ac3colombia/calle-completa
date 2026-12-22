@@ -1551,4 +1551,6 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <string name="ac3_wheelchair_description_answer">Agregar una descripción de la accesibilidad</string>
     <string name="ac3_wheelchair_description_title">Describe la accesibilidad y luego elige la respuesta</string>
     <string name="ac3_wheelchair_description_no_language">sin indicar idioma</string>
+    <string name="ac3_donate_streetcomplete_title">Donar a StreetComplete</string>
+    <string name="ac3_donate_streetcomplete_summary">Va al autor de la app original, no a AC3.</string>
 </resources>

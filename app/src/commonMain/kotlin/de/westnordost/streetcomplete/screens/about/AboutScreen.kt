@@ -183,10 +183,11 @@ fun AboutScreen(
                     description = stringResource(Res.string.ac3_support_summary),
                 ) { OpenInBrowserIcon() }
 
+                // Calle Completa: make clear that this donation goes to the original app
                 Preference(
-                    name = stringResource(Res.string.about_title_donate),
+                    name = stringResource(Res.string.ac3_donate_streetcomplete_title),
                     onClick = { showDonateDialog = true },
-                    description = stringResource(Res.string.about_summary_donate),
+                    description = stringResource(Res.string.ac3_donate_streetcomplete_summary),
                 )
 
                 Preference(
