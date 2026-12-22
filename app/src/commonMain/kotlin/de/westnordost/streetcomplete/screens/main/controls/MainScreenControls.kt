@@ -88,6 +88,8 @@ fun MainScreenControls(
     isNavigationMode: Boolean,
     isFollowingPosition: Boolean,
     onClickLocation: () -> Unit,
+    /** Calle Completa: accuracy of the GPS position in meters, shown above the location button */
+    locationAccuracyMeters: Float? = null,
 
     // (stop) record track button
     isRecordingTracks: Boolean,
@@ -222,6 +224,7 @@ fun MainScreenControls(
                                 )
                             }
                             if (locationState != null) {
+                                co.org.ac3.callecompleta.GpsAccuracyLabel(locationAccuracyMeters)
                                 LocationStateButton(
                                     onClick = onClickLocation,
                                     state = locationState,

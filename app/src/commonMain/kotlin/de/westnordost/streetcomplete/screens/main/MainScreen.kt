@@ -86,6 +86,7 @@ import de.westnordost.streetcomplete.ui.ktx.dir
 import de.westnordost.streetcomplete.ui.theme.Dimensions
 import de.westnordost.streetcomplete.ui.util.rememberSerializable
 import de.westnordost.streetcomplete.util.ktx.toLatLon
+import de.westnordost.streetcomplete.util.ktx.toLocation
 import de.westnordost.streetcomplete.util.ktx.toPosition
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.StringResource
@@ -587,6 +588,7 @@ fun MainScreen(
                     isNavigationMode = cameraState.isNavigationMode,
                     isFollowingPosition = cameraState.isFollowingPosition,
                     onClickLocation = ::onClickLocation,
+                    locationAccuracyMeters = location?.toLocation()?.accuracyMeters,
 
                     isRecordingTracks = tracks.isRecording,
                     onClickStopTrackRecording = {
