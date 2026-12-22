@@ -22,6 +22,7 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.material.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.derivedStateOf
@@ -200,6 +201,11 @@ fun MainScreen(
     var pendingSheetSelection by remember { mutableStateOf<MainSheetSelection?>(null) }
 
     val sheetSelection = sheet.selection
+    // Calle Completa: downloaded data is not refreshed automatically while something is open
+    DisposableEffect(sheet.isOpen) {
+        co.org.ac3.callecompleta.MapSelection.isSomethingSelected = sheet.isOpen
+        onDispose { co.org.ac3.callecompleta.MapSelection.isSomethingSelected = false }
+    }
     val shownBottomSheet = sheet.shownBottomSheet
     //endregion
 

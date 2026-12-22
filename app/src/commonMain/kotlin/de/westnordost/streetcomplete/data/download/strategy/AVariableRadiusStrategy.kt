@@ -16,7 +16,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.withContext
 import kotlin.math.PI
-import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.sqrt
 
@@ -80,7 +79,12 @@ abstract class AVariableRadiusStrategy(
     /** return if data in the given tiles rect that hasn't been downloaded yet */
     private suspend fun hasMissingDataFor(tilesRect: TilesRect): Boolean {
         val dataExpirationTime = ApplicationConstants.REFRESH_DATA_AFTER
-        val ignoreOlderThan = max(0, nowAsEpochMilliseconds() - dataExpirationTime)
+        // Calle Completa: downloaded data is not refreshed while the user has something open
+        val ignoreOlderThan = co.org.ac3.callecompleta.ignoreDownloadsOlderThan(
+            nowAsEpochMilliseconds(),
+            dataExpirationTime,
+            co.org.ac3.callecompleta.MapSelection.isSomethingSelected
+        )
         return withContext(Dispatchers.IO) { !downloadedTilesSource.contains(tilesRect, ignoreOlderThan) }
     }
 
