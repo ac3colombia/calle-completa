@@ -139,7 +139,7 @@ fun AboutScreen(
 
                 Preference(
                     name = stringResource(Res.string.about_title_faq),
-                    onClick = { uriHandler.tryOpenUri("https://wiki.openstreetmap.org/wiki/StreetComplete/FAQ") },
+                    onClick = { uriHandler.tryOpenUri(ApplicationConstants.AC3_FAQ_URL) },
                 ) { OpenInBrowserIcon() }
 
                 Preference(

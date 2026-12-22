@@ -18,6 +18,8 @@ object ApplicationConstants {
     const val ORIGINAL_PROJECT_URL = "https://github.com/streetcomplete/StreetComplete"
     const val PROJECT_URL = "https://github.com/ac3colombia/calle-completa"
     const val AC3_SUPPORT_URL = "https://vaki.co/vaki/mapatones-calle-completa"
+    /** Calle Completa's own frequently asked questions, in Spanish */
+    const val AC3_FAQ_URL = "https://wiki.openstreetmap.org/wiki/ES:Calle_Completa/Preguntas_frecuentes"
     const val REPORTS_URL = "https://github.com/ac3colombia/calle-completa-reportes"
     val USER_AGENT = NAME + " " + BuildConfig.VERSION_NAME
     const val QUESTTYPE_TAG_KEY = NAME + ":quest_type"
