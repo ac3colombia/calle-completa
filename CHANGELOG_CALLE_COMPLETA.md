@@ -3,7 +3,31 @@
 Cambios propios de Calle Completa sobre StreetComplete. El historial del proyecto original está
 en `CHANGELOG.md` y no se modifica aquí.
 
-## Prueba 06
+Cada versión se llama como la versión de StreetComplete en la que se basa, más `-cc`, el año y el
+mes, y una letra que avanza con cada entrega del mes (`v65.1-cc2612g`). Dentro de la app, estas
+entradas aparecen encima de las de StreetComplete: `app/src/commonMain/composeResources/files/changelog.html`
+se genera con la tarea `updateChangelog` a partir de este archivo y de `CHANGELOG.md`.
+
+## v65.1-cc2612g
+
+Prueba 07.
+
+### Acerca de
+- «Donar» ahora se llama «Donar a StreetComplete» y aclara que va al autor de la app original, no a AC3.
+- «Preguntas frecuentes» abre la página propia de Calle Completa en el wiki de OpenStreetMap.
+- La versión tiene numeración propia. Las compilaciones de prueba muestran además de qué commit salieron.
+- Las novedades de Calle Completa aparecen en el registro de cambios de la app, encima de las de StreetComplete.
+
+### Mapeo
+- Junto al botón de ubicación aparece la precisión del GPS, por ejemplo «±4 m».
+- Antes de tomar la foto para la sugerencia (simulada) de la IA, la app pide procurar que no salgan personas ni placas, y luego muestra la foto para usarla o repetirla. La foto sigue sin enviarse a ningún lado y se borra del teléfono.
+
+### Sincronización
+- Los datos ya descargados no se refrescan solos mientras haya una pregunta o un elemento abierto.
+
+## v65.1-cc2612f
+
+Prueba 06.
 
 ### Acerca de y créditos
 - «Basada en StreetComplete» aparece junto al logo.

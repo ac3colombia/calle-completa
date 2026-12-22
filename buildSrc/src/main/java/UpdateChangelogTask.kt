@@ -1,5 +1,6 @@
 import org.gradle.api.DefaultTask
 import org.gradle.api.tasks.InputFile
+import org.gradle.api.tasks.Optional
 import org.gradle.api.tasks.OutputFile
 import org.gradle.api.tasks.TaskAction
 import org.intellij.markdown.flavours.gfm.GFMFlavourDescriptor
@@ -11,6 +12,9 @@ import java.io.File
 open class UpdateChangelogTask : DefaultTask() {
 
     @get:InputFile lateinit var sourceFile: File
+    /** Calle Completa: optional second changelog whose versions are put above the ones of
+     *  [sourceFile]. Everything before its first version heading is left out. */
+    @get:Optional @get:InputFile var extraSourceFile: File? = null
     @get:OutputFile lateinit var targetFile: File
 
     private val markdownFlavour = GFMFlavourDescriptor()
@@ -20,7 +24,9 @@ open class UpdateChangelogTask : DefaultTask() {
 
         val scriptName = UpdateChangelogTask::class.simpleName
         val comment = "<!-- Do not edit! This file was generated automatically from ${sourceFile.name} via $scriptName -->\n"
-        val html = convertToHtml(sourceFile.readText().replace("\r\n", "\n"))
+        val extra = extraSourceFile?.readText()?.replace("\r\n", "\n").orEmpty()
+        val extraVersions = if ("\n## " in extra) extra.substring(extra.indexOf("\n## ") + 1) else ""
+        val html = convertToHtml(extraVersions + "\n" + sourceFile.readText().replace("\r\n", "\n"))
         targetFile.writeText(comment + html)
     }
 

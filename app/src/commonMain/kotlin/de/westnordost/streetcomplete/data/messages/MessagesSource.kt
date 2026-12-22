@@ -138,7 +138,7 @@ class MessagesSource(
             if (BuildConfig.VERSION_NAME != lastVersion) {
                 prefs.lastChangelogVersion = BuildConfig.VERSION_NAME
                 if (lastVersion != null) {
-                    val version = "v$lastVersion"
+                    val version = co.org.ac3.callecompleta.changelogTitleOfVersion(lastVersion)
                     onNumberOfMessagesUpdated()
                     return Message.NewVersion(res.readChangelog(version))
                 }
