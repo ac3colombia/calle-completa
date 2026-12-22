@@ -1553,4 +1553,9 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <string name="ac3_wheelchair_description_no_language">sin indicar idioma</string>
     <string name="ac3_donate_streetcomplete_title">Donar a StreetComplete</string>
     <string name="ac3_donate_streetcomplete_summary">Va al autor de la app original, no a AC3.</string>
+    <string name="ac3_ai_photo_warning">Procura que no salgan personas ni placas en la foto.</string>
+    <string name="ac3_ai_photo_take">Tomar foto</string>
+    <string name="ac3_ai_photo_review">¿La foto quedó bien? Revisa que no salgan personas ni placas.</string>
+    <string name="ac3_ai_photo_use">Usar esta foto</string>
+    <string name="ac3_ai_photo_retake">Repetir</string>
 </resources>

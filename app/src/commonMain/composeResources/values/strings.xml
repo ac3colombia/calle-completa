@@ -1942,4 +1942,9 @@
     <string name="ac3_wheelchair_description_no_language">no language specified</string>
     <string name="ac3_donate_streetcomplete_title">Donate to StreetComplete</string>
     <string name="ac3_donate_streetcomplete_summary">Goes to the author of the original app, not to AC3.</string>
+    <string name="ac3_ai_photo_warning">Try to keep people and license plates out of the photo.</string>
+    <string name="ac3_ai_photo_take">Take photo</string>
+    <string name="ac3_ai_photo_review">Is the photo fine? Check that no people or license plates are in it.</string>
+    <string name="ac3_ai_photo_use">Use this photo</string>
+    <string name="ac3_ai_photo_retake">Retake</string>
 </resources>
