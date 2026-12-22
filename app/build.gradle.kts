@@ -7,7 +7,7 @@ import java.io.FileWriter
 
 
 /** App version name */
-val appVersionName = "65.0"
+val appVersionName = "65.1"
 
 /** Localizations the app should be available in */
 val bcp47ExportLanguages = setOf(
@@ -55,12 +55,19 @@ plugins {
     alias(libs.plugins.kotlin.allopen)
 }
 
+/** Calle Completa: the version of StreetComplete this build is based on plus our own suffix and,
+ *  in debug builds made by the CI, the git revision. See gradle.properties */
+val ccGitRevision = (findProperty("callecompleta.gitRevision") as String?).orEmpty()
+val ccVersionName = appVersionName +
+    (findProperty("callecompleta.versionSuffix") as String) +
+    (if (ccGitRevision.isNotEmpty()) " (git $ccGitRevision)" else "")
+
 buildkonfig {
     packageName = "de.westnordost.streetcomplete"
     objectName = "BuildConfig"
 
     defaultConfigs {
-        buildConfigField(STRING, "VERSION_NAME", appVersionName)
+        buildConfigField(STRING, "VERSION_NAME", ccVersionName)
         buildConfigField(BOOLEAN, "DEBUG", properties["app.streetcomplete.debug"]!!.toString())
     }
 
@@ -453,6 +460,8 @@ tasks.register<UpdateInfoPlistTranslationsTask>("updateMacosTranslations") {
 tasks.register<UpdateChangelogTask>("updateChangelog") {
     group = "streetcomplete"
     sourceFile = rootDir.resolve("CHANGELOG.md")
+    // Calle Completa: our own changes are listed above the ones of StreetComplete
+    extraSourceFile = rootDir.resolve("CHANGELOG_CALLE_COMPLETA.md")
     targetFile = projectDir.resolve("src/commonMain/composeResources/files/changelog.html")
 }
 

@@ -20,6 +20,9 @@ android {
         targetSdk = 37
         versionCode = 6501
         versionName = "65.1"
+        // Calle Completa: own version code and version suffix, see gradle.properties
+        versionCode = (project.findProperty("callecompleta.versionCode") as String).toInt()
+        versionName += project.findProperty("callecompleta.versionSuffix") as String
 
         // no x86: the MapLibre Compose runtime has no x86 build, and other native libraries must
         // not make the app installable where the map cannot run
@@ -93,4 +96,17 @@ if (keystorePropertiesFile.exists()) {
     releaseSigningConfig.storePassword = props.getProperty("storePassword")
     releaseSigningConfig.keyAlias = props.getProperty("keyAlias")
     releaseSigningConfig.keyPassword = props.getProperty("keyPassword")
+}
+
+// Calle Completa: the version shown inside the app (app/build.gradle.kts) and the one Android sees
+// (this file) are set in two places. The build fails if they are not based on the same version.
+run {
+    val appBuildScript = rootDir.resolve("app/build.gradle.kts").readText()
+    val appVersionName = Regex("""val appVersionName = "([^"]*)"""").find(appBuildScript)?.groupValues?.get(1)
+    val suffix = project.findProperty("callecompleta.versionSuffix") as String
+    val androidVersionName = android.defaultConfig.versionName
+    check(appVersionName != null && appVersionName + suffix == androidVersionName) {
+        "Version mismatch: app/build.gradle.kts has \"$appVersionName\" + \"$suffix\" " +
+        "but androidApp/build.gradle.kts results in \"$androidVersionName\""
+    }
 }
