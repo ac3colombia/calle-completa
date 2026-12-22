@@ -8,6 +8,11 @@ mes, y una letra que avanza con cada entrega del mes (`v65.1-cc2612g`). Dentro d
 entradas aparecen encima de las de StreetComplete: `app/src/commonMain/composeResources/files/changelog.html`
 se genera con la tarea `updateChangelog` a partir de este archivo y de `CHANGELOG.md`.
 
+## v65.1-cc2612h
+
+### Instalación
+- Las compilaciones de prueba se firman con una llave fija de AC3. Desde esta versión, una prueba nueva se instala encima de la anterior sin desinstalar.
+
 ## v65.1-cc2612g
 
 Prueba 07.

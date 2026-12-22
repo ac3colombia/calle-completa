@@ -96,6 +96,9 @@ if (keystorePropertiesFile.exists()) {
     releaseSigningConfig.storePassword = props.getProperty("storePassword")
     releaseSigningConfig.keyAlias = props.getProperty("keyAlias")
     releaseSigningConfig.keyPassword = props.getProperty("keyPassword")
+    // Calle Completa: test builds are signed with the same key, so that they can be installed over
+    // each other. Without keystore.properties, they get the default debug signature.
+    android.buildTypes.getByName("debug").signingConfig = releaseSigningConfig
 }
 
 // Calle Completa: the version shown inside the app (app/build.gradle.kts) and the one Android sees
