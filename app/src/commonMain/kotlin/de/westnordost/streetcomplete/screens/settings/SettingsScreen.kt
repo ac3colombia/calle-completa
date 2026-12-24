@@ -31,6 +31,7 @@ import de.westnordost.streetcomplete.BuildConfig
 import de.westnordost.streetcomplete.data.preferences.Autosync
 import de.westnordost.streetcomplete.data.preferences.ResurveyIntervals
 import de.westnordost.streetcomplete.data.preferences.Theme
+import co.org.ac3.callecompleta.AnswerSoundPreference
 import de.westnordost.streetcomplete.resources.*
 import de.westnordost.streetcomplete.ui.common.BackIcon
 import de.westnordost.streetcomplete.ui.common.NextScreenIcon
@@ -228,6 +229,8 @@ fun SettingsScreen(
                 ) {
                     Switch(checked = keepScreenOn, onCheckedChange = null)
                 }
+
+                AnswerSoundPreference()
             }
 
             PreferenceCategory(stringResource(Res.string.pref_category_advanced)) {

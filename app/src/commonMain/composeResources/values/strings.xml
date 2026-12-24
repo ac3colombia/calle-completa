@@ -1949,4 +1949,5 @@
     <string name="ac3_ai_photo_retake">Retake</string>
     <string name="ac3_debug_category">Debug</string>
     <string name="ac3_debug_show_quest_forms">Show quest forms</string>
+    <string name="ac3_pref_answer_sound">Sound when answering</string>
 </resources>

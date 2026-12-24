@@ -28,13 +28,14 @@ import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
+import co.org.ac3.callecompleta.answerSoundFile
+import de.westnordost.streetcomplete.data.preferences.Preferences
 import de.westnordost.streetcomplete.ui.ktx.toPx
 import de.westnordost.streetcomplete.util.sound.SoundEffectPlayer
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.DrawableResource
 import org.jetbrains.compose.resources.painterResource
 import org.koin.compose.koinInject
-import kotlin.random.Random
 
 /** Animation and sound effect of a quest just having been solved on the map:
  *  Plays a minicraft-like "plop" and animates the given quest icon from the given offset to the
@@ -42,7 +43,8 @@ import kotlin.random.Random
 @Composable
 fun LastQuestSolvedEffect(
     questSolvedEvent: QuestSolvedEvent,
-    soundFx: SoundEffectPlayer = koinInject()
+    soundFx: SoundEffectPlayer = koinInject(),
+    prefs: Preferences = koinInject(),
 ) {
     val scale = remember(questSolvedEvent) { Animatable(0f) }
     val fling = remember(questSolvedEvent) { Animatable(0f) }
@@ -54,7 +56,8 @@ fun LastQuestSolvedEffect(
     }
 
     LaunchedEffect(questSolvedEvent) {
-        soundFx.play("plop${Random.nextInt(4)}.wav")
+        // Calle Completa: own sound instead of the "plop", can be turned off in the settings
+        answerSoundFile(prefs.answerSound)?.let { soundFx.play(it) }
 
         scale.animateTo(2.0f, animationSpec = SpringSpec(Spring.DampingRatioMediumBouncy))
         launch { scale.animateTo(0.4f) }

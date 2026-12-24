@@ -62,6 +62,9 @@ class Preferences(prefs: ObservableSettings) {
 
     var keepScreenOn: Boolean by prefs.boolean(KEEP_SCREEN_ON, false)
 
+    /** Calle Completa: whether to play a sound when a question was answered */
+    var answerSound: Boolean by prefs.boolean(AC3_ANSWER_SOUND, true)
+
     var showZoomButtons: Boolean?
         set(value) {
             if (value == null) prefs.remove(SHOW_ZOOM_BUTTONS)
@@ -269,6 +272,7 @@ class Preferences(prefs: ObservableSettings) {
         private const val SHOW_ALL_NOTES = "display.nonQuestionNotes"
         private const val AUTOSYNC = "autosync"
         private const val KEEP_SCREEN_ON = "display.keepScreenOn"
+        private const val AC3_ANSWER_SOUND = "ac3.answerSound"
         private const val SHOW_ZOOM_BUTTONS = "display.zoomButtons"
         private const val THEME_SELECT = "theme.select"
         private const val LANGUAGE_SELECT = "language.select"
