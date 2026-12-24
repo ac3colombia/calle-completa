@@ -8,6 +8,26 @@ mes, y una letra que avanza con cada entrega del mes (`v65.1-cc2612g`). Dentro d
 entradas aparecen encima de las de StreetComplete: `app/src/commonMain/composeResources/files/changelog.html`
 se genera con la tarea `updateChangelog` a partir de este archivo y de `CHANGELOG.md`.
 
+## v65.1-cc2612i
+
+Prueba 08.
+
+### Preguntas
+- Pregunta nueva en los cruces peatonales: «¿Este cruce peatonal es elevado, al nivel del andén?». «Sí» escribe traffic_calming=table. «No» no escribe nada en OpenStreetMap: solo oculta la pregunta en este teléfono.
+
+### Sonido
+- Al responder suena un acorde suave propio, en lugar del «plop» de StreetComplete. Se apaga en Ajustes, «Sonido al responder».
+
+### Notificaciones
+- La app pide el permiso de notificaciones después de la primera respuesta. Sin él, en Android 13 o posterior no aparecía el recordatorio de respuestas sin subir.
+- Un recordatorio invita a volver a mapear el fin de semana siguiente a la última vez que se respondió algo.
+
+### Proyectos
+- Los enlaces y códigos QR de los proyectos usan la dirección propia https://callecompleta.ac3.org.co/s. Ya no se aceptan los de StreetComplete.
+
+### Ajustes
+- La sección de depuración está en español.
+
 ## v65.1-cc2612h
 
 ### Instalación
