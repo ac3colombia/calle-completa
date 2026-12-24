@@ -89,7 +89,7 @@ fun UrlConfigQRCodeDialog(
 private fun PreviewUrlConfigQRDialog() {
     AppTheme {
         UrlConfigQRCodeDialog(
-            url = "https://streetcomplete.app/s?q=lesykuk5tsr032wpat165slc0zx1ns7i7",
+            url = "https://callecompleta.ac3.org.co/s?q=lesykuk5tsr032wpat165slc0zx1ns7i7",
             onDismissRequest = {}
         )
     }

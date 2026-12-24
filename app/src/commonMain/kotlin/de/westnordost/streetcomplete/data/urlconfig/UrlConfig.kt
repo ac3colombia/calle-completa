@@ -16,12 +16,13 @@ data class UrlConfig(
     val selectedOverlay: Overlay?,
 )
 
-private const val URL = "https://streetcomplete.app/s"
+// Calle Completa: own domain and scheme; links and QR codes of StreetComplete are not accepted
+private const val URL = "https://callecompleta.ac3.org.co/s"
 // Android documentation alludes to that http and https must both be specified in the intent filter
 // https://developer.android.com/training/app-links/add-applinks
 // and if we claim that we handle that schema, we should also actually handle it (#7285)
-private const val HTTP_URL = "http://streetcomplete.app/s"
-private const val URL2 = "streetcomplete://s"
+private const val HTTP_URL = "http://callecompleta.ac3.org.co/s"
+private const val URL2 = "callecompleta://s"
 
 private const val PARAM_NAME = "n"
 private const val PARAM_QUESTS = "q"
