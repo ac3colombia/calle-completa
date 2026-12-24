@@ -1516,4 +1516,6 @@ De lo contrario, podés descargar otro teclado en la tienda de aplicaciones. En 
     <string name="ac3_pref_answer_sound">Sonido al responder</string>
     <string name="ac3_quest_raised_crossing_title">¿Este cruce peatonal es elevado, al nivel del andén?</string>
     <string name="ac3_quest_raised_crossing_hint">En un cruce elevado la calzada sube a la altura del andén: quien camina no baja ni sube.</string>
+    <string name="ac3_weekend_notification_title">¿Salimos a mapear?</string>
+    <string name="ac3_weekend_notification_text">Cerca de ti todavía hay preguntas por responder. Abre Calle Completa y sigue completando tus calles.</string>
 </resources>

@@ -5,7 +5,9 @@ import androidx.sqlite.driver.bundled.BundledSQLiteDriver
 import com.russhwolf.settings.ObservableSettings
 import com.russhwolf.settings.SharedPreferencesSettings
 import co.org.ac3.callecompleta.AndroidUnsyncedReminder
+import co.org.ac3.callecompleta.AndroidWeekendReminder
 import co.org.ac3.callecompleta.UnsyncedReminderWorker
+import co.org.ac3.callecompleta.WeekendReminderWorker
 import de.westnordost.osmfeatures.FeatureDictionary
 import de.westnordost.osmfeatures.create
 import de.westnordost.streetcomplete.data.AndroidPeriodicCleaner
@@ -133,6 +135,9 @@ val androidModule = module {
     // Calle Completa: reminder notification for answers that were not uploaded
     single(createdAtStart = true) { AndroidUnsyncedReminder(androidContext(), get()) }
     worker { UnsyncedReminderWorker(get(), androidContext(), get()) }
+    // Calle Completa: invitation to go out mapping again on the following weekend
+    single(createdAtStart = true) { AndroidWeekendReminder(androidContext(), get()) }
+    worker { WeekendReminderWorker(androidContext(), get()) }
 
     factory<MapTilesDownloader> {
         MapLibreMapTilesDownloader(

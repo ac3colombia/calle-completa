@@ -201,6 +201,9 @@ fun MainScreen(
     var pendingSheetSelection by remember { mutableStateOf<MainSheetSelection?>(null) }
 
     val sheetSelection = sheet.selection
+    // Calle Completa: the reminders need the permission to show notifications
+    co.org.ac3.callecompleta.AskNotificationPermissionEffect(shouldAsk = unsyncedEditsCount > 0)
+
     // Calle Completa: downloaded data is not refreshed automatically while something is open
     DisposableEffect(sheet.isOpen) {
         co.org.ac3.callecompleta.MapSelection.isSomethingSelected = sheet.isOpen
