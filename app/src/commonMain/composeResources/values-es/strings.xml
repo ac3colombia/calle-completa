@@ -1558,4 +1558,6 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <string name="ac3_ai_photo_review">¿La foto quedó bien? Revisa que no salgan personas ni placas.</string>
     <string name="ac3_ai_photo_use">Usar esta foto</string>
     <string name="ac3_ai_photo_retake">Repetir</string>
+    <string name="ac3_debug_category">Depuración</string>
+    <string name="ac3_debug_show_quest_forms">Ver los formularios de las preguntas</string>
 </resources>

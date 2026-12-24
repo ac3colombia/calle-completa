@@ -1947,4 +1947,6 @@
     <string name="ac3_ai_photo_review">Is the photo fine? Check that no people or license plates are in it.</string>
     <string name="ac3_ai_photo_use">Use this photo</string>
     <string name="ac3_ai_photo_retake">Retake</string>
+    <string name="ac3_debug_category">Debug</string>
+    <string name="ac3_debug_show_quest_forms">Show quest forms</string>
 </resources>

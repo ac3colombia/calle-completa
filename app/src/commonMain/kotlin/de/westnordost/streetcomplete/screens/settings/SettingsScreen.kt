@@ -246,9 +246,9 @@ fun SettingsScreen(
             }
 
             if (BuildConfig.DEBUG) {
-                PreferenceCategory("Debug") {
+                PreferenceCategory(stringResource(Res.string.ac3_debug_category)) {
                     Preference(
-                        name = "Show Quest Forms",
+                        name = stringResource(Res.string.ac3_debug_show_quest_forms),
                         onClick = onClickShowQuestForms
                     ) { NextScreenIcon() }
                 }
