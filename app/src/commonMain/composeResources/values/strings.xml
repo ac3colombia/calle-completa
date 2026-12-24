@@ -1950,4 +1950,6 @@
     <string name="ac3_debug_category">Debug</string>
     <string name="ac3_debug_show_quest_forms">Show quest forms</string>
     <string name="ac3_pref_answer_sound">Sound when answering</string>
+    <string name="ac3_quest_raised_crossing_title">Is this pedestrian crossing raised to the level of the sidewalk?</string>
+    <string name="ac3_quest_raised_crossing_hint">On a raised crossing, the roadway rises to the height of the sidewalk: pedestrians neither step down nor up.</string>
 </resources>

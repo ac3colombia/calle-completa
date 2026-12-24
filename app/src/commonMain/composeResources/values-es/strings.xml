@@ -1561,4 +1561,6 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <string name="ac3_debug_category">Depuración</string>
     <string name="ac3_debug_show_quest_forms">Ver los formularios de las preguntas</string>
     <string name="ac3_pref_answer_sound">Sonido al responder</string>
+    <string name="ac3_quest_raised_crossing_title">¿Este cruce peatonal es elevado, al nivel del andén?</string>
+    <string name="ac3_quest_raised_crossing_hint">En un cruce elevado la calzada sube a la altura del andén: quien camina no baja ni sube.</string>
 </resources>

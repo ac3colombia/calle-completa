@@ -1,6 +1,7 @@
 package de.westnordost.streetcomplete.quests
 
 import de.westnordost.osmfeatures.Feature
+import co.org.ac3.callecompleta.AddRaisedCrossing
 import de.westnordost.streetcomplete.data.meta.CountryInfo
 import de.westnordost.streetcomplete.data.osm.mapdata.Element
 import de.westnordost.streetcomplete.data.osm.mapdata.LatLon
@@ -331,6 +332,8 @@ fun questTypeRegistry(
     163 to AddCrossingMarkings(),
     41 to AddTactilePavingCrosswalk(),
     159 to AddCrossingKerbHeight(),
+    // Calle Completa: own quests start at ordinal 300 to not collide with new quests of StreetComplete
+    300 to AddRaisedCrossing(),
     44 to AddTrafficSignalsVibration(), // should be asked before question for sound, see #6890
     43 to AddTrafficSignalsButton(),
     42 to AddTrafficSignalsSound(), // Sound needs to be done as or after you're crossing
