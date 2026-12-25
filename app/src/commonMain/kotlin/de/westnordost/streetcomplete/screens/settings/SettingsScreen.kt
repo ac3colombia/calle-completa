@@ -183,7 +183,7 @@ fun SettingsScreen(
                     // Calle Completa: globo para reconocer la opción sin entender el idioma
                     Icon(painterResource(Res.drawable.ic_language_24), null)
                     Text(
-                        text = selectedLocale?.let { it.getDisplayName(it) ?: it.toLanguageTag() }
+                        text = selectedLocale?.let { it.getDisplayName(it)?.let { name -> co.org.ac3.callecompleta.capitalizeLanguageName(name) } ?: it.toLanguageTag() }
                             ?: stringResource(Res.string.language_default),
                         modifier = Modifier.weight(1f, fill = false)
                     )

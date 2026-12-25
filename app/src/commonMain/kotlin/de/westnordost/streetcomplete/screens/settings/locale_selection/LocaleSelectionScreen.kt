@@ -166,4 +166,5 @@ private fun LocaleSelectionList(
 }
 
 private fun Locale.getDisplayNameOrLanguageTag(): String =
-    getDisplayName(this) ?: toLanguageTag()
+    // Calle Completa: first letter in upper case, so that the list looks tidy
+    getDisplayName(this)?.let { co.org.ac3.callecompleta.capitalizeLanguageName(it) } ?: toLanguageTag()
