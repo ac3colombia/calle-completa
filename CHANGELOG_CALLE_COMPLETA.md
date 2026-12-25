@@ -8,6 +8,16 @@ mes, y una letra que avanza con cada entrega del mes (`v65.1-cc2612g`). Dentro d
 entradas aparecen encima de las de StreetComplete: `app/src/commonMain/composeResources/files/changelog.html`
 se genera con la tarea `updateChangelog` a partir de este archivo y de `CHANGELOG.md`.
 
+## v65.1-cc2612j
+
+Prueba 09.
+
+### Mapa
+- Cuando la brújula del teléfono no está calibrada, aparece el aviso «Brújula sin calibrar» encima del botón de ubicación. Al tocarlo explica cómo calibrarla (alejarse de metales e imanes y dibujar un ocho en el aire con el teléfono). El aviso se quita solo.
+
+### Ajustes
+- Los nombres de los idiomas empiezan con mayúscula, en Ajustes y en la lista de idiomas.
+
 ## v65.1-cc2612i
 
 Prueba 08.
