@@ -99,6 +99,7 @@ import org.maplibre.compose.interaction.ClickEvent
 import org.maplibre.compose.interaction.ClickResult
 import org.maplibre.compose.location.HeadingEvent
 import org.maplibre.compose.location.HeadingRequest
+import org.maplibre.compose.location.HeadingUnavailableReason
 import org.maplibre.compose.location.LocationEvent
 import org.maplibre.compose.location.LocationMeasurement
 import org.maplibre.compose.location.LocationPermission
@@ -194,6 +195,8 @@ fun MainScreen(
 
     var location by rememberSerializable { mutableStateOf<LocationMeasurement?>(null) }
     var heading by remember { mutableStateOf<Float?>(null) }
+    // Calle Completa: warn when the compass is not calibrated
+    var isCompassUncalibrated by remember { mutableStateOf(false) }
     var locationState by remember { mutableStateOf<LocationState?>(null) }
 
     val sheet = rememberMainSheetState(mainBottomSheetViewModel, editHistoryViewModel)
@@ -430,6 +433,11 @@ fun MainScreen(
     LaunchedEffect(headingProvider) {
         val request = HeadingRequest { minimumInterval = 33.milliseconds }
         headingProvider.updates(request).collect { headingEvent ->
+            isCompassUncalibrated = co.org.ac3.callecompleta.isCompassUncalibrated(
+                wasUncalibrated = isCompassUncalibrated,
+                accuracyDegrees = (headingEvent as? HeadingEvent.Update)?.measurement?.accuracy?.inDegrees,
+                unreliable = (headingEvent as? HeadingEvent.Unavailable)?.reason == HeadingUnavailableReason.Unreliable,
+            )
             heading = if (headingEvent is HeadingEvent.Update) {
                 (headingEvent.measurement.bearing - Bearing.North).inDegrees.toFloat()
             } else {
@@ -598,6 +606,7 @@ fun MainScreen(
                     isFollowingPosition = cameraState.isFollowingPosition,
                     onClickLocation = ::onClickLocation,
                     locationAccuracyMeters = location?.toLocation()?.accuracyMeters,
+                    isCompassUncalibrated = isCompassUncalibrated,
 
                     isRecordingTracks = tracks.isRecording,
                     onClickStopTrackRecording = {

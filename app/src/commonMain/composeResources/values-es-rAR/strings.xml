@@ -1518,4 +1518,6 @@ De lo contrario, podés descargar otro teclado en la tienda de aplicaciones. En 
     <string name="ac3_quest_raised_crossing_hint">En un cruce elevado la calzada sube a la altura del andén: quien camina no baja ni sube.</string>
     <string name="ac3_weekend_notification_title">¿Salimos a mapear?</string>
     <string name="ac3_weekend_notification_text">Cerca de ti todavía hay preguntas por responder. Abre Calle Completa y sigue completando tus calles.</string>
+    <string name="ac3_compass_uncalibrated">Brújula sin calibrar</string>
+    <string name="ac3_compass_uncalibrated_howto">La flecha de dirección del mapa puede estar apuntando mal.\n\nPara calibrar la brújula:\n\n1. Aléjate de objetos metálicos, imanes y carros. Los estuches con imán también la alteran.\n2. Sostén el teléfono en la mano y dibuja un ocho en el aire varias veces, girando la muñeca.\n\nEste aviso desaparece solo cuando la brújula vuelve a ser precisa.</string>
 </resources>

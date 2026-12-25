@@ -90,6 +90,8 @@ fun MainScreenControls(
     onClickLocation: () -> Unit,
     /** Calle Completa: accuracy of the GPS position in meters, shown above the location button */
     locationAccuracyMeters: Float? = null,
+    /** Calle Completa: whether to warn that the compass is not calibrated */
+    isCompassUncalibrated: Boolean = false,
 
     // (stop) record track button
     isRecordingTracks: Boolean,
@@ -224,6 +226,7 @@ fun MainScreenControls(
                                 )
                             }
                             if (locationState != null) {
+                                co.org.ac3.callecompleta.CompassUncalibratedLabel(isCompassUncalibrated)
                                 co.org.ac3.callecompleta.GpsAccuracyLabel(locationAccuracyMeters)
                                 LocationStateButton(
                                     onClick = onClickLocation,

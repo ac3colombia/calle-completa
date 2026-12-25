@@ -1954,4 +1954,6 @@
     <string name="ac3_quest_raised_crossing_hint">On a raised crossing, the roadway rises to the height of the sidewalk: pedestrians neither step down nor up.</string>
     <string name="ac3_weekend_notification_title">Shall we go out mapping?</string>
     <string name="ac3_weekend_notification_text">There are still questions to answer near you. Open Calle Completa and keep completing your streets.</string>
+    <string name="ac3_compass_uncalibrated">Compass not calibrated</string>
+    <string name="ac3_compass_uncalibrated_howto">The direction arrow on the map may point the wrong way.\n\nTo calibrate the compass:\n\n1. Move away from metal objects, magnets and cars. Phone cases with magnets also disturb it.\n2. Hold the phone in your hand and draw a figure eight in the air several times, turning your wrist.\n\nThis warning disappears by itself once the compass is precise again.</string>
 </resources>
