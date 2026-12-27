@@ -20,7 +20,7 @@ import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
 
 /** Whether the buildings overlay draws the buildings with their height (3D) or flat (2D).
- *  Remembered between starts of the app. */
+ *  Flat unless the user chooses otherwise; remembered between starts of the app. */
 class Buildings3dState(private val prefs: Preferences) {
     var is3d: Boolean by mutableStateOf(prefs.buildings3d)
         private set

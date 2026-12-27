@@ -65,7 +65,7 @@ class Preferences(prefs: ObservableSettings) {
     /** Calle Completa: whether to play a sound when a question was answered */
     var answerSound: Boolean by prefs.boolean(AC3_ANSWER_SOUND, true)
     /** Calle Completa: whether the buildings overlay draws the buildings with their height */
-    var buildings3d: Boolean by prefs.boolean(AC3_BUILDINGS_3D, true)
+    var buildings3d: Boolean by prefs.boolean(AC3_BUILDINGS_3D, false)
 
     var showZoomButtons: Boolean?
         set(value) {
