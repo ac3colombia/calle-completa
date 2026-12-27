@@ -8,6 +8,21 @@ mes, y una letra que avanza con cada entrega del mes (`v65.1-cc2612g`). Dentro d
 entradas aparecen encima de las de StreetComplete: `app/src/commonMain/composeResources/files/changelog.html`
 se genera con la tarea `updateChangelog` a partir de este archivo y de `CHANGELOG.md`.
 
+## v65.1-cc2612l
+
+Prueba 11.
+
+### Preguntas
+- Botón para repetir la última respuesta: después de responder una pregunta, en la siguiente pregunta del mismo tipo aparece abajo un botón con una flecha circular y lo que se va a escribir (por ejemplo «↻ kerb=lowered»). Un toque responde lo mismo. Solo recuerda las respuestas mientras la app está abierta.
+- Opción nueva «Baldosa o tableta» en las preguntas de superficie (surface=tiles). La imagen es un dibujo provisional hasta tener una foto de Bogotá.
+- Se quitaron tres preguntas que no aplican a Colombia: monograma real de los buzones británicos, tipo de policía italiana y depósitos de sal para la nieve.
+
+### Sonido
+- El sonido al responder ya no depende de los «Sonidos al tocar» del teléfono: suena siempre que «Sonido al responder» esté encendido en Ajustes. Sigue usando el volumen de sonidos del sistema y se calla con el teléfono en silencio.
+
+### Mapa
+- La superposición «Edificios» arranca en 2D (plano). El botón «2D / 3D» sigue disponible.
+
 ## v65.1-cc2612k
 
 Prueba 10.
