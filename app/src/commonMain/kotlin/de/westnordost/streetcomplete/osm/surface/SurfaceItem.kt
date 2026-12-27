@@ -11,6 +11,7 @@ val Surface.title: StringResource get() = when (this) {
     CONCRETE_LANES -> Res.string.quest_surface_value_concrete_lanes
     FINE_GRAVEL -> Res.string.quest_surface_value_fine_gravel
     PAVING_STONES -> Res.string.quest_surface_value_paving_stones
+    TILES -> Res.string.ac3_surface_value_tiles
     COMPACTED -> Res.string.quest_surface_value_compacted
     DIRT -> Res.string.quest_surface_value_dirt
     LATERITE -> Res.string.quest_surface_value_laterite
@@ -43,6 +44,7 @@ val Surface.icon: DrawableResource? get() = when (this) {
     CONCRETE_LANES -> Res.drawable.surface_concrete_lanes
     FINE_GRAVEL -> Res.drawable.surface_fine_gravel
     PAVING_STONES -> Res.drawable.surface_paving_stones
+    TILES -> Res.drawable.surface_tiles
     COMPACTED -> Res.drawable.surface_compacted
     DIRT -> Res.drawable.surface_dirt
     LATERITE -> Res.drawable.surface_laterite

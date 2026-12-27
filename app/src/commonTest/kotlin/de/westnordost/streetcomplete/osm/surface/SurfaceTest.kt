@@ -29,10 +29,10 @@ class SurfaceTest {
     fun `getSelectableValuesForSidewalks starts with the surfaces common on sidewalks`() {
         assertEquals(
             listOf(
-                Surface.CONCRETE, Surface.PAVING_STONES, Surface.ASPHALT, Surface.SETT,
+                Surface.CONCRETE, Surface.PAVING_STONES, Surface.TILES, Surface.ASPHALT, Surface.SETT,
                 Surface.UNHEWN_COBBLESTONE, Surface.COMPACTED, Surface.DIRT, Surface.GRASS
             ),
-            Surface.getSelectableValuesForSidewalks("CO").take(8)
+            Surface.getSelectableValuesForSidewalks("CO").take(9)
         )
     }
 
@@ -44,5 +44,12 @@ class SurfaceTest {
             assertEquals(ways.size, sidewalks.size)
             assertEquals(ways.toSet(), sidewalks.toSet())
         }
+    }
+
+    @Test
+    fun `tiles are selectable for ways and count as paved`() {
+        assertTrue(Surface.getSelectableValuesForWays("CO").contains(Surface.TILES))
+        assertEquals("tiles", Surface.TILES.osmValue)
+        assertTrue("tiles" in PAVED_SURFACES)
     }
 }

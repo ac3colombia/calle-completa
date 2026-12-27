@@ -36,7 +36,7 @@ val FULLY_PAVED_SURFACES = setOf(
     // sealed
     "asphalt", "concrete", "chipseal", "concrete:plates", "cement",
     // paving stones
-    "brick", "bricks", "paving_stones", "paving_stones:30",
+    "brick", "bricks", "paving_stones", "paving_stones:30", "tiles",
     "sett", "cobblestone", "cobblestone:flattened", "unhewn_cobblestone",
     // other
     "metal", "wood", "plastic", "acrylic", "tartan", "rubber",

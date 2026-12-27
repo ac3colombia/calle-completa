@@ -9,6 +9,8 @@ enum class Surface(val osmValue: String?) {
     CONCRETE("concrete"),
     CONCRETE_LANES("concrete:lanes"),
     PAVING_STONES("paving_stones"),
+    /** Calle Completa: ceramic or stone tiles, common on sidewalks in Bogotá */
+    TILES("tiles"),
     SETT("sett"),
     UNHEWN_COBBLESTONE("unhewn_cobblestone"),
     GRASS_PAVER("grass_paver"),
@@ -58,7 +60,7 @@ enum class Surface(val osmValue: String?) {
 
         private val selectableValuesForWaysWithoutLaterite = listOf(
             // paved surfaces
-            ASPHALT, PAVING_STONES, CONCRETE, CONCRETE_LANES,
+            ASPHALT, PAVING_STONES, TILES, CONCRETE, CONCRETE_LANES,
             SETT, UNHEWN_COBBLESTONE, GRASS_PAVER, WOOD, METAL,
             // unpaved surfaces
             COMPACTED, FINE_GRAVEL, GRAVEL, PEBBLES, WOODCHIPS,
@@ -84,7 +86,7 @@ enum class Surface(val osmValue: String?) {
         /** Calle Completa: surfaces most common on sidewalks in Colombia come first, the
          *  rest keep the order of [getSelectableValuesForWays]. */
         private val commonSidewalkSurfaces = listOf(
-            CONCRETE, PAVING_STONES, ASPHALT, SETT, UNHEWN_COBBLESTONE, COMPACTED, DIRT, GRASS
+            CONCRETE, PAVING_STONES, TILES, ASPHALT, SETT, UNHEWN_COBBLESTONE, COMPACTED, DIRT, GRASS
         )
 
         /** Selectable surface values for sidewalks */

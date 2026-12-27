@@ -112,7 +112,7 @@ private fun Surface?.getColor(element: Element): Color =
 private val Surface.color get() = when (this) {
     ASPHALT, CONCRETE,
         -> OverlayColor.Blue
-    PAVING_STONES,
+    PAVING_STONES, TILES,
         -> OverlayColor.Sky
     CONCRETE_LANES, SETT,
         -> OverlayColor.Cyan
