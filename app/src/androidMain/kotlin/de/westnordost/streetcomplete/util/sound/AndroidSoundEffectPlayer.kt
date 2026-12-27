@@ -62,7 +62,8 @@ class AndroidSoundEffectPlayer(
     }
 
     override fun play(resourcePath: String) {
-        if (!isTouchSoundsEnabled()) return
+        // Calle Completa: the sound for an answered question only depends on its own switch
+        if (!co.org.ac3.callecompleta.playsRegardlessOfTouchSounds(resourcePath) && !isTouchSoundsEnabled()) return
 
         coroutineScope.launch {
             val soundId = mutex.withLock {

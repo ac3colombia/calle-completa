@@ -21,6 +21,11 @@ const val ANSWER_SOUND_FILE = "ac3_acorde.wav"
 fun answerSoundFile(soundEnabled: Boolean): String? =
     if (soundEnabled) ANSWER_SOUND_FILE else null
 
+/** Whether a sound is played even if the touch sounds of the phone are turned off. The sound for
+ *  an answered question has its own switch in the settings of the app, so only that one counts. */
+fun playsRegardlessOfTouchSounds(soundFile: String): Boolean =
+    soundFile == ANSWER_SOUND_FILE
+
 /** Switch in the settings to turn the sound for an answered question on or off */
 @Composable
 fun AnswerSoundPreference(prefs: Preferences = koinInject()) {
