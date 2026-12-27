@@ -26,6 +26,7 @@ class AddPostboxRef : OsmFilterQuestType<PostboxRefAnswer>() {
     override val title = Res.string.quest_genericRef_title
     override val achievements = listOf(POSTMAN)
     override val enabledInCountries = NoCountriesExcept(
+        "CO", // Calle Completa: enabled in Colombia by decision of AC3 (2026-12-27)
         // source: https://commons.wikimedia.org/wiki/Category:Post_boxes_by_country
         "FR", "GB", "GG", "IM", "JE", "MT", "IE", "SG", "CZ", "SK", "CH", "US",
         "JP", // https://github.com/streetcomplete/StreetComplete/issues/6680

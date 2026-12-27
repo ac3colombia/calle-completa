@@ -34,6 +34,7 @@ class AddSummitRegister : OsmElementQuestType<Boolean> {
     override val title = Res.string.quest_summit_register_title2
     override val achievements = listOf(RARE, OUTDOORS)
     override val enabledInCountries = NoCountriesExcept(
+        "CO", // Calle Completa: enabled in Colombia by decision of AC3 (2026-12-27)
         // regions gathered in
         // https://github.com/streetcomplete/StreetComplete/issues/561#issuecomment-325623974
 

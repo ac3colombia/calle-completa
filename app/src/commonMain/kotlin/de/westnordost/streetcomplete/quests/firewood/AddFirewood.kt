@@ -36,6 +36,7 @@ class AddFirewood : OsmFilterQuestType<Boolean>() {
 
     // for now only enabled in the Nordics / high-trust societies
     override val enabledInCountries = NoCountriesExcept(
+        "CO", // Calle Completa: enabled in Colombia by decision of AC3 (2026-12-27)
         "SE",
         "DK",
         "FI",

@@ -28,6 +28,7 @@ class AddMopedAccess : OsmFilterQuestType<MopedAccessAnswer>() {
           and (motor_vehicle != no or !motor_vehicle)
     """
     override val enabledInCountries = NoCountriesExcept(
+        "CO", // Calle Completa: enabled in Colombia by decision of AC3 (2026-12-27)
         "BE", // https://github.com/streetcomplete/StreetComplete/issues/5565
         "SE" // https://github.com/streetcomplete/StreetComplete/discussions/6482
     )

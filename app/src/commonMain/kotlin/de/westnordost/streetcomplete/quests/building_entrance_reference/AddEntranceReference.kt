@@ -53,6 +53,7 @@ class AddEntranceReference : OsmElementQuestType<EntranceReferenceAnswer> {
     override val title = Res.string.quest_entrance_reference
     override val achievements = listOf(CITIZEN, BLIND)
     override val enabledInCountries = NoCountriesExcept(
+        "CO", // Calle Completa: enabled in Colombia by decision of AC3 (2026-12-27)
         "PL", // Poland - own knowledge of Mateusz Konieczny https://github.com/streetcomplete/StreetComplete/issues/3064#issuecomment-879447168
         "RU", // Russia - https://github.com/streetcomplete/StreetComplete/issues/3064#issuecomment-880231076
         "MK", // North Macedonia https://github.com/streetcomplete/StreetComplete/issues/3064#issuecomment-1158016740

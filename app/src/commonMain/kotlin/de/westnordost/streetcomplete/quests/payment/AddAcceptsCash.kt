@@ -39,6 +39,7 @@ class AddAcceptsCash : OsmFilterQuestType<Boolean>() {
     override val icon = Res.drawable.quest_cash
     override val title = Res.string.quest_accepts_cash_title2
     override val enabledInCountries = NoCountriesExcept(
+        "CO", // Calle Completa: enabled in Colombia by decision of AC3 (2026-12-27)
         "FI", // https://github.com/streetcomplete/StreetComplete/issues/5500
         "GB", // https://github.com/streetcomplete/StreetComplete/issues/4517
         "IS", // https://github.com/streetcomplete/StreetComplete/issues/6897

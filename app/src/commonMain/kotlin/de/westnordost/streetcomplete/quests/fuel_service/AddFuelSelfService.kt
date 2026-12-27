@@ -30,6 +30,7 @@ class AddFuelSelfService : OsmFilterQuestType<Boolean>() {
     override val title = Res.string.quest_fuelSelfService_title
     override val achievements = listOf(CAR)
     override val enabledInCountries = NoCountriesExcept(
+        "CO", // Calle Completa: enabled in Colombia by decision of AC3 (2026-12-27)
         "IT",
         "JP", // see e.g. https://genkicars.jp/gas-stations-in-japan/
         "AR", // see e.g. https://www.batimes.com.ar/news/economy/unions-warn-new-self-service-fuel-pump-rules-will-mean-job-losses.phtml
