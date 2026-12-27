@@ -103,6 +103,8 @@ fun StyleableOverlayLabelLayer(
 fun StyleableOverlayLayers(
     source: VectorSource,
     onClickElement: (properties: JsonObject) -> ClickResult,
+    /** Calle Completa: whether areas with a height are drawn in 3D */
+    showHeights: Boolean = true,
 ) {
     val dashed = feature["dashed"].convertToBoolean()
     val opacity = feature["opacity"].convertToNumber()
@@ -172,17 +174,19 @@ fun StyleableOverlayLayers(
         cap = const(LineCap.Round),
         join = const(LineJoin.Round),
     )
-    FillExtrusionLayer(
-        id = "overlay-heights",
-        source = source,
-        minZoom = MIN_ZOOM,
-        filter = all(feature.isArea(), feature.has("height")),
-        // data-driven-styling not supported (see https://maplibre.org/maplibre-style-spec/layers/#fill-extrusion-opacity)
-        opacity = const(1f), // cannot use `opacity = opacity`
-        color = color,
-        height = feature["height"].convertToNumber(),
-        base = feature["min-height"].convertToNumber()
-    )
+    if (showHeights) {
+        FillExtrusionLayer(
+            id = "overlay-heights",
+            source = source,
+            minZoom = MIN_ZOOM,
+            filter = all(feature.isArea(), feature.has("height")),
+            // data-driven-styling not supported (see https://maplibre.org/maplibre-style-spec/layers/#fill-extrusion-opacity)
+            opacity = const(1f), // cannot use `opacity = opacity`
+            color = color,
+            height = feature["height"].convertToNumber(),
+            base = feature["min-height"].convertToNumber()
+        )
+    }
 }
 
 /** Display styled left-right-of-line map data */

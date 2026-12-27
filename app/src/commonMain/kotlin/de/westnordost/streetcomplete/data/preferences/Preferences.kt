@@ -64,6 +64,8 @@ class Preferences(prefs: ObservableSettings) {
 
     /** Calle Completa: whether to play a sound when a question was answered */
     var answerSound: Boolean by prefs.boolean(AC3_ANSWER_SOUND, true)
+    /** Calle Completa: whether the buildings overlay draws the buildings with their height */
+    var buildings3d: Boolean by prefs.boolean(AC3_BUILDINGS_3D, true)
 
     var showZoomButtons: Boolean?
         set(value) {
@@ -273,6 +275,7 @@ class Preferences(prefs: ObservableSettings) {
         private const val AUTOSYNC = "autosync"
         private const val KEEP_SCREEN_ON = "display.keepScreenOn"
         private const val AC3_ANSWER_SOUND = "ac3.answerSound"
+        private const val AC3_BUILDINGS_3D = "ac3.buildings3d"
         private const val SHOW_ZOOM_BUTTONS = "display.zoomButtons"
         private const val THEME_SELECT = "theme.select"
         private const val LANGUAGE_SELECT = "language.select"

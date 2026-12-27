@@ -197,6 +197,8 @@ fun MainScreen(
     var heading by remember { mutableStateOf<Float?>(null) }
     // Calle Completa: warn when the compass is not calibrated
     var isCompassUncalibrated by remember { mutableStateOf(false) }
+    // Calle Completa: 2D/3D button of the buildings overlay
+    val buildings3d = co.org.ac3.callecompleta.rememberBuildings3dState()
     var locationState by remember { mutableStateOf<LocationState?>(null) }
 
     val sheet = rememberMainSheetState(mainBottomSheetViewModel, editHistoryViewModel)
@@ -255,6 +257,7 @@ fun MainScreen(
             shownMarkers = markers,
             hiddenLabels = selectedOverlay?.hiddenLabels.orEmpty(),
             showOverlay = showOverlay,
+            showOverlayHeights = buildings3d.is3d,
             downloadedTiles = downloadedTiles,
             pinsMode = pinsMode,
             consumeClick = !sheet.isOpen,
@@ -607,6 +610,8 @@ fun MainScreen(
                     onClickLocation = ::onClickLocation,
                     locationAccuracyMeters = location?.toLocation()?.accuracyMeters,
                     isCompassUncalibrated = isCompassUncalibrated,
+                    buildings3d = buildings3d.is3d.takeIf { co.org.ac3.callecompleta.hasBuildings3dButton(selectedOverlay) },
+                    onToggleBuildings3d = buildings3d::toggle,
 
                     isRecordingTracks = tracks.isRecording,
                     onClickStopTrackRecording = {

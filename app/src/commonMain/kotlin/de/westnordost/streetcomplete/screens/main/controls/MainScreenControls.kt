@@ -92,6 +92,9 @@ fun MainScreenControls(
     locationAccuracyMeters: Float? = null,
     /** Calle Completa: whether to warn that the compass is not calibrated */
     isCompassUncalibrated: Boolean = false,
+    /** Calle Completa: whether the buildings overlay is drawn in 3D; null hides the button */
+    buildings3d: Boolean? = null,
+    onToggleBuildings3d: () -> Unit = {},
 
     // (stop) record track button
     isRecordingTracks: Boolean,
@@ -213,6 +216,9 @@ fun MainScreenControls(
                             verticalArrangement = Arrangement.spacedBy(8.dp),
                             horizontalAlignment = Alignment.End,
                         ) {
+                            if (buildings3d != null) {
+                                co.org.ac3.callecompleta.Buildings3dButton(buildings3d, onToggleBuildings3d)
+                            }
                             CompassButton(
                                 onClick = onClickCompass,
                                 rotation = { -mapRotation() },

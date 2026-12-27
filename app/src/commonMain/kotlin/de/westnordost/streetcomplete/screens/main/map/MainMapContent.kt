@@ -73,6 +73,8 @@ internal fun MainMapContent(
     hiddenLabels: Set<MapLabel>,
     /** whether the selected overlay's [styledElements] are displayed at all */
     showOverlay: Boolean,
+    /** Calle Completa: whether the overlay draws areas with a height in 3D */
+    showOverlayHeights: Boolean = true,
     downloadedTiles: Collection<TilePos>,
     pinsMode: PinsMode,
     /** whether clicking pins and overlay elements consumes the click event */
@@ -161,7 +163,8 @@ internal fun MainMapContent(
             if (showOverlay) {
                 StyleableOverlayLayers(
                     source = overlaySource,
-                    onClickElement = onClickElementProperties
+                    onClickElement = onClickElementProperties,
+                    showHeights = showOverlayHeights,
                 )
             }
             TracksLayers(trackpoints, isRecording, oldTrackpointsLists)
