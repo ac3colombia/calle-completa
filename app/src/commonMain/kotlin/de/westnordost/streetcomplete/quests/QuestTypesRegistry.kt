@@ -577,4 +577,5 @@ fun questTypeRegistry(
 
     /* at the very last because it can be difficult to ascertain during day. used by OsmAnd if "Street lighting" is enabled. (Configure map, Map rendering, Details) */
     154 to AddWayLit(),
-))
+// Calle Completa: without the questions about things that do not exist in Colombia
+).filter { co.org.ac3.callecompleta.isQuestInCalleCompleta(it.second.name) })
