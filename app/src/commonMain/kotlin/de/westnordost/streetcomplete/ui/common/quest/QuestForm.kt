@@ -251,7 +251,8 @@ private fun QuestForm(
         content = {
             QuestAnswerContent(
                 modifier = Modifier.fillMaxWidth(),
-                answers = answers,
+                // Calle Completa: the button that repeats the last answer comes first
+                answers = listOfNotNull(co.org.ac3.callecompleta.LocalRepeatLastAnswer.current) + answers,
                 otherAnswers = { otherAnswers() + createDefaultOtherAnswers() },
                 contentPadding = contentPadding,
                 content = content,

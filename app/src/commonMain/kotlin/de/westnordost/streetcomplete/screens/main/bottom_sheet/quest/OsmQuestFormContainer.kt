@@ -120,6 +120,8 @@ fun <T> OsmQuestFormContainer(
             Action.DeletePoi -> confirmDeletePoi = true
             Action.ReplacePoi -> confirmReplacePlace = true
             is Answer<T> -> {
+                // Calle Completa: remember the answer to offer to repeat it on the next question
+                co.org.ac3.callecompleta.LastAnswers.ofThisSession.put(questType.name, action.value)
                 val changesBuilder = StringMapChangesBuilder(element.tags)
                 questType.applyAnswerTo(action.value, changesBuilder, geometry, element.timestampEdited)
                 val changes = changesBuilder.create()
@@ -128,6 +130,9 @@ fun <T> OsmQuestFormContainer(
         }
     }
 
+    // Calle Completa: button that repeats the last answer given to this type of question
+    val repeatLastAnswer = co.org.ac3.callecompleta.rememberRepeatLastAnswer(questType, element, geometry, ::onAction)
+
     AnimatedContent(
         targetState = state,
         transitionSpec = ReplaceBottomSheetTransitionSpec,
@@ -135,6 +140,7 @@ fun <T> OsmQuestFormContainer(
     ) { currentState ->
         CompositionLocalProvider(
             LocalQuestType provides questType,
+            co.org.ac3.callecompleta.LocalRepeatLastAnswer provides repeatLastAnswer,
             LocalElement provides element,
             LocalMapRotation provides mapRotation,
             LocalMapTilt provides mapTilt,
