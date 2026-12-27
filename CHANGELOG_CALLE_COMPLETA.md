@@ -8,6 +8,13 @@ mes, y una letra que avanza con cada entrega del mes (`v65.1-cc2612g`). Dentro d
 entradas aparecen encima de las de StreetComplete: `app/src/commonMain/composeResources/files/changelog.html`
 se genera con la tarea `updateChangelog` a partir de este archivo y de `CHANGELOG.md`.
 
+## v65.1-cc2612m
+
+Prueba 12.
+
+### Preguntas
+- Se habilitaron en Colombia las 12 preguntas que StreetComplete solo mostraba en otros países: ciclorrutas y su sentido, ciclomotores en ciclorrutas, referencia de entradas de edificios, diámetro y referencia de hidrantes, pago en efectivo, referencia y horarios de recogida de buzones, autoservicio en estaciones de gasolina, libro de cumbre y leña en sitios de fogata.
+
 ## v65.1-cc2612l
 
 Prueba 11.
