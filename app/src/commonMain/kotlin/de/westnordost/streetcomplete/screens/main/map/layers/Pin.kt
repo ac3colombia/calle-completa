@@ -17,7 +17,7 @@ data class Pin(
     val order: Int = 0,
 )
 
-fun Pin.toGeoJsonFeature() =
+fun Pin.toGeoJsonFeature(opacity: Float = 1f) =
     Feature(
         geometry = position.toGeometry(),
         properties =
@@ -25,6 +25,8 @@ fun Pin.toGeoJsonFeature() =
                 (listOf(
                     "icon-image" to JsonPrimitive("pin_" + icon.id),
                     "icon-order" to JsonPrimitive(order + 50),
+                    // Calle Completa: pins out of reach are faded
+                    "ac3-opacity" to JsonPrimitive(opacity),
                 ) + properties).toMap()
             )
     )

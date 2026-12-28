@@ -192,6 +192,15 @@ internal fun MainMapContent(
                 FocusedGeometryLayers(geometry)
             }
 
+            // Calle Completa: circle up to where questions can be opened, pins beyond it are faded
+            val answerReach = co.org.ac3.callecompleta.rememberAnswerReach(location?.position?.toLatLon())
+                .takeIf { pinsMode == PinsMode.Quests }
+            if (answerReach != null) {
+                location?.let {
+                    co.org.ac3.callecompleta.AnswerReachLayer(it.position.toLatLon(), answerReach.meters)
+                }
+            }
+
             location?.let {
                 CurrentLocationLayers(
                     position = it.position.toLatLon(),
@@ -204,6 +213,7 @@ internal fun MainMapContent(
                 pins = pins,
                 mapImages = mapImages,
                 onClickPin = onClickPin,
+                reach = answerReach,
                 onZoomToCluster = { zoom ->
                     scope.launch { mapState.animateCamera(CameraUpdate(zoom = zoom)) }
                 }

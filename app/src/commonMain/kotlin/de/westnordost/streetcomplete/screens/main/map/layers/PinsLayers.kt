@@ -59,6 +59,8 @@ fun PinsLayers(
     mapImages: MapImages,
     onClickPin: (properties: JsonObject) -> ClickResult,
     onZoomToCluster: (targetZoom: Double) -> Unit,
+    /** Calle Completa: pins out of this reach are drawn faded. No pin is if null. */
+    reach: co.org.ac3.callecompleta.AnswerReach? = null,
 ) {
     val mapState = checkNotNull(LocalMapState.current)
     val coroutineScope = rememberCoroutineScope()
@@ -67,8 +69,10 @@ fun PinsLayers(
     val pinPainters = pinIcons.associateWith { painterResource(it) }
     LaunchedEffect(mapImages, pinPainters) { mapImages.addPins(pinPainters) }
 
-    val features by produceState<List<Feature<Point, JsonObject>>>(emptyList(), pins) {
-        value = withContext(Dispatchers.Default) { pins.map { it.toGeoJsonFeature() } }
+    val features by produceState<List<Feature<Point, JsonObject>>>(emptyList(), pins, reach) {
+        value = withContext(Dispatchers.Default) {
+            pins.map { it.toGeoJsonFeature(co.org.ac3.callecompleta.pinOpacity(it.position, reach)) }
+        }
     }
     val source = rememberGeoJsonSource(GeoJsonData.Features(FeatureCollection(features))) {
         cluster = true
@@ -139,6 +143,8 @@ fun PinsLayers(
         // importantly, dynamic size per zoom + collision doesn't work together well, it
         // results in a lot of flickering.
         iconSize = const(1f),
+        // Calle Completa: pins out of reach are faded
+        iconOpacity = feature["ac3-opacity"].convertToNumber(const(1f)),
         iconPadding = const(DpPadding(
             left = 2.5.dp,
             top = -2.5.dp,
