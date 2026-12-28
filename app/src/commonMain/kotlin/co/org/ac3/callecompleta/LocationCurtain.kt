@@ -9,7 +9,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material.Button
 import androidx.compose.material.CircularProgressIndicator
 import androidx.compose.material.MaterialTheme
-import androidx.compose.material.OutlinedButton
 import androidx.compose.material.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -24,26 +23,28 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import de.westnordost.streetcomplete.resources.Res
-import de.westnordost.streetcomplete.resources.ac3_location_curtain_continue
 import de.westnordost.streetcomplete.resources.ac3_location_curtain_off
 import de.westnordost.streetcomplete.resources.ac3_location_curtain_searching
 import de.westnordost.streetcomplete.resources.ac3_location_curtain_turn_on
 import de.westnordost.streetcomplete.screens.main.controls.LocationState
 import org.jetbrains.compose.resources.stringResource
 
-/** Whether the grey curtain over the map is shown: from the start of the app until the position
- *  of the user is known for the first time, or until the user chooses to go on without it. */
-fun showsLocationCurtain(hasLocation: Boolean, wasLifted: Boolean): Boolean =
-    !hasLocation && !wasLifted
+/** Whether the grey curtain over the map is shown. Calle Completa is for surveying on site, so
+ *  it cannot be used while the phone does not know where it is: the curtain stays until there is
+ *  a first position. After that, a short loss of the signal ([isTurnedOff] is false) does not
+ *  bring it back, so that it does not cover a question that is being answered; turning the
+ *  location off does. */
+fun showsLocationCurtain(hasLocation: Boolean, hadLocation: Boolean, isTurnedOff: Boolean): Boolean =
+    !hasLocation && (!hadLocation || isTurnedOff)
 
 /** Whether the phone cannot find the position as things are: the app has no permission for it or
  *  the location of the phone is turned off. Then waiting does not help, the user has to act. */
 fun isLocationTurnedOff(locationState: LocationState?): Boolean =
     locationState == LocationState.DENIED || locationState == LocationState.ALLOWED
 
-/** Grey curtain over the whole map screen while the position of the user is not known yet, so
- *  that nobody answers questions on a map that shows another place. It goes away by itself with
- *  the first position, and the user can always lift it with a button. */
+/** Grey curtain over the whole map screen while the position of the user is not known, so that
+ *  nobody answers questions on a map that shows another place. It goes away by itself with a
+ *  position. */
 @Composable
 fun LocationCurtain(
     hasLocation: Boolean,
@@ -51,25 +52,27 @@ fun LocationCurtain(
     onClickTurnOnLocation: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    var wasLifted by rememberSaveable { mutableStateOf(false) }
-    LaunchedEffect(hasLocation) { if (hasLocation) wasLifted = true }
-    if (!showsLocationCurtain(hasLocation, wasLifted)) return
-
+    var hadLocation by rememberSaveable { mutableStateOf(false) }
+    LaunchedEffect(hasLocation) { if (hasLocation) hadLocation = true }
     val isOff = isLocationTurnedOff(locationState)
-    Box(
-        modifier = modifier
-            .fillMaxSize()
-            .background(Color(0xE6606060))
-            // nothing below the curtain may be touched
-            .pointerInput(Unit) {
-                awaitPointerEventScope {
-                    while (true) {
-                        awaitPointerEvent().changes.forEach { it.consume() }
+    if (!showsLocationCurtain(hasLocation, hadLocation, isOff)) return
+
+    Box(modifier = modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+        // The curtain itself. It is not the parent of the button but lies below it: as its
+        // parent, it took the touches away from the button, which then did not react.
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(Color(red = 0x50, green = 0x50, blue = 0x50, alpha = 0xEB))
+                // nothing below the curtain may be touched
+                .pointerInput(Unit) {
+                    awaitPointerEventScope {
+                        while (true) {
+                            awaitPointerEvent().changes.forEach { it.consume() }
+                        }
                     }
                 }
-            },
-        contentAlignment = Alignment.Center,
-    ) {
+        )
         Column(
             modifier = Modifier.padding(32.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
@@ -89,9 +92,6 @@ fun LocationCurtain(
                 Button(onClick = onClickTurnOnLocation) {
                     Text(stringResource(Res.string.ac3_location_curtain_turn_on))
                 }
-            }
-            OutlinedButton(onClick = { wasLifted = true }) {
-                Text(stringResource(Res.string.ac3_location_curtain_continue))
             }
         }
     }

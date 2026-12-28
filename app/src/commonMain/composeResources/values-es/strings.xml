@@ -1576,8 +1576,7 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <string name="ac3_answer_distance_medium">Medio cerca (100 m)</string>
     <string name="ac3_answer_distance_any">Cualquier distancia</string>
     <string name="ac3_too_far_to_answer">Estás lejos de esta pregunta. Acércate para responderla o cambia la distancia en Ajustes.</string>
-    <string name="ac3_location_curtain_searching">Buscando tu ubicación…</string>
+    <string name="ac3_location_curtain_searching">Buscando tu ubicación…\n\nCalle Completa es para trabajo en terreno y necesita el GPS. Al aire libre te ubica más rápido.</string>
     <string name="ac3_location_curtain_off">La ubicación está apagada o la aplicación no tiene permiso para usarla.</string>
     <string name="ac3_location_curtain_turn_on">Activar ubicación</string>
-    <string name="ac3_location_curtain_continue">Continuar sin ubicación</string>
 </resources>
