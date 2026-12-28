@@ -1965,4 +1965,8 @@
     <string name="ac3_answer_distance_medium">Fairly near (100 m)</string>
     <string name="ac3_answer_distance_any">Any distance</string>
     <string name="ac3_too_far_to_answer">You are too far from this question. Get closer to answer it, or change the distance in the settings.</string>
+    <string name="ac3_location_curtain_searching">Finding your location…</string>
+    <string name="ac3_location_curtain_off">The location is turned off or the app has no permission to use it.</string>
+    <string name="ac3_location_curtain_turn_on">Turn on location</string>
+    <string name="ac3_location_curtain_continue">Continue without location</string>
 </resources>

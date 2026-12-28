@@ -723,6 +723,13 @@ fun MainScreen(
                 }
             }
         }
+
+        // Calle Completa: grey curtain until the position of the user is known
+        co.org.ac3.callecompleta.LocationCurtain(
+            hasLocation = location != null,
+            locationState = locationState,
+            onClickTurnOnLocation = ::onClickLocation,
+        )
     }
 
     lastQuestSolved?.let { LastQuestSolvedEffect(it) }
