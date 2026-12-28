@@ -8,6 +8,17 @@ mes, y una letra que avanza con cada entrega del mes (`v65.1-cc2612g`). Dentro d
 entradas aparecen encima de las de StreetComplete: `app/src/commonMain/composeResources/files/changelog.html`
 se genera con la tarea `updateChangelog` a partir de este archivo y de `CHANGELOG.md`.
 
+## v65.1-cc2612n
+
+Prueba 13.
+
+### Preguntas
+- Varias fotos por opción: las opciones que tienen más fotos muestran un «+» en la esquina. Al tocarlo se abren las fotos una por una, con flechas para pasar. Por ahora lo tienen cinco superficies (asfalto, concreto, adoquín de concreto, adoquín de piedra y compactado), con las fotos que la app ya traía; queda listo para cargar las fotos de Bogotá.
+- Ajuste nuevo «Responder solo preguntas cercanas», con tres niveles: cerca (30 m), medio cerca (100 m) y cualquier distancia. Cada toque en el ajuste pasa al siguiente nivel. Viene en «cualquier distancia», como hasta ahora. Con un límite puesto, al tocar una pregunta lejana sale un aviso y no se abre.
+
+### Mapa
+- Pantalla gris al abrir la app hasta que el teléfono encuentre la ubicación. Se quita sola con la primera ubicación. Siempre hay un botón «Continuar sin ubicación», y si la ubicación está apagada o sin permiso, otro para activarla.
+
 ## v65.1-cc2612m
 
 Prueba 12.
