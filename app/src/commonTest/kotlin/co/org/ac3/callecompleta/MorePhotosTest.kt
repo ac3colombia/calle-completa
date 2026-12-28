@@ -1,6 +1,8 @@
 package co.org.ac3.callecompleta
 
 import de.westnordost.streetcomplete.osm.surface.Surface
+import de.westnordost.streetcomplete.resources.Res
+import de.westnordost.streetcomplete.resources.surface_asphalt
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
@@ -22,7 +24,7 @@ class MorePhotosTest {
     }
 
     @Test fun `the first photo is the one of the button`() {
-        assertEquals(Surface.ASPHALT.let { morePhotosOf(it).first() }, de.westnordost.streetcomplete.resources.Res.drawable.surface_asphalt)
+        assertEquals(Res.drawable.surface_asphalt, morePhotosOf(Surface.ASPHALT).first())
     }
 
     @Test fun `stepping through the photos wraps around`() {
