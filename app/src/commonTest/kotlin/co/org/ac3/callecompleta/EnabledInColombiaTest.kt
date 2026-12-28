@@ -16,6 +16,7 @@ import de.westnordost.streetcomplete.util.countryboundaries.AllCountries
 import de.westnordost.streetcomplete.util.countryboundaries.AllCountriesExcept
 import de.westnordost.streetcomplete.util.countryboundaries.NoCountriesExcept
 import kotlin.test.Test
+import kotlin.test.assertFalse
 import kotlin.test.assertTrue
 
 /** The question types that StreetComplete does not show in Colombia are shown in Calle Completa */
@@ -31,10 +32,14 @@ class EnabledInColombiaTest {
         val questTypes = listOf(
             AddEntranceReference(), AddFireHydrantRef(), AddFireHydrantDiameter(),
             AddPostboxCollectionTimes(), AddPostboxRef(), AddAcceptsCash(), AddMopedAccess(),
-            AddCyclewayDirection(), AddFuelSelfService(), AddSummitRegister(), AddFirewood(),
+            AddCyclewayDirection(), AddFuelSelfService(), AddFirewood(),
         )
         for (questType in questTypes) {
             assertTrue(isEnabledInColombia(questType), questType.name)
         }
+    }
+
+    @Test fun `the question about summit registers is not shown in Colombia`() {
+        assertFalse(isEnabledInColombia(AddSummitRegister()))
     }
 }
