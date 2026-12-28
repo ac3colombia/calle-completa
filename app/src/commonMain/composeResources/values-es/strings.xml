@@ -1569,4 +1569,5 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <string name="ac3_compass_uncalibrated_howto">La flecha de dirección del mapa puede estar apuntando mal.\n\nPara calibrar la brújula:\n\n1. Aléjate de objetos metálicos, imanes y carros. Los estuches con imán también la alteran.\n2. Sostén el teléfono en la mano y dibuja un ocho en el aire varias veces, girando la muñeca.\n\nEste aviso desaparece solo cuando la brújula vuelve a ser precisa.</string>
     <string name="ac3_buildings_3d_button">Ver los edificios planos o en 3D</string>
     <string name="ac3_surface_value_tiles">Baldosa o tableta</string>
+    <string name="ac3_more_photos">Más fotos</string>
 </resources>

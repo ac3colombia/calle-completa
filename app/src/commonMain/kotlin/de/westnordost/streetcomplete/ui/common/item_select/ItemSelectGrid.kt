@@ -38,7 +38,8 @@ fun <I> ItemSelectGrid(
                     .alpha(if (selectedItem != null && !isSelected) 0.4f else 1f),
                 contentAlignment = Alignment.Center,
             ) {
-                itemContent(item)
+                // Calle Completa: a "+" in the corner opens more photos of the option, if any
+                co.org.ac3.callecompleta.WithMorePhotos(item) { itemContent(item) }
             }
         }
     }

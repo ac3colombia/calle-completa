@@ -35,7 +35,8 @@ fun <I> ItemsSelectGrid(
                     .toggleable(isSelected) { onSelect(item, it) },
                 contentAlignment = Alignment.Center,
             ) {
-                itemContent(item)
+                // Calle Completa: a "+" in the corner opens more photos of the option, if any
+                co.org.ac3.callecompleta.WithMorePhotos(item) { itemContent(item) }
             }
         }
     }
