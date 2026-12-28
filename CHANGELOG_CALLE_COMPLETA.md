@@ -8,6 +8,20 @@ mes, y una letra que avanza con cada entrega del mes (`v65.1-cc2612g`). Dentro d
 entradas aparecen encima de las de StreetComplete: `app/src/commonMain/composeResources/files/changelog.html`
 se genera con la tarea `updateChangelog` a partir de este archivo y de `CHANGELOG.md`.
 
+## v65.1-cc2612q
+
+Prueba 16.
+
+### Preguntas
+- El botón «↻» para repetir la última respuesta ahora está arriba del formulario, no abajo.
+- Pregunta de piso (level): debajo del número sale una línea con los dos valores, el de OpenStreetMap y cómo se llama ese piso en Colombia (level=0 es piso 1, level=1 es piso 2, level=-1 es sótano 1, level=0.5 es entre piso 1 y piso 2). Lo que se guarda en OpenStreetMap no cambia.
+
+### Mapa
+- Con «Responder solo preguntas cercanas» en 30 m o 100 m, el mapa dibuja un círculo con ese alcance alrededor de tu ubicación, y las preguntas de fuera del círculo salen atenuadas. Con «Cualquier distancia» no hay círculo ni preguntas atenuadas.
+
+### Ajustes
+- La búsqueda de la lista de preguntas también encuentra por la clave o el valor de OpenStreetMap (por ejemplo «kerb», «surface», «tactile_paving»), además del título.
+
 ## v65.1-cc2612p
 
 Prueba 15.
