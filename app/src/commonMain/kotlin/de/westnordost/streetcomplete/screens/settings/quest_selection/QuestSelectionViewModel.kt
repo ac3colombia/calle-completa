@@ -36,6 +36,10 @@ import org.jetbrains.compose.resources.getString
 abstract class QuestSelectionViewModel : ViewModel() {
     abstract val searchText: StateFlow<String>
     abstract val filteredQuests: StateFlow<List<QuestSelection>>
+    /** Calle Completa: all quest types in the order of their priority, to number them */
+    abstract val quests: StateFlow<List<QuestSelection>>
+    /** Calle Completa: titles of the quest types by their name, to sort by them */
+    abstract val questTitles: StateFlow<Map<String, String>>
     abstract val currentCountry: String?
     abstract val selectedEditTypePresetName: StateFlow<String?>
 
@@ -58,7 +62,7 @@ class QuestSelectionViewModelImpl(
 
     override val searchText = MutableStateFlow("")
 
-    private val questTitles = MutableStateFlow<Map<String, String>>(emptyMap())
+    override val questTitles = MutableStateFlow<Map<String, String>>(emptyMap())
 
     private val visibleEditTypeListener = object : VisibleEditTypeSource.Listener {
         override fun onVisibilityChanged(editType: EditType, visible: Boolean) {
@@ -100,7 +104,7 @@ class QuestSelectionViewModelImpl(
         override fun onDeleted(presetId: Long) {}
     }
 
-    private val quests = MutableStateFlow<List<QuestSelection>>(emptyList())
+    override val quests = MutableStateFlow<List<QuestSelection>>(emptyList())
 
     override val filteredQuests: StateFlow<List<QuestSelection>> =
         combine(quests, searchText, questTitles) { quests, searchText, titles ->

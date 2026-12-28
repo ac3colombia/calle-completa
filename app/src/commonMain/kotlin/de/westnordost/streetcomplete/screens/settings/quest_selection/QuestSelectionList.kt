@@ -47,6 +47,10 @@ fun QuestSelectionList(
     onReorder: (questType: QuestType, toAfter: QuestType) -> Unit,
     modifier: Modifier = Modifier,
     contentPadding: PaddingValues = PaddingValues.Zero,
+    /** Calle Completa: number of the priority of each quest type, by its name */
+    priorities: Map<String, Int> = emptyMap(),
+    /** Calle Completa: whether the quest types can be dragged to change their priority */
+    reorderEnabled: Boolean = true,
 ) {
     var showEnableQuestDialog by remember { mutableStateOf<QuestType?>(null) }
 
@@ -95,7 +99,7 @@ fun QuestSelectionList(
                 ReorderableItem(
                     state = dragDropState,
                     key = item.questType.name,
-                    enabled = item.isInteractionEnabled
+                    enabled = item.isInteractionEnabled && reorderEnabled
                 ) { isDragging ->
                     val elevation by animateDpAsState(if (isDragging) 4.dp else 0.dp)
                     val haptic = LocalHapticFeedback.current
@@ -104,7 +108,7 @@ fun QuestSelectionList(
                         elevation = elevation,
                         modifier = Modifier
                             .longPressDraggableHandle(
-                                enabled = item.isInteractionEnabled,
+                                enabled = item.isInteractionEnabled && reorderEnabled,
                                 onDragStarted = { haptic.performHapticFeedback(HapticFeedbackType.LongPress) },
                                 onDragStopped = ::onDragStopped,
                             )
@@ -122,6 +126,8 @@ fun QuestSelectionList(
                                     }
                                 },
                                 displayCountry = displayCountry,
+                                priority = priorities[item.questType.name],
+                                showDragHandle = reorderEnabled,
                                 modifier = Modifier.padding(vertical = 8.dp).padding(end = 8.dp)
                             )
                         }

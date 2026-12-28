@@ -42,7 +42,11 @@ fun QuestSelectionRow(
     item: QuestSelection,
     onToggleSelection: (isSelected: Boolean) -> Unit,
     displayCountry: String,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    /** Calle Completa: number of the priority of the quest type, shown if not null */
+    priority: Int? = null,
+    /** Calle Completa: whether to show the handle to drag the row */
+    showDragHandle: Boolean = true,
 ) {
     val alpha = if (!item.selected) ContentAlpha.disabled else ContentAlpha.high
 
@@ -50,7 +54,15 @@ fun QuestSelectionRow(
         modifier = modifier.height(IntrinsicSize.Min),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        if (item.isInteractionEnabled) {
+        if (priority != null) {
+            Text(
+                text = priority.toString(),
+                modifier = Modifier.width(32.dp).alpha(alpha),
+                textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+                style = MaterialTheme.typography.caption,
+            )
+        }
+        if (item.isInteractionEnabled && showDragHandle) {
             Icon(painterResource(Res.drawable.ic_drag_vertical_24), "Reorder")
         } else {
             Spacer(Modifier.size(24.dp))

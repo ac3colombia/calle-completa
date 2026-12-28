@@ -1968,4 +1968,26 @@
     <string name="ac3_location_curtain_searching">Finding your location…\n\nCalle Completa is for surveying on site and needs the GPS. Outdoors it finds you faster.</string>
     <string name="ac3_location_curtain_off">The location is turned off or the app has no permission to use it.</string>
     <string name="ac3_location_curtain_turn_on">Turn on location</string>
+    <string name="ac3_quest_list_show">Show</string>
+    <string name="ac3_quest_list_status_all">All</string>
+    <string name="ac3_quest_list_status_enabled">Enabled</string>
+    <string name="ac3_quest_list_status_disabled">Disabled</string>
+    <string name="ac3_quest_list_theme">Theme</string>
+    <string name="ac3_quest_list_theme_all">All</string>
+    <string name="ac3_quest_list_order">Order</string>
+    <string name="ac3_quest_list_order_priority">Priority</string>
+    <string name="ac3_quest_list_order_name">Name</string>
+    <string name="ac3_quest_list_no_reorder">To change the priority by dragging, show all, all themes, in order of priority.</string>
+    <string name="ac3_theme_rare">Rare</string>
+    <string name="ac3_theme_car">Cars</string>
+    <string name="ac3_theme_veg">Vegetarian</string>
+    <string name="ac3_theme_pedestrian">Pedestrians</string>
+    <string name="ac3_theme_building">Buildings</string>
+    <string name="ac3_theme_postman">Addresses and mail</string>
+    <string name="ac3_theme_blind">Blind people</string>
+    <string name="ac3_theme_wheelchair">Wheelchair</string>
+    <string name="ac3_theme_bicyclist">Cyclists</string>
+    <string name="ac3_theme_citizen">City life</string>
+    <string name="ac3_theme_outdoors">Outdoors</string>
+    <string name="ac3_theme_lifesaver">Emergencies</string>
 </resources>

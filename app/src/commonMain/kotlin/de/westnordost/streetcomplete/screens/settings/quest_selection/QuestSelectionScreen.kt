@@ -11,7 +11,9 @@ import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.intl.Locale
 import de.westnordost.streetcomplete.resources.*
@@ -35,6 +37,23 @@ fun QuestSelectionScreen(
 
     val filteredQuests by viewModel.filteredQuests.collectAsState()
 
+    // Calle Completa: filter and sort the list without changing the priority of the quest types
+    val allQuests by viewModel.quests.collectAsState()
+    val questTitles by viewModel.questTitles.collectAsState()
+    var listView by remember { mutableStateOf(co.org.ac3.callecompleta.QuestListView()) }
+    val priorities = remember(allQuests) {
+        co.org.ac3.callecompleta.priorityNumbers(allQuests.map { it.questType.name })
+    }
+    val shownQuests = remember(filteredQuests, listView, questTitles) {
+        co.org.ac3.callecompleta.applyQuestListView(
+            items = filteredQuests,
+            view = listView,
+            isEnabled = { it.selected },
+            themes = { it.questType.achievements },
+            title = { questTitles[it.questType.name].orEmpty() },
+        )
+    }
+
     Column(Modifier.fillMaxSize()) {
         QuestSelectionTopAppBar(
             currentPresetName = currentPresetName ?: stringResource(Res.string.quest_presets_default_name),
@@ -45,7 +64,10 @@ fun QuestSelectionScreen(
             onSearchChange = viewModel::updateSearchText,
         )
 
-        if (filteredQuests.isEmpty()) {
+        co.org.ac3.callecompleta.QuestListViewBar(view = listView, onChange = { listView = it })
+        co.org.ac3.callecompleta.QuestListNoReorderHint(listView)
+
+        if (shownQuests.isEmpty()) {
             CenteredLargeTitleHint(stringResource(Res.string.no_search_results))
         } else {
             val insets = WindowInsets.safeDrawing.only(
@@ -53,7 +75,9 @@ fun QuestSelectionScreen(
             ).asPaddingValues()
 
             QuestSelectionList(
-                items = filteredQuests,
+                items = shownQuests,
+                priorities = priorities,
+                reorderEnabled = listView.allowsReordering,
                 displayCountry = displayCountry,
                 onSelect = { questType, selected ->
                     viewModel.select(questType, selected)

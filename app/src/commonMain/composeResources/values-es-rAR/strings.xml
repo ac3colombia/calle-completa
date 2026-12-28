@@ -1532,4 +1532,26 @@ De lo contrario, podés descargar otro teclado en la tienda de aplicaciones. En 
     <string name="ac3_location_curtain_searching">Buscando tu ubicación…\n\nCalle Completa es para trabajo en terreno y necesita el GPS. Al aire libre te ubica más rápido.</string>
     <string name="ac3_location_curtain_off">La ubicación está apagada o la aplicación no tiene permiso para usarla.</string>
     <string name="ac3_location_curtain_turn_on">Activar ubicación</string>
+    <string name="ac3_quest_list_show">Mostrar</string>
+    <string name="ac3_quest_list_status_all">Todas</string>
+    <string name="ac3_quest_list_status_enabled">Activadas</string>
+    <string name="ac3_quest_list_status_disabled">Desactivadas</string>
+    <string name="ac3_quest_list_theme">Tema</string>
+    <string name="ac3_quest_list_theme_all">Todos</string>
+    <string name="ac3_quest_list_order">Orden</string>
+    <string name="ac3_quest_list_order_priority">Prioridad</string>
+    <string name="ac3_quest_list_order_name">Nombre</string>
+    <string name="ac3_quest_list_no_reorder">Para cambiar la prioridad arrastrando, muestra todas, todos los temas y en orden de prioridad.</string>
+    <string name="ac3_theme_rare">Poco comunes</string>
+    <string name="ac3_theme_car">Automóvil</string>
+    <string name="ac3_theme_veg">Vegetariano</string>
+    <string name="ac3_theme_pedestrian">Peatón</string>
+    <string name="ac3_theme_building">Edificios</string>
+    <string name="ac3_theme_postman">Direcciones y correo</string>
+    <string name="ac3_theme_blind">Personas ciegas</string>
+    <string name="ac3_theme_wheelchair">Silla de ruedas</string>
+    <string name="ac3_theme_bicyclist">Ciclista</string>
+    <string name="ac3_theme_citizen">Vida en la ciudad</string>
+    <string name="ac3_theme_outdoors">Aire libre</string>
+    <string name="ac3_theme_lifesaver">Emergencias</string>
 </resources>
