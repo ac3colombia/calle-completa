@@ -9,12 +9,13 @@ import kotlin.test.assertFalse
 import kotlin.test.assertTrue
 
 class AnswerDistanceTest {
-    @Test fun `any distance is the default, as in StreetComplete`() {
-        assertEquals(AnswerDistance.ANY, AnswerDistance.DEFAULT)
-        assertEquals(AnswerDistance.ANY, AnswerDistance.of(null))
-        assertEquals(AnswerDistance.ANY, AnswerDistance.of("something else"))
+    @Test fun `near is the default`() {
+        assertEquals(AnswerDistance.NEAR, AnswerDistance.DEFAULT)
+        assertEquals(AnswerDistance.NEAR, AnswerDistance.of(null))
+        assertEquals(AnswerDistance.NEAR, AnswerDistance.of("something else"))
         assertEquals(AnswerDistance.NEAR, AnswerDistance.of("NEAR"))
         assertEquals(AnswerDistance.MEDIUM, AnswerDistance.of("MEDIUM"))
+        assertEquals(AnswerDistance.ANY, AnswerDistance.of("ANY"))
     }
 
     @Test fun `stepping through the levels goes through all three and starts again`() {

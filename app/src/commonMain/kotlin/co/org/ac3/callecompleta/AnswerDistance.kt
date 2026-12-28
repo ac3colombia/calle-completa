@@ -34,8 +34,9 @@ enum class AnswerDistance(val maxMeters: Double?) {
     val next: AnswerDistance get() = entries[(ordinal + 1) % entries.size]
 
     companion object {
-        /** As in StreetComplete: any question can be opened, however far away */
-        val DEFAULT = ANY
+        /** Calle Completa is for surveying on site, so only what is near can be answered
+         *  unless the user chooses otherwise */
+        val DEFAULT = NEAR
 
         /** The level stored under [name], [DEFAULT] if there is none or it is not known */
         fun of(name: String?): AnswerDistance = entries.find { it.name == name } ?: DEFAULT
