@@ -8,6 +8,19 @@ mes, y una letra que avanza con cada entrega del mes (`v65.1-cc2612g`). Dentro d
 entradas aparecen encima de las de StreetComplete: `app/src/commonMain/composeResources/files/changelog.html`
 se genera con la tarea `updateChangelog` a partir de este archivo y de `CHANGELOG.md`.
 
+## v65.1-cc2612o
+
+Prueba 14.
+
+### Preguntas
+- «Responder solo preguntas cercanas» ahora viene en «Cerca (30 m)». Quien ya había elegido un nivel en Ajustes lo conserva.
+- La pregunta del libro de cumbre vuelve a no mostrarse en Colombia. Las otras 11 habilitadas en la prueba 12 siguen.
+
+### Mapa
+- Pantalla gris: ya no existe «Continuar sin ubicación». Calle Completa es para terreno y no se usa sin GPS: la pantalla sigue hasta que el teléfono ubique.
+- Pantalla gris: se corrigió que los botones no respondían al tocarlos. «Activar ubicación» abre el permiso o los ajustes de ubicación del teléfono.
+- La pantalla gris vuelve a salir si se apaga la ubicación con la app abierta. Una pérdida corta de señal no la trae de vuelta.
+
 ## v65.1-cc2612n
 
 Prueba 13.
