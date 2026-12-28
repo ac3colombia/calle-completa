@@ -231,6 +231,7 @@ fun SettingsScreen(
                 }
 
                 AnswerSoundPreference()
+                co.org.ac3.callecompleta.AnswerDistancePreference()
             }
 
             PreferenceCategory(stringResource(Res.string.pref_category_advanced)) {

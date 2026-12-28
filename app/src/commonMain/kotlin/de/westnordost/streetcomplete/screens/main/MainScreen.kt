@@ -199,6 +199,8 @@ fun MainScreen(
     var isCompassUncalibrated by remember { mutableStateOf(false) }
     // Calle Completa: 2D/3D button of the buildings overlay
     val buildings3d = co.org.ac3.callecompleta.rememberBuildings3dState()
+    // Calle Completa: how close one must be to a question to open it
+    val answerDistanceCheck = co.org.ac3.callecompleta.rememberAnswerDistanceCheck()
     var locationState by remember { mutableStateOf<LocationState?>(null) }
 
     val sheet = rememberMainSheetState(mainBottomSheetViewModel, editHistoryViewModel)
@@ -261,7 +263,23 @@ fun MainScreen(
             downloadedTiles = downloadedTiles,
             pinsMode = pinsMode,
             consumeClick = !sheet.isOpen,
-            onClickQuest = { pendingSheetSelection = MainSheetSelection.Quest(it) },
+            onClickQuest = { questKey ->
+                // Calle Completa: only questions near the user can be opened, if set so
+                if (!answerDistanceCheck.isLimited) {
+                    pendingSheetSelection = MainSheetSelection.Quest(questKey)
+                } else {
+                    scope.launch {
+                        val geometry = mainBottomSheetViewModel.getQuestGeometry(questKey)
+                        val isCloseEnough = geometry == null || answerDistanceCheck.isCloseEnough(
+                            userPosition = location?.position?.toLatLon(),
+                            accuracyMeters = location?.toLocation()?.accuracyMeters,
+                            geometry = geometry,
+                        )
+                        if (isCloseEnough) pendingSheetSelection = MainSheetSelection.Quest(questKey)
+                        else showToast = Toast.TooFarToAnswer
+                    }
+                }
+            },
             onClickEdit = { pendingSheetSelection = MainSheetSelection.EditHistory(it) },
             onClickElement = { key ->
                 pendingSheetSelection = selectedOverlay?.let { MainSheetSelection.Overlay(it.name, key) }
@@ -832,7 +850,8 @@ private enum class Toast {
     NoEmailClient,
     CannotFindBounds,
     NoLocation,
-    ImpreciseNote
+    ImpreciseNote,
+    TooFarToAnswer
 }
 
 private val Toast.messageResource: StringResource get() =  when (this) {
@@ -844,4 +863,5 @@ private val Toast.messageResource: StringResource get() =  when (this) {
     Toast.TeamModeDeactivated -> Res.string.team_mode_deactivated
     Toast.DownloadAreaTooBig -> Res.string.download_area_too_big
     Toast.NoEmailClient -> Res.string.no_email_client
+    Toast.TooFarToAnswer -> Res.string.ac3_too_far_to_answer
 }

@@ -1570,4 +1570,10 @@ Si no es asi, puedes descargar otro teclado en la app store. En Android, puede q
     <string name="ac3_buildings_3d_button">Ver los edificios planos o en 3D</string>
     <string name="ac3_surface_value_tiles">Baldosa o tableta</string>
     <string name="ac3_more_photos">Más fotos</string>
+    <string name="ac3_pref_answer_distance">Responder solo preguntas cercanas</string>
+    <string name="ac3_pref_answer_distance_description">Qué tan cerca debes estar de una pregunta para abrirla. Toca para cambiar.</string>
+    <string name="ac3_answer_distance_near">Cerca (30 m)</string>
+    <string name="ac3_answer_distance_medium">Medio cerca (100 m)</string>
+    <string name="ac3_answer_distance_any">Cualquier distancia</string>
+    <string name="ac3_too_far_to_answer">Estás lejos de esta pregunta. Acércate para responderla o cambia la distancia en Ajustes.</string>
 </resources>

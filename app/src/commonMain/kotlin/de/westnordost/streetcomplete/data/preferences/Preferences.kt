@@ -66,6 +66,10 @@ class Preferences(prefs: ObservableSettings) {
     var answerSound: Boolean by prefs.boolean(AC3_ANSWER_SOUND, true)
     /** Calle Completa: whether the buildings overlay draws the buildings with their height */
     var buildings3d: Boolean by prefs.boolean(AC3_BUILDINGS_3D, false)
+    /** Calle Completa: name of the level of how close one must be to a question to open it */
+    var answerDistance: String?
+        set(value) { prefs.putStringOrNull(AC3_ANSWER_DISTANCE, value) }
+        get() = prefs.getStringOrNull(AC3_ANSWER_DISTANCE)
 
     var showZoomButtons: Boolean?
         set(value) {
@@ -276,6 +280,7 @@ class Preferences(prefs: ObservableSettings) {
         private const val KEEP_SCREEN_ON = "display.keepScreenOn"
         private const val AC3_ANSWER_SOUND = "ac3.answerSound"
         private const val AC3_BUILDINGS_3D = "ac3.buildings3d"
+        private const val AC3_ANSWER_DISTANCE = "ac3.answerDistance"
         private const val SHOW_ZOOM_BUTTONS = "display.zoomButtons"
         private const val THEME_SELECT = "theme.select"
         private const val LANGUAGE_SELECT = "language.select"

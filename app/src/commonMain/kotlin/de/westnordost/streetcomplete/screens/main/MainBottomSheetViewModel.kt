@@ -54,6 +54,9 @@ abstract class MainBottomSheetViewModel : ViewModel() {
 
     abstract fun isSurvey(geometry: ElementGeometry): Boolean
 
+    /** Calle Completa: geometry of the element the given quest is about, null if the quest is gone */
+    abstract suspend fun getQuestGeometry(questKey: QuestKey): ElementGeometry?
+
     abstract fun submitEdit(
         elementEditType: ElementEditType,
         geometry: ElementGeometry,
@@ -172,6 +175,9 @@ class MainBottomSheetViewModelImpl(
 
     override fun isSurvey(geometry: ElementGeometry): Boolean =
         surveyChecker.checkIsSurvey(geometry)
+
+    override suspend fun getQuestGeometry(questKey: QuestKey): ElementGeometry? =
+        withContext(Dispatchers.IO) { visibleQuestsSource.get(questKey)?.geometry }
 
     override fun submitEdit(
         elementEditType: ElementEditType,
