@@ -249,14 +249,17 @@ private fun QuestForm(
             null
         },
         content = {
-            QuestAnswerContent(
-                modifier = Modifier.fillMaxWidth(),
-                // Calle Completa: the button that repeats the last answer comes first
-                answers = listOfNotNull(co.org.ac3.callecompleta.LocalRepeatLastAnswer.current) + answers,
-                otherAnswers = { otherAnswers() + createDefaultOtherAnswers() },
-                contentPadding = contentPadding,
-                content = content,
-            )
+            Column {
+                // Calle Completa: the button that repeats the last answer is at the top of the form
+                co.org.ac3.callecompleta.RepeatLastAnswerButton(co.org.ac3.callecompleta.LocalRepeatLastAnswer.current)
+                QuestAnswerContent(
+                    modifier = Modifier.fillMaxWidth(),
+                    answers = answers,
+                    otherAnswers = { otherAnswers() + createDefaultOtherAnswers() },
+                    contentPadding = contentPadding,
+                    content = content,
+                )
+            }
         },
         fab = if (onClickOk != null) {
             { FloatingOkButton(visible = isComplete, onClick = onClickOk) }

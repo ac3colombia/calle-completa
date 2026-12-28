@@ -1,5 +1,11 @@
 package co.org.ac3.callecompleta
 
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.Modifier
+import androidx.compose.material.Text
+import androidx.compose.material.OutlinedButton
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.getValue
@@ -97,4 +103,17 @@ private fun <T> createRepeatLastAnswer(
         null
     }
     return summary?.let { AnswerItem("↻ $it") { on(Answer(answer)) } }
+}
+
+/** Button at the top of the form of a question that repeats the last answer. Nothing if there is
+ *  no last answer ([item] is null). */
+@Composable
+fun RepeatLastAnswerButton(item: AnswerItem?, modifier: Modifier = Modifier) {
+    if (item == null) return
+    OutlinedButton(
+        onClick = item.action,
+        modifier = modifier.fillMaxWidth().padding(start = 16.dp, end = 16.dp, top = 8.dp),
+    ) {
+        Text(item.text, maxLines = 1)
+    }
 }
