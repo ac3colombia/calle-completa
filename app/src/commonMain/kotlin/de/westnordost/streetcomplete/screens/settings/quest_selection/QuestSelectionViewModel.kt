@@ -210,7 +210,8 @@ class QuestSelectionViewModelImpl(
             quests
         } else {
             quests.filter { quest ->
-                titles[quest.questType.name]?.lowercase()?.containsAll(words) == true
+                // Calle Completa: also search in the OpenStreetMap keys and values of the quest type
+                co.org.ac3.callecompleta.questSearchText(titles[quest.questType.name], quest.questType).containsAll(words)
             }
         }
     }

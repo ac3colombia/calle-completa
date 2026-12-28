@@ -14,6 +14,9 @@ abstract class OsmFilterQuestType<T> : OsmElementQuestType<T> {
 
     protected abstract val elementFilter: String
 
+    /** Calle Completa: the filter as text, to find the quest type by the tags it is about */
+    val elementFilterText: String get() = elementFilter
+
     final override fun getApplicableElements(mapData: MapDataWithGeometry): Iterable<Element> =
         mapData.filter(elementFilter).asIterable()
 
