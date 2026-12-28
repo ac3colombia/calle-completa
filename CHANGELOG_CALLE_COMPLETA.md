@@ -8,6 +8,15 @@ mes, y una letra que avanza con cada entrega del mes (`v65.1-cc2612g`). Dentro d
 entradas aparecen encima de las de StreetComplete: `app/src/commonMain/composeResources/files/changelog.html`
 se genera con la tarea `updateChangelog` a partir de este archivo y de `CHANGELOG.md`.
 
+## v65.1-cc2612p
+
+Prueba 15.
+
+### Ajustes
+- Lista de preguntas: barra nueva arriba para filtrar por «Todas / Activadas / Desactivadas», filtrar por tema (peatón, silla de ruedas, ciclista, automóvil y otros) y ordenar por prioridad o por nombre.
+- Lista de preguntas: cada renglón muestra el número de su prioridad. El número es el real aunque la lista esté filtrada u ordenada por nombre.
+- Los filtros y el orden por nombre son solo una forma de ver la lista: no cambian la prioridad. Arrastrar para cambiar la prioridad solo funciona viendo todas, todos los temas y en orden de prioridad.
+
 ## v65.1-cc2612o
 
 Prueba 14.
