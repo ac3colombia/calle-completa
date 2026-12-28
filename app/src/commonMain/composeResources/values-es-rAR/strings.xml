@@ -1554,4 +1554,8 @@ De lo contrario, podés descargar otro teclado en la tienda de aplicaciones. En 
     <string name="ac3_theme_citizen">Vida en la ciudad</string>
     <string name="ac3_theme_outdoors">Aire libre</string>
     <string name="ac3_theme_lifesaver">Emergencias</string>
+    <string name="ac3_level_floor">piso %1$s</string>
+    <string name="ac3_level_basement">sótano %1$s</string>
+    <string name="ac3_level_between">entre %1$s y %2$s</string>
+    <string name="ac3_level_both">level=%1$s en OpenStreetMap · en Colombia: %2$s</string>
 </resources>

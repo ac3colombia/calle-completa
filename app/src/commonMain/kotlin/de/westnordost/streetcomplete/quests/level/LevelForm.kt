@@ -22,8 +22,13 @@ fun LevelForm(
     selectableLevels: List<Double>,
     modifier: Modifier = Modifier,
 ) {
-    Row(
+    // Calle Completa: below the input, how that storey is called in Colombia (level 0 = piso 1)
+    androidx.compose.foundation.layout.Column(
         modifier = modifier,
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+    Row(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
@@ -60,5 +65,7 @@ fun LevelForm(
                 )
             },
         )
+    }
+    co.org.ac3.callecompleta.ColombianFloorLabel(level)
     }
 }

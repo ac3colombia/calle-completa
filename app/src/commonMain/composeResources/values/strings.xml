@@ -1990,4 +1990,8 @@
     <string name="ac3_theme_citizen">City life</string>
     <string name="ac3_theme_outdoors">Outdoors</string>
     <string name="ac3_theme_lifesaver">Emergencies</string>
+    <string name="ac3_level_floor">floor %1$s</string>
+    <string name="ac3_level_basement">basement %1$s</string>
+    <string name="ac3_level_between">between %1$s and %2$s</string>
+    <string name="ac3_level_both">level=%1$s in OpenStreetMap · in Colombia: %2$s</string>
 </resources>
